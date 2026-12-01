@@ -8,7 +8,7 @@
  "remarques": [
   "« Sécurité de la chaîne d’approvisionnement » : colonne justifiée de 4.0 mm (page 3)"
  ],
- "glossaire_mm": 108,
+ "glossaire_mm": 107,
  "etat": {
   "choix": [
    [
@@ -64,21 +64,21 @@
    ],
    [
     "5",
-    "8.7",
-    "1.36",
+    "8.8",
+    "1.38",
     "0",
     "()",
     "()"
    ],
    [
     "glossaire",
-    "42",
-    "1"
+    "43",
+    "0"
    ]
   ],
-  "cout": 484.5,
+  "cout": 484.0,
   "ess_pt": 10.25,
   "colo_pt": 7.0
  },
- "empreinte": "89838a0d03535ec4"
+ "empreinte": "aaf67a145d9377d7"
 }
