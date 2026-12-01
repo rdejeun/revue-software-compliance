@@ -11,7 +11,9 @@
   "texte": false,
   "legendes": [],
   "candidats": 2,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e5.0.svg",
+  "source": "e5.0-2.svg"
  },
  {
   "id": "e8.0",
@@ -40,7 +42,9 @@
   "texte": false,
   "legendes": [],
   "candidats": 1,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e17.0.svg",
+  "source": "e17.0-1.svg"
  },
  {
   "id": "e14.0",
@@ -63,7 +67,9 @@
    }
   ],
   "candidats": 2,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e14.0.svg",
+  "source": "e14.0-1.svg"
  },
  {
   "id": "e20.2",
