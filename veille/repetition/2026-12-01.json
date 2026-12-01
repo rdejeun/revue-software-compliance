@@ -1,11 +1,9 @@
 {
  "date": "2026-12-01",
- "commit": "930956c39fcdd291a3b1998cf98b98feea96ce43",
- "le": "2026-12-01T03:08:21Z",
- "verdict": "rouge",
- "motifs": [
-  "3 affirmation(s) en échec (extrait introuvable ou non confirmée) : 1 élément(s) seraient écartés"
- ],
+ "commit": "57e466957b44c968e07aead3e5970046cbf07f7f",
+ "le": "2026-12-01T03:47:56Z",
+ "verdict": "verte",
+ "motifs": [],
  "script": "766c5a02c0534022f760b26aea879228ecf037ef4d3a63132e9146e62c657d3b",
  "sources": "1db94ee1536f38a6d65fe645b6917de33d58b2c794c4db7df3965fc8d212e7c1",
  "controle": {
@@ -57,16 +55,13 @@
    "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 460, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
    "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 461, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
    "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 462, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
-   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 463, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
-   "Extrait introuvable dans la source (information à écarter : tools/ecarter.py) : affirmation 77 « Go scans run golem with `CGO_ENABLED=0` unless `evinse --golem-cgo` op… » (https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0 ; page lue : « release release v13.9.0 · cdxgen/cdxgen · github », 17336 caractères)",
-   "Extrait introuvable dans la source (information à écarter : tools/ecarter.py) : affirmation 80 « The `-t github` scan reads a committed `.github/workflows/actions.lock… » (https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0 ; page lue : « release release v13.9.0 · cdxgen/cdxgen · github », 17336 caractères)",
-   "Extrait introuvable dans la source (information à écarter : tools/ecarter.py) : affirmation 82 « Jars built with Quarkus 4's embedded CycloneDX option have their depen… » (https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0 ; page lue : « release release v13.9.0 · cdxgen/cdxgen · github », 17336 caractères)"
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 463, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
   ]
  },
  "ecarter": {
   "date": "2026-12-01",
-  "echecs": 3,
-  "extraits_retrouves": 425,
+  "echecs": 0,
+  "extraits_retrouves": 428,
   "illisibles": [
    {
     "affirmation": 13,
@@ -284,35 +279,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
    }
   ],
-  "elements": [
-   {
-    "kind": "ul",
-    "texte": "cdxgen 13.9.0 : publiée le 27 novembre 2026, cette nouvelle version de sécurité du générateur de sbom limite l'usage des identifiants aux hôtes choisis par l'ex",
-    "affirmations": [
-     {
-      "n": 77,
-      "raison": "extrait introuvable",
-      "affirmation": "Elle ne lance plus le compilateur C lors de l’analyse des projets Go (cgo désactivé par défaut, CGO_ENABLED=0).",
-      "url": "https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0",
-      "ou": "article"
-     },
-     {
-      "n": 80,
-      "raison": "extrait introuvable",
-      "affirmation": "Essentiel et papier : le scan des workflows GitHub Actions lit hors ligne un fichier de verrouillage actions.lock.",
-      "url": "https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0",
-      "ou": "synthese"
-     },
-     {
-      "n": 82,
-      "raison": "extrait introuvable",
-      "affirmation": "Essentiel et papier : prise en charge de Quarkus 4 et des SBOM que ses archives embarquent.",
-      "url": "https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0",
-      "ou": "synthese"
-     }
-    ]
-   }
-  ],
+  "elements": [],
   "sans_element": [],
   "podcast_affirmations": [],
   "sujets_podcast": []
@@ -334,5 +301,5 @@
   "suffisant": true,
   "raison": ""
  },
- "duree_s": 1890
+ "duree_s": 458
 }
