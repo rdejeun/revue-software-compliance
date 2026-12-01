@@ -1,0 +1,83 @@
+{
+ "duree_s": 429,
+ "octets": 3563159,
+ "mots": 1239,
+ "modele": "eleven_v4",
+ "seed": 20261004,
+ "voix": {
+  "A": {
+   "nom": "Julie",
+   "voice": "d3AXX0BlgJHYFCuH9X88"
+  },
+  "B": {
+   "nom": "Guillaume",
+   "voice": "cTNP6ZM2mLTKj2BFhxEh"
+  }
+ },
+ "genere_le": "2026-12-01T04:01:04Z",
+ "sha_script": "260c6d0cfc329edb0acbbf8f24531a27ee225c8304ee44491833bb0ea79ebfb5",
+ "extrait": false,
+ "repliques": 44,
+ "prononciation": "dictionnaire ElevenLabs TSc4ym1izt1d9FiRv3Qi",
+ "qc": {
+  "Loudness intégré du master": "-19.0 LUFS",
+  "True peak": "-0.9 dBTP",
+  "Écart de loudness A/B": "0.00 LU",
+  "Écart de timbre A/B (150 Hz–8 kHz)": "10.4 → 1.1 dB",
+  "Réverbération propre à une voix (fins de mots −20 → −45 dB)": "A 71 → 25 ms, B 22 → 21 ms",
+  "Durée": "416.6 s (blocs : 417.0 s)",
+  "Clics": "0 saut(s) anormal(aux)",
+  "Fidélité au script (faster-whisper)": "6.6 % de mots différents sur 1297"
+ },
+ "requetes": 6,
+ "chapitres": [
+  {
+   "titre": "Ouverture",
+   "court": "Ouverture",
+   "debut_s": 0.0
+  },
+  {
+   "titre": "Responsabilité produit : le logiciel entre dans le champ",
+   "court": "Responsabilité produit",
+   "debut_s": 33.5,
+   "long": "Responsabilité du fait des produits"
+  },
+  {
+   "titre": "Linux : la faille NFS2ROOT",
+   "court": "NFS2ROOT",
+   "debut_s": 130.7,
+   "long": "NFS2ROOT : noyau Linux"
+  },
+  {
+   "titre": "Export : trois changements en une semaine",
+   "court": "Export",
+   "debut_s": 208.2,
+   "long": "Export : Royaume-Uni, Singapour, États-Unis"
+  },
+  {
+   "titre": "Quantum Act : préparer l’après-quantique",
+   "court": "Quantum Act",
+   "debut_s": 295.6,
+   "long": "Quantum Act : achats publics"
+  },
+  {
+   "titre": "Licences : réécrire avec l’IA",
+   "court": "Réécriture IA",
+   "debut_s": 344.9,
+   "long": "Licences : réécriture par IA"
+  },
+  {
+   "titre": "Date à retenir",
+   "court": "Agenda",
+   "debut_s": 398.7,
+   "long": "Date à retenir"
+  },
+  {
+   "titre": "Clôture",
+   "court": "Clôture",
+   "debut_s": 415.6
+  }
+ ],
+ "fichier": "episode.m4a",
+ "figeage": "57e466957b44"
+}
