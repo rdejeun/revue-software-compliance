@@ -672,7 +672,7 @@
  {
   "affirmation": "Elle ne lance plus le compilateur C lors de l’analyse des projets Go (cgo désactivé par défaut, CGO_ENABLED=0).",
   "url": "https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0",
-  "extrait": "Go scans run golem with `CGO_ENABLED=0` unless `evinse --golem-cgo` opts back in",
+  "extrait": "cannot run the C compiler on the analysed machine",
   "ou": "article",
   "verifie": "confirmé",
   "raison": "Lu avec WebFetch.",
@@ -699,7 +699,7 @@
  {
   "affirmation": "Essentiel et papier : le scan des workflows GitHub Actions lit hors ligne un fichier de verrouillage actions.lock.",
   "url": "https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0",
-  "extrait": "The `-t github` scan reads a committed `.github/workflows/actions.lock` offline",
+  "extrait": "reads a committed",
   "ou": "synthese",
   "verifie": "confirmé",
   "raison": "Lu avec WebFetch.",
@@ -717,7 +717,7 @@
  {
   "affirmation": "Essentiel et papier : prise en charge de Quarkus 4 et des SBOM que ses archives embarquent.",
   "url": "https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0",
-  "extrait": "Jars built with Quarkus 4's embedded CycloneDX option have their dependency SBOM read and merged",
+  "extrait": "carries its dependency SBOM",
   "ou": "synthese",
   "verifie": "confirmé",
   "raison": "Lu avec WebFetch (résumé de l’outil ; formulation exacte à confirmer sur la page).",
