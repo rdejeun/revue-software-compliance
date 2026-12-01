@@ -57,9 +57,61 @@
   "motif": "place de la version imprimable et budget de lecture"
  },
  {
-  "sujet": "MediaTek se déclare conforme à ISO/IEC 5230",
-  "mis_en_reserve": "2026-11-24",
-  "rubrique": "SBOM, normes et référentiels",
+  "sujet": "Xen : trois failles de l’hyperviseur sur x86",
+  "mis_en_reserve": "2026-12-01",
+  "rubrique": "Sécurité de la chaîne d’approvisionnement",
+  "cote": [
+   2,
+   1,
+   3
+  ],
+  "fiabilite": "B",
+  "item": [
+   {
+    "t": "Xen : selon un avis publié le 26 novembre 2026, trois failles de l’hyperviseur, présentes depuis la version 4.7, permettent à certaines machines virtuelles invitées sur x86 une élévation de privilèges, un déni de service de tout l’hôte ou des fuites d’informations ("
+   },
+   {
+    "t": "oss-security",
+    "href": "https://www.openwall.com/lists/oss-security/2026/11/26/6"
+   },
+   {
+    "t": ")."
+   }
+  ],
+  "attrs": {
+   "date": "2026-11-26",
+   "rappel": false,
+   "themes": [
+    "chaine"
+   ],
+   "fiabilite": "B",
+   "cote": [
+    2,
+    1,
+    3
+   ]
+  },
+  "sum": {
+   "titre": "Xen : trois failles de l’hyperviseur sur x86",
+   "statut": "Avis XSA-535 publié le 26 novembre 2026 (CVE-2026-119781, CVE-2026-119782, CVE-2026-119783) ; aucune exploitation connue",
+   "fonctions": "PSIRT, ingénierie logicielle, intégration système",
+   "essentiel": "Selon l’avis, les versions 4.7 et suivantes de Xen sont vulnérables, mais seulement sur les systèmes x86. Seuls les invités HVM et PVH qui utilisent la pagination assistée par le matériel (HAP) peuvent exploiter la faille. Les conséquences possibles sont une élévation de privilèges, un déni de service touchant l’ensemble de l’hôte et des fuites d’informations.",
+   "contexte": "Xen est un hyperviseur open source utilisé pour faire cohabiter plusieurs systèmes sur un même calculateur, y compris dans des équipements embarqués qui isolent des fonctions de criticités différentes. Les invités HVM sont des machines virtuelles entièrement virtualisées ; les invités PVH combinent virtualisation matérielle et interfaces paravirtualisées. Les processeurs Arm ne sont pas concernés par cet avis.",
+   "impact_avere": "Un produit x86 qui embarque Xen et accueille des invités HVM ou PVH doit recevoir les correctifs de l’avis XSA-535.",
+   "impact_potentiel": "Une isolation entre fonctions de criticités différentes reposant sur Xen pourrait être franchie par un invité compromis.",
+   "a_verifier": [
+    "Nos produits embarquent-ils Xen sur x86 ?",
+    "Nos invités sont-ils de type HVM ou PVH avec HAP ?",
+    "Notre fournisseur de plate-forme a-t-il publié les correctifs ?"
+   ],
+   "papier": "Seuls les invités HVM et PVH qui utilisent la pagination assistée par le matériel, ou HAP, peuvent exploiter les failles. Les processeurs Arm ne sont pas concernés. {{3|Les trois failles portent les identifiants CVE-2026-119781 à CVE-2026-119783.}}\n\nUn hyperviseur sert à faire cohabiter plusieurs systèmes sur un même calculateur, y compris dans des équipements qui isolent des fonctions de criticités différentes.\n\nL’intégrateur d’un produit x86 qui embarque Xen doit appliquer les correctifs de l’avis. {{1|Une isolation entre fonctions reposant sur Xen pourrait être franchie par un invité compromis.}}"
+  },
+  "motif": "place de la version imprimable (débordement)"
+ },
+ {
+  "sujet": "zstd : une fuite de mémoire dans la décompression",
+  "mis_en_reserve": "2026-12-01",
+  "rubrique": "Sécurité de la chaîne d’approvisionnement",
   "cote": [
    1,
    1,
@@ -68,22 +120,22 @@
   "fiabilite": "B",
   "item": [
    {
-    "t": "MediaTek, ISO/IEC 5230 : le 18 novembre 2026, ce concepteur de semi-conducteurs, qui équipe près de 2 milliards d’appareils connectés par an, a annoncé sa conformité à la norme OpenChain de conformité des licences open source ("
+    "t": "zstd : selon un message du 24 novembre 2026 sur oss-security, les versions 1.5.1 à 1.5.7 de cette bibliothèque de compression peuvent exposer le contenu d’un tampon interne dans les données décompressées ; la version 1.6.0 corrige la faille ("
    },
    {
-    "t": "OpenChain",
-    "href": "https://openchainproject.org/news/2026/11/18/mediatek-announces-openchain-iso-iec-5230-conformance"
+    "t": "oss-security",
+    "href": "https://www.openwall.com/lists/oss-security/2026/11/24/1"
    },
    {
     "t": ")."
    }
   ],
   "attrs": {
-   "date": "2026-11-18",
+   "date": "2026-11-24",
    "rappel": false,
    "themes": [
-    "licences",
-    "sbom"
+    "chaine",
+    "sca"
    ],
    "fiabilite": "B",
    "cote": [
@@ -93,77 +145,19 @@
    ]
   },
   "sum": {
-   "titre": "MediaTek se déclare conforme à ISO/IEC 5230",
-   "statut": "Conformité annoncée le 18 novembre 2026",
-   "fonctions": "Achats, juridique (licences), ingénierie électronique et logicielle",
-   "essentiel": "MediaTek, entreprise de semi-conducteurs sans usine, annonce sa conformité à OpenChain ISO/IEC 5230:2020, norme internationale de conformité des licences open source. Selon l’annonce, le logiciel open source est au cœur des écosystèmes de ses technologies, ce qui rend une conformité homogène essentielle pour l’entreprise et ses clients. La norme fournit un cadre commun de gestion des obligations de licence : responsabilités claires, processus définis et pratiques de conformité continues.",
-   "contexte": "ISO/IEC 5230 est issue de la spécification du projet OpenChain de la Linux Foundation ; elle est complétée par ISO/IEC 18974 pour la sécurité des composants open source.",
-   "impact_avere": "Un industriel qui intègre des puces MediaTek peut demander à ce fournisseur les éléments de conformité des licences du logiciel livré avec elles.",
-   "impact_potentiel": "La conformité à ISO/IEC 5230 pourrait devenir une exigence courante des contrats d’achat de composants électroniques.",
+   "titre": "zstd : une fuite de mémoire dans la décompression",
+   "statut": "Faille CVE-2026-124851, publiée le 24 novembre 2026 ; corrigée dans la version 1.6.0",
+   "fonctions": "PSIRT, ingénierie logicielle",
+   "essentiel": "Selon le message publié sur la liste oss-security, des données compressées spécialement construites peuvent faire apparaître dans la sortie décompressée le contenu d’un tampon interne de la bibliothèque Zstandard. La faille porte l’identifiant CVE-2026-124851. Les versions 1.5.1 à 1.5.7 sont touchées ; la version 1.6.0 corrige la faille. Aucune exploitation active n’a été relevée dans les sources consultées.",
+   "contexte": "Zstandard, ou zstd, est une bibliothèque de compression très répandue, souvent recopiée dans le code des logiciels qui l’utilisent, comme Brotli (voir le N° 5).",
+   "impact_avere": "Les produits qui décompressent des données reçues de l’extérieur avec zstd doivent passer en 1.6.0, y compris lorsque la bibliothèque est recopiée dans le code d’un autre composant.",
+   "impact_potentiel": "Des données sensibles présentes en mémoire, comme des clés ou des données d’autres sessions, pourraient fuiter vers l’expéditeur de données compressées piégées.",
    "a_verifier": [
-    "Nos fournisseurs de composants électroniques se déclarent-ils conformes à ISO/IEC 5230 ?",
-    "Nos contrats exigent-ils la liste des licences du logiciel livré ?"
+    "Nos SBOM repèrent-ils les copies de zstd intégrées à d’autres composants ?",
+    "Nos produits décompressent-ils des données non fiables ?"
    ],
-   "papier": "Selon l’annonce, le logiciel open source est au cœur des écosystèmes de ses technologies, ce qui rend une conformité homogène essentielle pour l’entreprise et ses clients.\n\nLa norme fournit un cadre commun de gestion des obligations de licence : responsabilités claires, processus définis, pratiques de conformité continues. {{3|La conformité « reflète notre engagement envers une gestion responsable de l’open source », déclare Tiger Hsu, qui dirige le bureau open source de l’entreprise.}}\n\nL’industriel qui intègre ces puces peut demander à son fournisseur les éléments de conformité des licences du logiciel livré. {{1|La norme pourrait devenir une exigence courante des contrats d’achat de composants.}}"
+   "papier": "Des données compressées spécialement construites peuvent faire apparaître, dans la sortie décompressée, le contenu d’un tampon interne de la bibliothèque.\n\nZstandard est très répandue et souvent recopiée dans le code d’autres composants, ce qui la rend difficile à repérer. {{3|Le cas de Brotli, exploité en octobre, l’a montré.}}\n\nLe fabricant doit rechercher zstd dans ses SBOM, copies intégrées comprises, et passer en 1.6.0 les produits qui décompressent des données reçues de l’extérieur. {{1|Des données sensibles en mémoire pourraient sinon fuiter vers l’expéditeur.}}"
   },
-  "motif": "place de la version imprimable et budget de lecture"
- },
- {
-  "sujet": "ITAR : le DTAG se réunit le 15 décembre",
-  "mis_en_reserve": "2026-11-24",
-  "rubrique": "Commerce international",
-  "cote": [
-   1,
-   1,
-   3
-  ],
-  "fiabilite": "A",
-  "item": [
-   {
-    "t": "ITAR, DTAG : selon un avis publié au Federal Register le 23 novembre 2026, le comité consultatif du département d’État se réunira en ligne le 15 décembre, notamment sur une liste de technologies de défense exportables vers des alliés sans licence par transaction ("
-   },
-   {
-    "t": "Federal Register",
-    "href": "https://www.federalregister.gov/documents/2026/11/23/2026-23775/defense-trade-advisory-group-notice-of-open-meeting"
-   },
-   {
-    "t": ", "
-   },
-   {
-    "t": "govinfo",
-    "href": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm"
-   },
-   {
-    "t": ")."
-   }
-  ],
-  "attrs": {
-   "date": "2026-11-23",
-   "rappel": false,
-   "themes": [
-    "export-us"
-   ],
-   "fiabilite": "A",
-   "cote": [
-    1,
-    1,
-    3
-   ]
-  },
-  "sum": {
-   "titre": "ITAR : le DTAG se réunit le 15 décembre",
-   "statut": "Avis de réunion publié le 23 novembre 2026 ; réunion en ligne le 15 décembre 2026, inscription jusqu’au 11 décembre",
-   "fonctions": "Contrôle des exportations, juridique, direction commerciale",
-   "essentiel": "Le *{en}Defense Trade Advisory Group* tiendra une réunion ouverte en ligne le mardi 15 décembre 2026, de 10 h à 13 h. Quatre sujets sont annoncés : accroître l’usage de l’exemption de la section 126.4 de l’ITAR, pour les opérations menées par ou pour le gouvernement américain ; structurer une liste commune de technologies et capacités de défense exportables sans licence par transaction vers des alliés désignés, par exemple de l’OTAN ; réformer la procédure de transfert à des tiers pour supprimer des demandes redondantes des clients des ventes militaires à l’étranger ; recueillir des avis sur les critères et la liste des ventes réservées aux accords d’État à État.",
-   "contexte": "Le département d’État a aussi proposé, le 1er octobre 2026, de réviser la liste des munitions des États-Unis ; les commentaires sont reçus jusqu’au 30 novembre.",
-   "impact_avere": "La réunion est consultative : elle ne modifie pas les obligations de l’ITAR.",
-   "impact_potentiel": "Une liste de technologies exportables sans licence par transaction vers des alliés pourrait, si elle était adoptée, alléger les autorisations de réexportation de composants américains.",
-   "a_verifier": [
-    "Nos produits intègrent-ils des articles soumis à l’ITAR ?",
-    "Suivons-nous les travaux sur les transferts à des tiers ?"
-   ],
-   "papier": "La réunion, ouverte et en ligne, se tiendra de 10 h à 13 h ; l’inscription est ouverte jusqu’au 11 décembre.\n\nQuatre sujets sont annoncés : l’usage de l’exemption de la section 126.4, pour les opérations menées par ou pour le gouvernement américain ; une liste commune de technologies exportables vers des alliés désignés, par exemple de l’OTAN ; la réforme des transferts à des tiers, pour supprimer des demandes redondantes des clients des ventes militaires à l’étranger ; les critères des ventes réservées aux accords d’État à État.\n\nLa réunion est consultative et ne modifie pas l’ITAR. {{1|Une liste de technologies exportables sans licence par transaction pourrait alléger les autorisations de réexportation.}}"
-  },
-  "motif": "place de la version imprimable et budget de lecture"
+  "motif": "place de la version imprimable (débordement)"
  }
 ]

@@ -208,4 +208,10 @@ G = [
 (r"SCTP", "SCTP", "Stream Control Transmission Protocol : protocole de transport du noyau Linux, utilisé surtout dans les télécommunications.", None),
 (r"FreeMarker", "FreeMarker", "Moteur de gabarits open source pour Java, projet de la fondation Apache.", "https://freemarker.apache.org/"),
 (r"agent-framework", "agent-framework", "Paquet Python de Microsoft pour construire des agents d'intelligence artificielle.", "https://pypi.org/project/agent-framework/"),
+(r"MCP", "MCP", "Model Context Protocol : protocole ouvert qui relie des agents d'intelligence artificielle à des outils et à des sources de données externes.", "https://modelcontextprotocol.io/"),
+(r"NFS2ROOT", "NFS2ROOT", "Nom donné à la faille CVE-2026-99362 du serveur NFS du noyau Linux, qui permet d'obtenir à distance les droits root sans authentification.", "https://www.openwall.com/lists/oss-security/2026/11/28/2"),
+(r"NFS", "NFS", "Network File System : protocole de partage de fichiers en réseau, dont le noyau Linux intègre un serveur (nfsd).", None),
+(r"GEA001", "GEA001", "Autorisation générale britannique d'exportation de biens à double usage, issue de l'annexe IIa du règlement européen assimilé ; supprimée le 1er décembre 2026.", "https://www.legislation.gov.uk/uksi/2026/1150/made"),
+(r"SQL", "SQL", "Structured Query Language : langage d'interrogation des bases de données ; une injection SQL détourne une requête pour lire ou modifier des données.", None),
+(r"XML", "XML", "Extensible Markup Language : format de texte structuré par balises, utilisé pour échanger des données entre logiciels.", None),
 ]
