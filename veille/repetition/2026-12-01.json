@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-01",
+ "commit": "57e466957b44c968e07aead3e5970046cbf07f7f",
+ "le": "2026-12-01T03:47:56Z",
+ "verdict": "verte",
+ "motifs": [],
+ "script": "766c5a02c0534022f760b26aea879228ecf037ef4d3a63132e9146e62c657d3b",
+ "sources": "1db94ee1536f38a6d65fe645b6917de33d58b2c794c4db7df3965fc8d212e7c1",
+ "controle": {
+  "code": 0,
+  "erreurs": [],
+  "avertissements": [
+   "agenda, ligne 1 : synthèse de 98 mots (170 à 245 visés)",
+   "Lien non vérifiable (403) : https://dodcio.defense.gov/CMMC/",
+   "Lien non vérifiable (403) : https://www.iso.org/",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 13, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 14, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 25, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 29, https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 30, https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 31, https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 32, https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 33, https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 34, https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 35, https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 70, https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 226, https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 227, https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 228, https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 229, https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 265, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 275, https://eur-lex.europa.eu/eli/dir/2026/2383/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 276, https://eur-lex.europa.eu/eli/dir/2026/2383/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 286, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 287, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 288, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 289, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 290, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 291, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 292, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 293, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 334, https://sfconservancy.org/static/docs/software-freedom-conservancy-v-vizio-complaint-2021-10-19.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 366, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 369, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 372, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 411, https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 413, https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 414, https://www.enisa.europa.eu/sites/default/files/2026-06/SBOM%20Adoption%20State%20of%20Play%202026.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 415, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 418, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 426, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 430, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 451, https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 459, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 460, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 461, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 462, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 463, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+  ]
+ },
+ "ecarter": {
+  "date": "2026-12-01",
+  "echecs": 0,
+  "extraits_retrouves": 428,
+  "illisibles": [
+   {
+    "affirmation": 13,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 14,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 25,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 29,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng"
+   },
+   {
+    "affirmation": 30,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng"
+   },
+   {
+    "affirmation": 31,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng"
+   },
+   {
+    "affirmation": 32,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng"
+   },
+   {
+    "affirmation": 33,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng"
+   },
+   {
+    "affirmation": 34,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng"
+   },
+   {
+    "affirmation": 35,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+   },
+   {
+    "affirmation": 70,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+   },
+   {
+    "affirmation": 226,
+    "raison": "PDF",
+    "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf"
+   },
+   {
+    "affirmation": 227,
+    "raison": "PDF",
+    "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf"
+   },
+   {
+    "affirmation": 228,
+    "raison": "PDF",
+    "url": "https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf"
+   },
+   {
+    "affirmation": 229,
+    "raison": "PDF",
+    "url": "https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf"
+   },
+   {
+    "affirmation": 265,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 275,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2026/2383/oj/eng"
+   },
+   {
+    "affirmation": 276,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2026/2383/oj/eng"
+   },
+   {
+    "affirmation": 286,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 287,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 288,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 289,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 290,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 291,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 292,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 293,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 334,
+    "raison": "PDF",
+    "url": "https://sfconservancy.org/static/docs/software-freedom-conservancy-v-vizio-complaint-2021-10-19.pdf"
+   },
+   {
+    "affirmation": 366,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 369,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 372,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 411,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+   },
+   {
+    "affirmation": 413,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+   },
+   {
+    "affirmation": 414,
+    "raison": "PDF",
+    "url": "https://www.enisa.europa.eu/sites/default/files/2026-06/SBOM%20Adoption%20State%20of%20Play%202026.pdf"
+   },
+   {
+    "affirmation": 415,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 418,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 426,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 430,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+   },
+   {
+    "affirmation": 451,
+    "raison": "PDF",
+    "url": "https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf"
+   },
+   {
+    "affirmation": 459,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 460,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 461,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 462,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   },
+   {
+    "affirmation": 463,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965"
+   }
+  ],
+  "elements": [],
+  "sans_element": [],
+  "podcast_affirmations": [],
+  "sujets_podcast": []
+ },
+ "podcast": {
+  "code": 0,
+  "sortie": "2026-12-01 : 44 répliques, 1239 mots (≈ 8 min)"
+ },
+ "essai_audio": {
+  "code": 0,
+  "controle": "en écart",
+  "sortie": "2026-12-01 : 44 répliques, 1239 mots, 6 requête(s) (essai à blanc)\n  requête 1/6 (1364 caractères) : Ouverture, Responsabilité produit : le logiciel entre dans le champ\n  requête 2/6 (975 caractères) : Responsabilité produit : ce qui change\n  requête 3/6 (1376 caractères) : Linux : la faille NFS2ROOT\n  requête 4/6 (1698 caractères) : Export : trois changements en une semaine, Export : la liste noire américaine\n  requête 5/6 (934 caractères) : Quantum Act : préparer l’après-quantique\n  requête 6/6 (1492 caractères) : Licences : réécrire avec l’IA, Date à retenir, Clôture\n2026-12-01 : essai à blanc terminé : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-01/out/episode.m4a (9.2 min), contrôle en écart ; rapport : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-01/qc_report.md. Aucun fichier écrit dans content/."
+ },
+ "solde": {
+  "date": "2026-12-01",
+  "besoin": 9415,
+  "reste": 35960,
+  "raz": "04/12/2026",
+  "suffisant": true,
+  "raison": ""
+ },
+ "duree_s": 458
+}

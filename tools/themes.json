@@ -201,6 +201,16 @@
     "date": "2026-11-23",
     "texte": "Correctif de NoisyTCP dans les branches 5.10, 5.15, 6.1 et 6.6 du noyau Linux",
     "poids": 2
+   },
+   {
+    "date": "2026-11-27",
+    "texte": "GeoServer et GeoTools : deux failles inscrites au catalogue KEV de la CISA",
+    "poids": 1
+   },
+   {
+    "date": "2026-11-28",
+    "texte": "NFS2ROOT : faille du serveur NFS du noyau Linux permettant un accès root à distance (CVE-2026-99362)",
+    "poids": 2
    }
   ]
  },
@@ -267,13 +277,23 @@
     "poids": 3
    },
    {
+    "date": "2026-11-25",
+    "texte": "France : projet de loi n° 192, habilitation à transposer par ordonnance la directive (UE) 2026/2383 dans un délai d’un an",
+    "poids": 2
+   },
+   {
     "date": "2026-12-01",
-    "texte": "Royaume-Uni : entrée en vigueur prévue du SI 2026/1150 (listes de contrôle mises à jour)",
+    "texte": "Royaume-Uni : entrée en vigueur du SI 2026/1150 (listes de contrôle mises à jour, suppression de GEA001)",
     "poids": 3
    },
    {
     "date": "2026-12-01",
     "texte": "Singapour : application du Strategic Goods (Control) Order 2026",
+    "poids": 2
+   },
+   {
+    "date": "2027-04-01",
+    "texte": "Royaume-Uni : fin de la période transitoire de l’autorisation générale GEA001",
     "poids": 2
    },
    {
@@ -305,6 +325,11 @@
     "poids": 3
    },
    {
+    "date": "2026-11-25",
+    "texte": "Entity List : sept entités de Malaisie, de Singapour et de Thaïlande inscrites pour détournement de puces de calcul avancé",
+    "poids": 2
+   },
+   {
     "date": "2026-11-30",
     "texte": "Fin des commentaires sur la révision de la liste USML proposée par le département d’État (ITAR)",
     "poids": 2
@@ -312,6 +337,11 @@
    {
     "date": "2026-12-15",
     "texte": "Réunion publique du DTAG, comité consultatif de l’ITAR",
+    "poids": 1
+   },
+   {
+    "date": "2026-12-23",
+    "texte": "Entity List : fin de la clause transitoire pour les envois en route vers les sept entités inscrites le 25 novembre",
     "poids": 1
    },
    {
@@ -419,6 +449,11 @@
     "date": "2026-11-17",
     "texte": "Adoption de la loi Résilience en première lecture par l’Assemblée nationale (464 voix contre 64)",
     "poids": 2
+   },
+   {
+    "date": "2026-11-25",
+    "texte": "Proposition de Quantum Act : cryptographie post-quantique exigée dans certains achats publics des entités relevant de NIS2",
+    "poids": 1
    }
   ],
   "statut": "Projet de loi de transposition adopté par le Sénat le 12 mars 2025, puis, avec modifications, par l’Assemblée nationale le 17 novembre 2026 ; commission mixte paritaire possible (procédure accélérée)"
@@ -445,6 +480,11 @@
     "poids": 2
    },
    {
+    "date": "2026-11-25",
+    "texte": "France : projet de loi n° 192, habilitation à désigner par ordonnance les autorités compétentes et à organiser les bacs à sable",
+    "poids": 2
+   },
+   {
     "date": "2026-12-02",
     "texte": "Marquage des contenus générés par IA (article 50, paragraphe 2)",
     "poids": 3
@@ -467,6 +507,16 @@
   "court": "Responsabilité produit",
   "reference": "Directive (UE) 2024/2853",
   "chronologie": [
+   {
+    "date": "2024-11-18",
+    "texte": "Publication de la directive (UE) 2024/2853 au Journal officiel de l’UE",
+    "poids": 3
+   },
+   {
+    "date": "2026-11-25",
+    "texte": "France : projet de loi n° 192 déposé au Sénat, habilitation à transposer la directive par ordonnance dans les neuf mois",
+    "poids": 2
+   },
    {
     "date": "2026-12-09",
     "texte": "Date limite de transposition de la directive",
@@ -514,6 +564,11 @@
     "date": "2026-11-19",
     "texte": "LLVM déclare achevé son relicenciement sous Apache-2.0 avec l’exception LLVM",
     "poids": 2
+   },
+   {
+    "date": "2026-11-25",
+    "texte": "SFC contre Vizio : audience attendue à la mi-février selon la SFC",
+    "poids": 1
    }
   ]
  },

@@ -1,0 +1,28 @@
+{
+ "n": 9,
+ "date_iso": "2026-12-01",
+ "date_long": "Mardi 1er décembre 2026",
+ "date": "1er décembre 2026",
+ "site": "https://revue.dejeun.es/",
+ "toc": [
+  "À la une",
+  "SBOM et normes",
+  "Outils",
+  "Chaîne d’approvisionnement",
+  "Commerce international",
+  "France et UE",
+  "Licences",
+  "Agenda"
+ ],
+ "redaction": "Anthropic Claude Opus 5.5",
+ "agenda_refs": [
+  "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+  "https://www.senat.fr/leg/etudes-impact/pjl26-192-ei/pjl26-192-ei.html",
+  "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+  "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "https://eur-lex.europa.eu/eli/reg/2024/2847/oj"
+ ]
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "e5.0",
+  "article": "Responsabilité du fait des produits : une transposition par ordonnance",
+  "message": "Le logiciel intégré entre dans la responsabilité du fait des produits : le fabricant en répondra, même sans faute.",
+  "repere": "un gros robot ménager (une machine à laver) avec une fente de carte mémoire, symbole du produit qui embarque du logiciel",
+  "action": "un juge en robe tient le fabricant par la manche et pointe une disquette qui sort de la machine fumante",
+  "brief": "Simple wide scene, thick bold outlines, two characters and one object, no background. Center: a big washing machine with a small screen, smoking a little, a large floppy disk sticking out of a slot on its front. Right: a French judge in a black robe with a white jabot points firmly at the floppy disk with one hand and with the other holds the sleeve of a worried manufacturer in overalls standing on the left. Faces fully drawn: judge stern, manufacturer worried. Orange on the floppy disk.",
+  "alt": "Un juge désigne la disquette qui dépasse d’une machine à laver fumante et retient par la manche le fabricant inquiet.",
+  "format": "3:2",
+  "texte": false,
+  "legendes": [],
+  "candidats": 2,
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e5.0.svg",
+  "source": "e5.0-2.svg"
+ },
+ {
+  "id": "e8.0",
+  "secours": true,
+  "article": "OpenChain : la conformité des serveurs MCP",
+  "message": "Les serveurs qui branchent l’IA sur des outils doivent passer par le contrôle de conformité, comme tout composant.",
+  "repere": "un robot d’IA qui tient une grosse prise électrique",
+  "action": "une juriste avec un tampon arrête le robot avant qu’il ne branche sa prise et lui demande son autorisation",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left: a friendly round robot holds a big electric plug on a cable, about to plug it into a large wall socket. Right: a woman lawyer in a jacket holds up a big rubber stamp in one hand and raises the other hand to say wait, pointing at a blank form on a clipboard. Faces fully drawn: robot surprised, lawyer calm and firm. Orange on the plug.",
+  "alt": "Une juriste, tampon à la main, arrête un robot qui s’apprête à brancher sa prise et lui montre un formulaire.",
+  "format": "3:2",
+  "texte": false,
+  "legendes": [],
+  "candidats": 1,
+  "modele": "recraftv4_styles_vector"
+ },
+ {
+  "id": "e17.0",
+  "article": "Royaume-Uni : les nouvelles listes de contrôle en vigueur",
+  "message": "Depuis le 1er décembre, le Royaume-Uni applique de nouvelles listes de contrôle : les exportateurs doivent revoir leurs classements.",
+  "repere": "un garde royal britannique à bonnet à poil",
+  "action": "le garde déroule une longue liste neuve devant un exportateur qui tient un carton",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left: a British royal guard with a tall bearskin hat unrolls a long new scroll that reaches the ground. Right: an exporter in a suit holding a cardboard box under his arm leans forward to read the scroll, scratching his head. Faces fully drawn: guard solemn, exporter puzzled. Orange on the scroll.",
+  "alt": "Un garde royal britannique déroule une longue liste devant un exportateur perplexe qui tient son carton.",
+  "format": "3:2",
+  "texte": false,
+  "legendes": [],
+  "candidats": 1,
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e17.0.svg",
+  "source": "e17.0-1.svg"
+ },
+ {
+  "id": "e14.0",
+  "article": "NFS2ROOT : le serveur NFS du noyau Linux exposé",
+  "message": "Une faille du serveur de fichiers de Linux laisse entrer un intrus jusqu’aux pleins pouvoirs : il faut fermer la porte.",
+  "repere": "le pingouin de Linux",
+  "action": "le pingouin se précipite pour fermer une porte numérotée par laquelle un cambrioleur se glisse avec un trousseau de clés",
+  "brief": "Simple wide scene, thick bold outlines, two characters and one door, no background. Center: a big door half open with a blank number plate. Left: a cartoon burglar in a striped shirt and eye mask slips through the door, holding a huge key ring. Right: a chubby penguin rushes towards the door to push it shut, wings outstretched. Faces fully drawn: burglar sneaky, penguin alarmed. Orange on the key ring.",
+  "alt": "Un pingouin se précipite pour refermer une porte par laquelle un cambrioleur se glisse avec un trousseau de clés.",
+  "format": "3:2",
+  "texte": false,
+  "legendes": [
+   {
+    "texte": "2049",
+    "point": [
+     0.5,
+     0.3
+    ],
+    "couleur": "navy"
+   }
+  ],
+  "candidats": 2,
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e14.0.svg",
+  "source": "e14.0-1.svg"
+ },
+ {
+  "id": "e20.2",
+  "article": "Quantum Act : la cryptographie post-quantique dans les achats publics",
+  "message": "L’UE veut que les administrations n’achètent plus que des produits prêts à changer de serrure face à l’ordinateur quantique.",
+  "repere": "un gros cadenas face à un ordinateur quantique en forme de lustre doré (cryostat)",
+  "action": "un acheteur public refuse un vieux cadenas et désigne un cadenas neuf à serrure interchangeable",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left: a large chandelier-like quantum computer (a stack of round golden plates connected by tubes) hangs from above, with a mischievous face. Center-right: a public buyer in a suit, standing at a counter, pushes back an old rusty padlock with one hand and with the other picks up a shiny new padlock whose lock cylinder is being swapped by a small key. Faces fully drawn: buyer determined, quantum machine sly. Orange on the new padlock.",
+  "alt": "Face à un ordinateur quantique malicieux, un acheteur public repousse un vieux cadenas et choisit un cadenas neuf à serrure interchangeable.",
+  "format": "3:2",
+  "texte": false,
+  "legendes": [],
+  "candidats": 2,
+  "modele": "recraftv4_styles_vector"
+ },
+ {
+  "id": "e23.0",
+  "article": "Réécrire un logiciel avec des agents d’IA : un protocole proposé",
+  "message": "Réécrire un logiciel avec l’IA ne suffit pas à échapper à sa licence : il faut prouver qu’on n’a pas recopié.",
+  "repere": "un robot copiste à son pupitre",
+  "action": "une avocate surprend le robot qui jette un coup d’œil au livre original posé à côté de sa copie",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left: a round robot sits at a school desk writing in a big notebook, but its head is turned to peek at an open book lying next to it. Right: a woman lawyer in a jacket, holding a magnifying glass, leans in and catches it in the act. Faces fully drawn: robot caught and embarrassed, lawyer amused but firm. Orange on the open book.",
+  "alt": "Une avocate, loupe à la main, surprend un robot qui recopie en jetant un œil sur un livre ouvert.",
+  "format": "3:2",
+  "texte": false,
+  "legendes": [],
+  "candidats": 1,
+  "modele": "recraftv4_styles_vector"
+ }
+]

@@ -1,0 +1,247 @@
+{
+ "titre": "Revue Software Compliance, numéro 9 : la responsabilité du fait des produits étendue au logiciel, la faille NFS2ROOT, les nouvelles règles d’export et le Quantum Act",
+ "description": "Numéro neuf : la France transposera par ordonnance la directive qui étend au logiciel la responsabilité du fait des produits, la faille NFS2ROOT du noyau Linux, les nouvelles listes de contrôle britannique et singapourienne, sept entités ajoutées à la liste noire américaine, le Quantum Act et la réécriture de logiciels par des agents d’IA.",
+ "repliques": [
+  {
+   "sujet": "Ouverture"
+  },
+  {
+   "v": "A",
+   "t": "Bonjour et bienvenue dans la revue de presse Software Compliance. Nous sommes le mardi premier décembre deux mille vingt-six, et voici le numéro neuf."
+  },
+  {
+   "v": "B",
+   "t": "Bonjour. Au programme : la responsabilité du fait des produits qui s’étend au logiciel, une faille sérieuse du noyau Linux, de nouvelles règles d’exportation au Royaume-Uni, à Singapour et aux États-Unis, l’Europe qui prépare la cryptographie post-quantique, et la réécriture de logiciels par des agents d’intelligence artificielle."
+  },
+  {
+   "sujet": "Responsabilité produit : le logiciel entre dans le champ",
+   "court": "Responsabilité produit",
+   "long": "Responsabilité du fait des produits",
+   "elements": [
+    "Responsabilité du fait des produits : dé"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "On commence par la une. Une directive européenne sur la responsabilité du fait des produits doit être transposée au plus tard le neuf décembre. De quoi parle-t-on ?"
+  },
+  {
+   "v": "B",
+   "t": "D’un régime ancien : quand un produit défectueux cause un dommage, le fabricant en répond, même sans faute. La nouvelle directive, publiée en novembre deux mille vingt-quatre, étend la notion de produit aux logiciels : systèmes d’exploitation, applications, systèmes d’intelligence artificielle, qu’ils soient intégrés dans un produit ou connectés à lui."
+  },
+  {
+   "v": "A",
+   "t": "Et la France, où en est-elle ?"
+  },
+  {
+   "v": "B",
+   "t": "Le vingt-cinq novembre, le Gouvernement a déposé au Sénat un projet de loi qui lui permet de transposer la directive par ordonnance, dans les neuf mois suivant la promulgation de la loi. Concrètement, le texte français arrivera après l’échéance européenne. L’ordonnance réécrira les articles du code civil sur les produits défectueux."
+  },
+  {
+   "sujet": "Responsabilité produit : ce qui change",
+   "suite": true
+  },
+  {
+   "v": "A",
+   "t": "[curious] Qu’est-ce qui change, pour un fabricant qui livre des équipements avec du logiciel dedans ?"
+  },
+  {
+   "v": "B",
+   "t": "Trois choses. D’abord, le logiciel intégré devient un produit à part entière. Ensuite, la notion de contrôle du fabricant tient compte des mises à jour : celui qui diffuse une mise à jour reste dans le jeu, et celui qui modifie substantiellement un produit en devient responsable. Enfin, la victime aura plus de facilités pour prouver le défaut, avec des présomptions et la possibilité d’obtenir des éléments de preuve."
+  },
+  {
+   "v": "A",
+   "t": "Et pour nous, concrètement ?"
+  },
+  {
+   "v": "B",
+   "t": "La directive s’appliquera aux produits mis sur le marché après le neuf décembre. Elle laisse très peu de marge aux États : on peut donc s’y préparer dès maintenant, sans attendre l’ordonnance. Il s’agit de repérer les produits concernés et de garder l’historique des mises à jour logicielles qu’on diffuse. Si une faille d’un logiciel intégré causait un dommage, la responsabilité sans faute du fabricant pourrait être engagée."
+  },
+  {
+   "sujet": "Linux : la faille NFS2ROOT",
+   "court": "NFS2ROOT",
+   "long": "NFS2ROOT : noyau Linux",
+   "elements": [
+    "Noyau Linux, NFS2ROOT : selon un message",
+    "GeoServer et GeoTools : le 27 novembre 2"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Passons à la sécurité. Une faille du noyau Linux a été baptisée NFS2ROOT. Ça sonne mal."
+  },
+  {
+   "v": "B",
+   "t": "Elle touche le serveur NFS du noyau, le service qui permet de partager des fichiers sur le réseau. Un attaquant, sans identifiant, peut obtenir à distance les droits root, c’est-à-dire le contrôle total de la machine. Elle est notée neuf virgule huit sur dix."
+  },
+  {
+   "v": "A",
+   "t": "Tous les systèmes Linux sont touchés ?"
+  },
+  {
+   "v": "B",
+   "t": "Non, seulement ceux qui font tourner ce serveur NFS, avec le port deux mille quarante-neuf accessible. Les noyaux corrigés sont disponibles. En attendant, le CERT-FR, le centre d’alerte de l’ANSSI, recommande de désactiver le service et de bloquer ce port."
+  },
+  {
+   "v": "A",
+   "t": "Et pour un fabricant ?"
+  },
+  {
+   "v": "B",
+   "t": "Il doit vérifier si ses images Linux activent ce serveur. Si oui : noyau corrigé, ou service désactivé. Aucune exploitation active n’a été relevée pour l’instant. Mais si elle l’était, la faille entrerait dans la déclaration prévue par le CRA, le règlement européen sur la cybersécurité des produits."
+  },
+  {
+   "v": "A",
+   "t": "D’autres failles exploitées cette semaine ?"
+  },
+  {
+   "v": "B",
+   "t": "Oui, deux failles de GeoServer, un serveur de données géographiques écrit en Java. L’agence américaine de cybersécurité les a inscrites dans son catalogue des vulnérabilités activement exploitées. L’une touche aussi la bibliothèque GeoTools, qu’on peut retrouver dans d’autres logiciels. Le SBOM, la liste des ingrédients d’un logiciel, permet de savoir si on l’embarque."
+  },
+  {
+   "sujet": "Export : trois changements en une semaine",
+   "court": "Export",
+   "long": "Export : Royaume-Uni, Singapour, États-Unis",
+   "elements": [
+    "Mise à jour, Royaume-Uni : en vigueur de",
+    "Mise à jour, Singapour : le Strategic Go",
+    "Entity List : selon une règle du BIS pub"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Côté export, il s’est passé beaucoup de choses ce premier décembre."
+  },
+  {
+   "v": "B",
+   "t": "Deux pays appliquent depuis ce matin leurs nouvelles listes de contrôle. Au Royaume-Uni, un nouveau texte met à jour les listes de biens militaires et à double usage. Il crée une entrée pour certaines bibliothèques logicielles et exclut d’une rubrique de contrôle des outils comme les débogueurs et les hyperviseurs."
+  },
+  {
+   "v": "A",
+   "t": "Il y a aussi une autorisation qui disparaît ?"
+  },
+  {
+   "v": "B",
+   "t": "Oui, une autorisation générale d’exportation, appelée GEA zéro zéro un, est supprimée. Seuls les exportateurs déjà enregistrés peuvent encore l’utiliser, jusqu’au premier avril deux mille vingt-sept. À Singapour, la nouvelle liste des biens stratégiques s’applique aussi depuis aujourd’hui, et les douanes préviennent que leurs anciens avis de classement peuvent être dépassés."
+  },
+  {
+   "v": "A",
+   "t": "Donc, pour nous, il faut reprendre les classements ?"
+  },
+  {
+   "v": "B",
+   "t": "C’est ça. Les entités britanniques d’un groupe français doivent appliquer les nouvelles listes. Et quand on fait transiter des logiciels ou des technologies par Singapour, il faut vérifier leurs classements au regard de la nouvelle liste."
+  },
+  {
+   "sujet": "Export : la liste noire américaine",
+   "suite": true
+  },
+  {
+   "v": "A",
+   "t": "Et du côté américain ?"
+  },
+  {
+   "v": "B",
+   "t": "Le BIS, le service du département du Commerce chargé des exportations, a inscrit sept entités de Malaisie, de Singapour et de Thaïlande sur sa liste noire. Il les accuse de risquer de détourner des puces de calcul avancé. Désormais, tout article soumis aux règles américaines, logiciels compris, ne peut leur être livré qu’avec une licence, et la réponse sera en principe négative."
+  },
+  {
+   "v": "A",
+   "t": "Les envois déjà partis ?"
+  },
+  {
+   "v": "B",
+   "t": "Ils peuvent être menés à terme jusqu’au vingt-trois décembre. Pour le service export, la consigne est simple : ajouter ces noms et leurs alias dans le filtrage des partenaires."
+  },
+  {
+   "sujet": "Quantum Act : préparer l’après-quantique",
+   "court": "Quantum Act",
+   "long": "Quantum Act : achats publics",
+   "elements": [
+    "Quantum Act : selon la proposition de rè"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "On reste en Europe avec un texte au nom futuriste : le Quantum Act."
+  },
+  {
+   "v": "B",
+   "t": "C’est une proposition de règlement de la Commission, publiée le vingt-cinq novembre. Elle prévoit que certaines administrations n’achètent plus de produits numériques que s’ils prennent en charge la cryptographie post-quantique, c’est-à-dire des algorithmes conçus pour résister à un futur ordinateur quantique."
+  },
+  {
+   "v": "A",
+   "t": "[thoughtful] Et si un produit n’a pas encore ces algorithmes ?"
+  },
+  {
+   "v": "B",
+   "t": "Il devrait au moins être crypto-agile : pouvoir changer d’algorithme sans être refondu, comme on change une serrure sans changer la porte. Et le fournisseur devrait présenter un plan de migration. Les systèmes quantiques purement militaires sont exclus."
+  },
+  {
+   "v": "A",
+   "t": "C’est déjà obligatoire ?"
+  },
+  {
+   "v": "B",
+   "t": "Non, ce n’est qu’une proposition : le Parlement européen et le Conseil doivent encore l’adopter. Mais un produit civil ou à double usage vendu à des administrations pourrait, un jour, devoir répondre à cette exigence."
+  },
+  {
+   "sujet": "Licences : réécrire avec l’IA",
+   "court": "Réécriture IA",
+   "long": "Licences : réécriture par IA",
+   "elements": [
+    "Réécriture par IA : dans un billet du 30"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Pour finir, les licences. Peut-on réécrire un logiciel libre avec des agents d’intelligence artificielle pour échapper à sa licence ?"
+  },
+  {
+   "v": "B",
+   "t": "C’est la question que pose Heather Meeker, avocate spécialiste des licences open source. Elle propose une méthode de salle blanche avec quatre équipes d’agents : une qui écrit la spécification, une qui filtre, une qui construit, une qui contrôle. Et tout est consigné."
+  },
+  {
+   "v": "A",
+   "t": "Pourquoi autant de précautions ?"
+  },
+  {
+   "v": "B",
+   "t": "Parce qu’il n’existe pas de salle blanche parfaite pour un logiciel open source : les modèles de code ont presque certainement été entraînés sur le code d’origine. Et réécrire dans un autre langage ne fait pas forcément disparaître la structure du programme initial. Son conseil : réécrire pour faire mieux, pas pour éviter les obligations du copyleft."
+  },
+  {
+   "v": "A",
+   "t": "Et pour nous ?"
+  },
+  {
+   "v": "B",
+   "t": "Si un fournisseur livre un composant réécrit par IA, présenté comme libre de toute obligation, il faut lui demander la preuve de sa méthode. Sans cette trace, l’auteur du programme d’origine pourrait faire valoir ses droits."
+  },
+  {
+   "sujet": "Date à retenir",
+   "court": "Agenda",
+   "long": "Date à retenir",
+   "elements": [
+    "8 décembre 2026 Suspension des alertes D"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Et si on ne devait retenir qu’une date ?"
+  },
+  {
+   "v": "B",
+   "t": "Le huit décembre. Ce jour-là, GitHub suspendra les alertes de vulnérabilités sur la plupart des dépôts sans activité depuis un an. Si vous gardez dans GitHub des composants peu modifiés mais toujours livrés, vérifiez avant cette date que les alertes resteront actives."
+  },
+  {
+   "sujet": "Clôture"
+  },
+  {
+   "v": "A",
+   "t": "C’est la fin de ce numéro neuf. Merci de nous avoir écoutés."
+  },
+  {
+   "v": "B",
+   "t": "Vous retrouverez toutes les sources et les synthèses sur le site de la revue. À la semaine prochaine."
+  }
+ ]
+}
