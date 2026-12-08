@@ -1,24 +1,110 @@
 {
  "date": "2026-12-08",
- "commit": "29fa968aee5764773789179fef5642858af8b3b8",
- "le": "2026-12-08T02:46:29Z",
- "verdict": "rouge",
- "motifs": [
-  "construction du site en échec",
-  "contrôle bloquant en échec (0 erreur(s))",
-  "4 affirmation(s) en échec (extrait introuvable ou non confirmée) : 2 élément(s) seraient écartés"
- ],
+ "commit": "9b61b91022241f35727cf1fe2deb18fa9277476b",
+ "le": "2026-12-08T03:49:19Z",
+ "verdict": "verte",
+ "motifs": [],
  "script": "2a178f338400645a253d7e2b4175b09dba816168733ce0287d7440c8ae5e4745",
- "sources": "a2e22a8f9ff9f32ad0da6be9dd7d9c30984d113a1e9e0f45ad9cdc7b091697ca",
+ "sources": "f3a3626a1f7b3f933afe66119f73066016972034455deace6cd3a2c04c2f0235",
  "controle": {
-  "code": 1,
+  "code": 0,
   "erreurs": [],
-  "avertissements": []
+  "avertissements": [
+   "Lien non vérifiable (403) : https://dodcio.defense.gov/CMMC/",
+   "Lien non vérifiable (429) : https://www.codesys.com/",
+   "Lien non vérifiable (403) : https://www.recht.bund.de/bgbl/1/2026/321/VO.html",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 1, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 3, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 4, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 6, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 7, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 8, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 9, https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 10, https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 11, https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 12, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 13, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 14, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 15, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 16, https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 17, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 18, https://www.wassenaar.org/wp-content/uploads/2026/12/Best-Practices-for-Implementing-Intangible-Transfer-of-Technology-Controls.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 19, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 30, https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 31, https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 32, https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 33, https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 161, https://store.codesys.com/media/n98_media_assets/files/2302000051/4/CODESYS%20Control%20Standard%20M_en.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 224, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 225, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 227, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 228, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 229, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 230, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 231, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 232, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 233, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 234, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 235, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 236, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 237, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 238, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 239, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 242, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 243, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 244, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 245, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 246, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 247, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 248, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 252, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 253, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 287, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 301, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 302, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 303, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 304, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 305, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 306, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 307, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 308, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 309, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 310, https://dserver.bundestag.de/brd/2026/0584-26.pdf",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 358, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 359, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 360, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 361, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 397, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 398, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 399, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 401, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 404, https://www.enisa.europa.eu/sites/default/files/2026-06/SBOM%20Adoption%20State%20of%20Play%202026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 407, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 408, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 409, https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 410, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 411, https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 412, https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 413, https://www.aalto.fi/sites/default/files/2025-11/EU-list-of-dual-use-items-%28Annex-1%29.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 414, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 436, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 437, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 438, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 439, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 440, https://public-inspection.federalregister.gov/2026-24867.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 441, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 442, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 443, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 444, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 448, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 455, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+   "Citation non vérifiable automatiquement (HTTPError) : affirmation 456, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1"
+  ]
  },
  "ecarter": {
   "date": "2026-12-08",
-  "echecs": 4,
-  "extraits_retrouves": 371,
+  "echecs": 0,
+  "extraits_retrouves": 375,
   "illisibles": [
    {
     "affirmation": 1,
@@ -426,59 +512,10 @@
     "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1"
    }
   ],
-  "elements": [
-   {
-    "kind": "ul",
-    "texte": "ort 100.0.0 : publiée le 3 décembre 2026, cette version de la boîte à outils d'analyse des composants et des licences rend plus stricte la correspondance des id",
-    "affirmations": [
-     {
-      "n": 90,
-      "raison": "extrait introuvable",
-      "affirmation": "Essentiel et papier : quatre changements incompatibles du modèle de données.",
-      "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
-      "ou": "synthese"
-     }
-    ]
-   },
-   {
-    "kind": "ul",
-    "texte": "trivy 0.77.0 : publiée le 1er décembre 2026, cette version du scanner de vulnérabilités ajoute des contrôles expérimentaux des certificats et des clés faibles e",
-    "affirmations": [
-     {
-      "n": 105,
-      "raison": "extrait introuvable",
-      "affirmation": "Lecture des magasins PKCS#12 et JKS, dont cacerts.",
-      "url": "https://github.com/aquasecurity/trivy/discussions/11808",
-      "ou": "article"
-     },
-     {
-      "n": 110,
-      "raison": "extrait introuvable",
-      "affirmation": "Essentiel et papier : clé privée EC devinable, seul contrôle critique.",
-      "url": "https://github.com/aquasecurity/trivy/discussions/11808",
-      "ou": "synthese"
-     }
-    ]
-   }
-  ],
-  "sans_element": [
-   {
-    "n": 424,
-    "raison": "extrait introuvable",
-    "affirmation": "Trivy 0.77.0 publiée le 1er décembre.",
-    "url": "https://github.com/aquasecurity/trivy/discussions/11808",
-    "ou": "podcast"
-   }
-  ],
-  "podcast_affirmations": [
-   424,
-   425,
-   426,
-   427
-  ],
-  "sujets_podcast": [
-   "IA et cryptographie : préparer l’agilité"
-  ]
+  "elements": [],
+  "sans_element": [],
+  "podcast_affirmations": [],
+  "sujets_podcast": []
  },
  "podcast": {
   "code": 0,
@@ -497,5 +534,5 @@
   "suffisant": true,
   "raison": ""
  },
- "duree_s": 1961
+ "duree_s": 557
 }
