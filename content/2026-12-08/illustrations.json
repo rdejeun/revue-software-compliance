@@ -56,7 +56,9 @@
   "texte": false,
   "legendes": [],
   "candidats": 1,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e14.0.svg",
+  "source": "e14.0-2.svg"
  },
  {
   "id": "e17.2",
