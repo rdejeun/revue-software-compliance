@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "commit": "9b61b91022241f35727cf1fe2deb18fa9277476b",
- "le": "2026-12-08T03:49:19Z",
+ "commit": "7866a6af807d00eb76d36277697756dfb374cebf",
+ "le": "2026-12-08T04:03:53Z",
  "verdict": "verte",
  "motifs": [],
  "script": "2a178f338400645a253d7e2b4175b09dba816168733ce0287d7440c8ae5e4745",
@@ -64,16 +64,12 @@
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 302, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 303, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 304, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
-   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 305, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 306, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 307, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 308, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 309, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (PDF) : affirmation 310, https://dserver.bundestag.de/brd/2026/0584-26.pdf",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 358, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
-   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 359, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
-   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 360, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
-   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 361, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
    "Citation non vérifiable automatiquement (PDF) : affirmation 397, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
    "Citation non vérifiable automatiquement (PDF) : affirmation 398, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
    "Citation non vérifiable automatiquement (PDF) : affirmation 399, https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
@@ -92,7 +88,6 @@
    "Citation non vérifiable automatiquement (PDF) : affirmation 438, https://public-inspection.federalregister.gov/2026-24867.pdf",
    "Citation non vérifiable automatiquement (PDF) : affirmation 439, https://public-inspection.federalregister.gov/2026-24867.pdf",
    "Citation non vérifiable automatiquement (PDF) : affirmation 440, https://public-inspection.federalregister.gov/2026-24867.pdf",
-   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 441, https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 442, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 443, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
    "Citation non vérifiable automatiquement (HTTPError) : affirmation 444, https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
@@ -534,5 +529,5 @@
   "suffisant": true,
   "raison": ""
  },
- "duree_s": 557
+ "duree_s": 321
 }
