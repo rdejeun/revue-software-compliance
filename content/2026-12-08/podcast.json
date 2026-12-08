@@ -1,0 +1,225 @@
+{
+ "titre": "Revue Software Compliance, numéro 10 : Wassenaar et la cryptographie post-quantique, la faille CODESYS, les licences ITAR et la responsabilité du fait des produits",
+ "description": "Numéro dix : les listes de Wassenaar mettent à jour les algorithmes post-quantiques, l’IA et la cryptographie vues par les agences américaines et l’ENISA, une faille critique du moteur d’automates CODESYS Control, l’objectif de cinquante jours pour les licences ITAR et la nouvelle loi allemande sur la responsabilité du fait des produits.",
+ "repliques": [
+  {
+   "sujet": "Ouverture"
+  },
+  {
+   "v": "A",
+   "t": "Bonjour et bienvenue dans la revue de presse Software Compliance. Nous sommes le mardi huit décembre deux mille vingt-six, et voici le numéro dix."
+  },
+  {
+   "v": "B",
+   "t": "Bonjour. Au programme : les listes de contrôle de Wassenaar et la cryptographie post-quantique, l’intelligence artificielle face au chiffrement, une faille critique dans un logiciel d’automates, des licences américaines plus rapides, et l’Allemagne qui fait entrer le logiciel dans la responsabilité du fait des produits."
+  },
+  {
+   "sujet": "Wassenaar : la cryptographie post-quantique",
+   "court": "Wassenaar",
+   "long": "Wassenaar : cryptographie post-quantique",
+   "elements": [
+    "Arrangement de Wassenaar : la plénière r"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "On commence par la une. Wassenaar, pour beaucoup, c’est un nom de ville. De quoi s’agit-il ici ?"
+  },
+  {
+   "v": "B",
+   "t": "De l’Arrangement de Wassenaar, le club des États qui s’entendent sur les listes de biens à double usage, ces biens civils qui peuvent aussi servir à des fins militaires. Leur plénière s’est réunie à Vienne le deux décembre, et ils ont adopté les listes deux mille vingt-six."
+  },
+  {
+   "v": "A",
+   "t": "Et qu’est-ce qui change pour le logiciel ?"
+  },
+  {
+   "v": "B",
+   "t": "La catégorie cinq, partie deux, celle de la sécurité de l’information, donne des exemples d’algorithmes post-quantiques, c’est-à-dire conçus pour résister à un futur ordinateur quantique. Ces exemples sont mis à jour : la liste cite désormais ML-KEM, NTRU, FrodoKEM, CSIDH, HQC et Classic McEliece. L’an dernier, elle citait encore des noms plus anciens, comme NewHope ou SIKE."
+  },
+  {
+   "v": "A",
+   "t": "[curious] Donc, dès demain, nos produits qui utilisent ML-KEM sont concernés ?"
+  },
+  {
+   "v": "B",
+   "t": "Pas tout de suite. Les listes de Wassenaar n’ont pas d’effet direct. L’Union européenne doit les reprendre dans l’annexe un de son règlement sur les biens à double usage, les États-Unis dans leur propre liste, et le Royaume-Uni dans sa liste consolidée. Aucune obligation nouvelle ne s’applique avant cette reprise."
+  },
+  {
+   "v": "A",
+   "t": "Et pour nous, concrètement ?"
+  },
+  {
+   "v": "B",
+   "t": "C’est le moment de recenser les produits et les logiciels qui mettent en œuvre ces algorithmes. Une fois l’annexe modifiée, leur classement pourrait être à revoir, surtout pour les produits conçus pour la transition post-quantique. À noter aussi : la catégorie quatre, celle des calculateurs, ne change pas."
+  },
+  {
+   "sujet": "IA et cryptographie : préparer l’agilité",
+   "court": "IA et cryptographie",
+   "long": "IA et cryptographie : l’agilité recommandée",
+   "elements": [
+    "IA et cryptographie : le 2 décembre 2026",
+    "Trivy 0.77.0 : publiée le 1er décembre 2"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Restons sur la cryptographie. Il paraît que l’intelligence artificielle inquiète les spécialistes du chiffrement ?"
+  },
+  {
+   "v": "B",
+   "t": "Le deux décembre, trois agences américaines, dont la NSA et la CISA, ont publié une déclaration commune. Selon elles, des modèles d’intelligence artificielle de pointe ont résolu des problèmes mathématiques jusque-là non résolus, ce qui touche les systèmes cryptographiques. Mais après avoir consulté les entreprises concernées, elles estiment que ces progrès ne menacent pas de façon immédiate et généralisée la cryptographie actuelle."
+  },
+  {
+   "v": "A",
+   "t": "Plutôt rassurant. Et l’Europe ?"
+  },
+  {
+   "v": "B",
+   "t": "Le sept décembre, l’ENISA, l’agence européenne de cybersécurité, a pris position. Elle dit suivre l’effet de ces progrès sur certains algorithmes post-quantiques, et elle recommande l’agilité cryptographique : concevoir un produit pour qu’il soit facile de changer d’algorithme ou de longueur de clé. Elle recommande aussi l’hybridation, qui combine algorithmes classiques et post-quantiques."
+  },
+  {
+   "v": "A",
+   "t": "Et par où commencer ?"
+  },
+  {
+   "v": "B",
+   "t": "Par l’inventaire. L’ENISA présente la cartographie des dépendances cryptographiques comme une première étape solide. Si le SBOM, c’est la liste des ingrédients d’un logiciel, l’inventaire cryptographique, c’est la liste de ses serrures. Un fabricant peut partir de ses SBOM pour le dresser. Et si un algorithme devait être affaibli, un produit incapable d’en changer par une simple mise à jour pourrait devoir être repris."
+  },
+  {
+   "sujet": "IA et cryptographie : les outils",
+   "suite": true
+  },
+  {
+   "v": "A",
+   "t": "Et des outils aident-ils déjà à faire cet inventaire ?"
+  },
+  {
+   "v": "B",
+   "t": "Oui. Le premier décembre, le scanner open source Trivy, en version zéro point soixante-dix-sept, a ajouté des contrôles expérimentaux des certificats et des clés faibles : par exemple une clé RSA de moins de deux mille quarante-huit bits, ou un certificat signé en SHA-1. Il lit aussi les magasins de clés de Java. Appliqués aux images des produits, ces contrôles pourraient révéler des clés faibles à remplacer avant livraison."
+  },
+  {
+   "sujet": "CODESYS : une faille dans les automates",
+   "court": "CODESYS",
+   "long": "CODESYS Control : faille critique",
+   "elements": [
+    "CODESYS Control : selon un avis du CERT@"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Passons à la sécurité. Une faille critique touche un logiciel que peu de gens connaissent : CODESYS Control. Qu’est-ce que c’est ?"
+  },
+  {
+   "v": "B",
+   "t": "C’est un moteur d’exécution d’automates, un logiciel propriétaire qui fait tourner les programmes de commande. Il est embarqué sous licence dans les automates de nombreux fabricants. Selon un avis du CERT VDE du trente novembre, relayé par le CERT-FR le sept décembre, une faille permet d’exécuter du code à distance, sans authentification."
+  },
+  {
+   "v": "A",
+   "t": "Sans mot de passe, donc ?"
+  },
+  {
+   "v": "B",
+   "t": "Exactement. Un paquet réseau forgé suffit, sans identifiants ni action de l’utilisateur. Son score de gravité est de neuf virgule huit sur dix. Les variantes Windows sont déjà corrigées. Les variantes Linux, elles, attendent une version quatre point vingt-quatre, prévue en décembre."
+  },
+  {
+   "v": "A",
+   "t": "Et pour nous, concrètement ?"
+  },
+  {
+   "v": "B",
+   "t": "Il faut rechercher ce composant dans les nomenclatures de nos équipements et de ceux de nos fournisseurs. En attendant le correctif, l’avis recommande de restreindre l’accès réseau aux services du protocole en ligne de CODESYS, par pare-feu et segmentation. Un équipement sous Linux déjà livré pourrait rester exposé jusqu’à sa mise à jour sur site."
+  },
+  {
+   "sujet": "ITAR : cinquante jours pour une licence",
+   "court": "ITAR",
+   "long": "ITAR : objectif de cinquante jours",
+   "elements": [
+    "ITAR : selon un avis du département d’Ét"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Direction les États-Unis. Le département d’État veut accélérer les licences ITAR. Rappelez-nous ce qu’est l’ITAR."
+  },
+  {
+   "v": "B",
+   "t": "C’est la réglementation américaine sur le commerce des armes. Elle soumet à licence les articles de défense de la liste des munitions, y compris les logiciels et les données techniques. Un avis publié le huit décembre, et applicable dès ce jour, fixe à la direction chargée de ces licences, la DDTC, un objectif : instruire les demandes en cinquante jours."
+  },
+  {
+   "v": "A",
+   "t": "Et si l’administration traîne ?"
+  },
+  {
+   "v": "B",
+   "t": "L’avis prévoit qu’un service du département d’État qui mène un réexamen interne doit en indiquer par écrit la nature et l’état dans les trente jours. À défaut, la licence peut être délivrée. Et la DDTC visera à approuver les demandes, sauf lacune administrative ou motif de refus prévu par l’ITAR."
+  },
+  {
+   "v": "A",
+   "t": "Bonne nouvelle pour nos fournisseurs américains ?"
+  },
+  {
+   "v": "B",
+   "t": "Possiblement : les autorisations dont ils dépendent pourraient arriver plus vite. Mais attention, le texte de l’ITAR ne change pas. Les logiciels et les données techniques de la liste des munitions restent soumis à licence."
+  },
+  {
+   "sujet": "Responsabilité produit : l’Allemagne prête",
+   "court": "Responsabilité produit",
+   "long": "Responsabilité du fait des produits",
+   "elements": [
+    "Responsabilité du fait des produits : l’"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Dernier grand sujet : la responsabilité du fait des produits. On en parlait la semaine dernière pour la France. Où en est-on ?"
+  },
+  {
+   "v": "B",
+   "t": "La directive européenne qui étend ce régime au logiciel devait être transposée au plus tard le neuf décembre. L’Allemagne est prête : sa nouvelle loi entre en vigueur le neuf décembre. Elle range les logiciels parmi les produits, sauf l’open source développé ou fourni hors d’une activité commerciale. Et un produit intégré à un autre reste un produit."
+  },
+  {
+   "v": "A",
+   "t": "Et la France ?"
+  },
+  {
+   "v": "B",
+   "t": "Le projet de loi qui habilite le Gouvernement à transposer par ordonnance a été déposé au Sénat le vingt-cinq novembre. Au sept décembre, sa fiche ne mentionne encore ni commission saisie ni date d’examen."
+  },
+  {
+   "v": "A",
+   "t": "Et pour un exportateur, concrètement ?"
+  },
+  {
+   "v": "B",
+   "t": "En Allemagne, l’ancienne loi continue de s’appliquer aux produits mis sur le marché jusqu’au huit décembre inclus. Après, c’est le nouveau régime. Il faut donc pouvoir prouver la date de mise sur le marché de chaque produit livré, puisque c’est elle qui détermine la loi applicable."
+  },
+  {
+   "sujet": "Date à retenir",
+   "court": "Agenda",
+   "long": "Date à retenir",
+   "elements": [
+    "10 décembre 2026 Commission mixte parita"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Et si on ne devait retenir qu’une date ?"
+  },
+  {
+   "v": "B",
+   "t": "Le dix décembre. Ce jour-là, à neuf heures et demie, sept sénateurs et sept députés se réunissent en commission mixte paritaire pour chercher un texte commun sur la loi Résilience, qui transpose notamment la directive NIS2. Tant que cette loi n’est pas promulguée, les obligations de NIS2 ne s’appliquent pas en droit français."
+  },
+  {
+   "sujet": "Clôture"
+  },
+  {
+   "v": "A",
+   "t": "C’est la fin de ce numéro dix. Merci de nous avoir écoutés."
+  },
+  {
+   "v": "B",
+   "t": "Retrouvez toutes les sources et les synthèses sur le site de la revue. À la semaine prochaine."
+  }
+ ]
+}

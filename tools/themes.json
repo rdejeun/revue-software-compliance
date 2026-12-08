@@ -123,6 +123,11 @@
     "date": "2026-11-06",
     "texte": "23 organisations demandent la citation rapide des normes EN IEC 62443 au titre du CRA",
     "poids": 1
+   },
+   {
+    "date": "2026-12-03",
+    "texte": "L’ENISA devient racine de premier niveau du programme CVE",
+    "poids": 2
    }
   ],
   "recherche": "SBOM et nomenclatures"
@@ -292,6 +297,16 @@
     "poids": 2
    },
    {
+    "date": "2026-12-02",
+    "texte": "Wassenaar : la 30e plénière adopte les listes 2026, qui mettent à jour les exemples d’algorithmes post-quantiques de la catégorie 5, partie 2",
+    "poids": 2
+   },
+   {
+    "date": "2026-12-29",
+    "texte": "Chine : entrée en vigueur du contrôle à l’exportation des robots à pattes et de leurs logiciels (annonce n° 63 de 2026)",
+    "poids": 2
+   },
+   {
     "date": "2027-04-01",
     "texte": "Royaume-Uni : fin de la période transitoire de l’autorisation générale GEA001",
     "poids": 2
@@ -335,6 +350,11 @@
     "poids": 2
    },
    {
+    "date": "2026-12-08",
+    "texte": "ITAR : la DDTC vise une instruction des licences en 50 jours (avis du département d’État)",
+    "poids": 2
+   },
+   {
     "date": "2026-12-15",
     "texte": "Réunion publique du DTAG, comité consultatif de l’ITAR",
     "poids": 1
@@ -352,6 +372,11 @@
    {
     "date": "2027-01-19",
     "texte": "Fin des commentaires sur la règle du BIS relative à l’accès à distance aux puces d’IA",
+    "poids": 2
+   },
+   {
+    "date": "2027-02-17",
+    "texte": "BIS : date limite des demandes d’autorisation des centres de données au titre de la règle sur l’accès à distance",
     "poids": 2
    }
   ]
@@ -454,9 +479,14 @@
     "date": "2026-11-25",
     "texte": "Proposition de Quantum Act : cryptographie post-quantique exigée dans certains achats publics des entités relevant de NIS2",
     "poids": 1
+   },
+   {
+    "date": "2026-12-10",
+    "texte": "Loi Résilience : réunion de la commission mixte paritaire",
+    "poids": 2
    }
   ],
-  "statut": "Projet de loi de transposition adopté par le Sénat le 12 mars 2025, puis, avec modifications, par l’Assemblée nationale le 17 novembre 2026 ; commission mixte paritaire possible (procédure accélérée)"
+  "statut": "Projet de loi de transposition adopté par le Sénat le 12 mars 2025, puis, avec modifications, par l’Assemblée nationale le 17 novembre 2026 ; commission mixte paritaire convoquée le 10 décembre 2026"
  },
  "ai-act": {
   "nom": "AI Act",
@@ -520,6 +550,11 @@
    {
     "date": "2026-12-09",
     "texte": "Date limite de transposition de la directive",
+    "poids": 3
+   },
+   {
+    "date": "2026-12-09",
+    "texte": "Allemagne : entrée en vigueur de la loi de transposition de la directive (UE) 2024/2853",
     "poids": 3
    }
   ]
