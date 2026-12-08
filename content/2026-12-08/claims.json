@@ -794,7 +794,7 @@
  {
   "affirmation": "Essentiel et papier : quatre changements incompatibles du modèle de données.",
   "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
-  "extrait": "refactor(model)!: Remove the legacy `scopeRoots` from `DependencyGraph`",
+  "extrait": "refactor(model)!: Remove the legacy scopeRoots from DependencyGraph",
   "ou": "synthese",
   "verifie": "confirmé",
   "raison": "WebFetch : quatre entrées sous « Breaking Changes », toutes fix(model)!/refactor(model)!.",
@@ -929,7 +929,7 @@
  {
   "affirmation": "Lecture des magasins PKCS#12 et JKS, dont cacerts.",
   "url": "https://github.com/aquasecurity/trivy/discussions/11808",
-  "extrait": "Trivy now reads certificates and private keys from PKCS#12 and JKS keystores, including the Java trust store `cacerts`.",
+  "extrait": "Trivy now reads certificates and private keys from PKCS#12 and JKS keystores, including the Java trust store cacerts.",
   "ou": "article",
   "verifie": "confirmé",
   "raison": "Lu avec WebFetch.",
@@ -974,7 +974,7 @@
  {
   "affirmation": "Essentiel et papier : clé privée EC devinable, seul contrôle critique.",
   "url": "https://github.com/aquasecurity/trivy/discussions/11808",
-  "extrait": "an EC private key is so small that it can be guessed (`CRYPTO-0005`, CRITICAL)",
+  "extrait": "an EC private key is so small that it can be guessed (CRYPTO-0005, CRITICAL)",
   "ou": "synthese",
   "verifie": "confirmé",
   "raison": "Lu avec WebFetch ; les autres contrôles sont MEDIUM ou HIGH.",
@@ -3814,7 +3814,7 @@
  {
   "affirmation": "Trivy 0.77.0 publiée le 1er décembre.",
   "url": "https://github.com/aquasecurity/trivy/discussions/11808",
-  "extrait": "0770-2026-12-01",
+  "extrait": "Trivy v0.77.0 is now available.",
   "ou": "podcast",
   "verifie": "confirmé",
   "raison": "Page GitHub non lisible par curl dans la session ; extrait lu via WebFetch.",
