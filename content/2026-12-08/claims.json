@@ -1,0 +1,4139 @@
+[
+ {
+  "affirmation": "Chapô général : Wassenaar met à jour les exemples d’algorithmes post-quantiques de ses listes de contrôle.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+  "extrait": "5.A.2.a. Technical Note 2.c. - update of the example algorithms",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô général : une faille critique de CODESYS Control attend son correctif pour Linux.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "Update the following products to version 4.24.0.0. The release of this version is planned in December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô Une : réunis à Vienne le 2 décembre, les États de Wassenaar ont adopté leurs listes 2026.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "took place in Vienna on 2 December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô Une : les listes de contrôle ont été mises à jour, dont les algorithmes de sécurité pour la cryptographie.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "updated and clarified Control List entries including those covering microwave amplifiers, hetero-structure semiconductors, security algorithms for cryptography",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô Une : reprise par l’UE, les États-Unis et le Royaume-Uni (le Royaume-Uni reprend les mises à jour de Wassenaar dans ses listes).",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "to reflect updates to controls on the exports of conventional weapons agreed through the multilateral export control regime known as the Wassenaar Arrangement",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Plénière réunie à Vienne le 2 décembre 2026.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "The 30th Wassenaar Arrangement (WA) Plenary meeting was chaired by Ambassador Ham Sangwook (Republic of Korea) and took place in Vienna on 2 December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "La plénière a adopté les listes 2026 (changements convenus par la plénière 2026).",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+  "extrait": "The following table outlines the changes agreed by the 2026 Plenary to the 2025 List of Dual-Use Goods & Technologies and Munitions List",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Catégorie 5, partie 2 : mise à jour des exemples d’algorithmes (5.A.2.a, note technique 2.c).",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+  "extrait": "Category 5 – Part 2 5.A.2.a. Technical Note 2.c. - update of the example algorithms",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Exemples post-quantiques : ML-KEM (CRYSTALS-Kyber), NTRU, FrodoKEM (réseaux euclidiens).",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+  "extrait": "Shortest vector or closest vector problems associated with lattices (e.g., ML-KEM (CRYSTALS-Kyber), NTRU, FrodoKEM)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Exemples post-quantiques : CSIDH (isogénies), HQC et Classic McEliece (codes).",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+  "extrait": "Finding isogenies between Supersingular elliptic curves (e.g., CSIDH); or 3. Decoding random codes (e.g., HQC, Classic McEliece)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Ces algorithmes sont qualifiés de post-quantiques.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+  "extrait": "An algorithm described by Technical Note 2.c. may be referred to as being post-quantum, quantum-safe or quantum-resistant",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Statut, essentiel, papier : 30e plénière, présidée par l’ambassadeur coréen Ham Sangwook.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "chaired by Ambassador Ham Sangwook (Republic of Korea)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Statut : listes publiées le 3 décembre (résumé des changements daté du 3 décembre 2026).",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+  "extrait": "LIST OF DUAL-USE GOODS & TECHNOLOGIES AND MUNITIONS LIST as of 3 December 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Essentiel et papier : retouche des entrées des amplificateurs hyperfréquences, semi-conducteurs à hétérostructure et algorithmes de sécurité pour la cryptographie.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "updated and clarified Control List entries including those covering microwave amplifiers, hetero-structure semiconductors, security algorithms for cryptography",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Essentiel et papier : la catégorie 4 (calculateurs) n’est pas modifiée.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+  "extrait": "Category 4 No amendments were made to Category 4",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Essentiel et papier : la liste 2025 citait NewHope, Frodo, NTRUEncrypt, Kyber, Titanium, SIKE, McEliece et Niederreiter.",
+  "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+  "extrait": "NewHope, Frodo, NTRUEncrypt, Kyber, Titanium); 2. Finding isogenies between Supersingular elliptic curves (e.g. Supersingular Isogeny Key Encapsulation); or 3. Decoding random codes (e.g. McEliece, Niederreiter)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Liste 2025 de Wassenaar non disponible en ligne (404) ; lu dans l’ordonnance singapourienne S 741/2026, qui reprend les listes 2025 des régimes (FAQ des douanes). SIKE y figure en toutes lettres (« Supersingular Isogeny Key Encapsulation »).",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Essentiel et papier : les bonnes pratiques sur les transferts intangibles de technologie sont amendées.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "updated its Best Practice Guidelines for Implementing Intangible Transfer of Technology Controls",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Papier : ces bonnes pratiques prévoient notamment la tenue de registres des transferts.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Best-Practices-for-Implementing-Intangible-Transfer-of-Technology-Controls.pdf",
+  "extrait": "The imposition of a requirement on industry, academia, and individuals to keep records, for an appropriate period of time, that clearly identify all controlled technology transferred",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Contexte et papier : la Lituanie présidera la plénière à partir du 1er janvier 2027.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "From 1 January 2027, Lithuania will assume the Chair of the Plenary",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Contexte et papier : les listes sont reprises par le Royaume-Uni dans sa liste (exemple de reprise nationale, sans effet direct de Wassenaar).",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "Regulations 7 to 17 amend Annex I, which lists dual-use goods, software and technology subject to export controls",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r"
+ },
+ {
+  "affirmation": "Depuis le 1er décembre 2026, le SI 2026/1150 s’applique.",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "These Regulations come into force on 1st December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "GEA001 prend fin le 1er avril 2027 (période transitoire).",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "Regulation 19 makes transitional provision for exporters registered on the date of coming into force of these Regulations to use that general export authorisation for a transitional period, ending on 1 April 2027",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "Statut : Export Control (Amendment) Regulations 2026, pris le 29 octobre 2026.",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "The Export Control (Amendment) Regulations 2026 Made 29th October 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "Essentiel : nouvelle note excluant de 5A004.b les débogueurs, hyperviseurs, extraction logique, chip-off ou JTAG, jailbreak ou rooting.",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "Note 2: 5A004.b. does not include: a. Debuggers, hypervisors; b. Items limited to logical data extraction; c. Data extraction items using chip-off or Joint Test Action Group (JTAG); or d. Items specially designed and limited to jailbreaking or rooting",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "Essentiel : nouvelle entrée 5E501 (bibliothèques pour les fonctions du 5A001.h).",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "Libraries” specially designed or modified to enable equipment to perform the functions of equipment specified in 5A001.h",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "Essentiel : suppression de l’annexe IIa (GEA001).",
+  "url": "https://www.legislation.gov.uk/uksi/2026/1150/made",
+  "extrait": "Omit Annex IIa (Assimilated General Export Authorisation No 001) to the Dual-Use Regulation",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "Contexte : l’avis aux exportateurs 2026/24 avait annoncé ces modifications (N° 7).",
+  "url": "https://revue.dejeun.es/2026-11-17/",
+  "extrait": "selon l’avis aux exportateurs 2026/24, mis à jour le 11 novembre 2026, le texte réglementaire SI 2026/1150",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "Contexte : depuis le 1er décembre, plus de nouvelles licences ouvertes de chiffrement (N° 8).",
+  "url": "https://revue.dejeun.es/2026-11-24/",
+  "extrait": "le Royaume-Uni cesse au 1 er décembre de délivrer de nouvelles licences ouvertes d’exportation de chiffrement",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Royaume-Uni : depuis le 1er décembre 202"
+ },
+ {
+  "affirmation": "Le Strategic Goods (Control) Order 2026 s’applique depuis le 1er décembre 2026.",
+  "url": "https://www.customs.gov.sg/businesses/strategic-goods-control-1/overview/legislation",
+  "extrait": "Strategic Goods (Control) Order 2026 (opens in new tab) , effective from 1 December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Singapour : le Strategic Goods (Control)"
+ },
+ {
+  "affirmation": "Des avis de classement antérieurs peuvent être devenus caducs ; reclasser les biens.",
+  "url": "https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf",
+  "extrait": "strategic goods technology may become outdated. You are advised to reclassify the goods, as appropriate",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Singapour : le Strategic Goods (Control)"
+ },
+ {
+  "affirmation": "Statut : S 741/2026, publié le 1er octobre 2026.",
+  "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+  "extrait": "First published in the Government Gazette, www.egazette.gov.sg, on 1 October 2026 at 5 pm",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Singapour : le Strategic Goods (Control)"
+ },
+ {
+  "affirmation": "Essentiel : abroge l’ordonnance de 2025.",
+  "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls741.pdf",
+  "extrait": "Revoke the Strategic",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Singapour : le Strategic Goods (Control)"
+ },
+ {
+  "affirmation": "Essentiel : Singapour s’appuie sur les listes 2025 des quatre régimes multilatéraux.",
+  "url": "https://isomer-user-content.by.gov.sg/174/34fb4a7d-1087-474f-add9-a6ad01b59b5a/Frequently%20Asked%20Questions.pdf",
+  "extrait": "Singapore takes reference from the 2025 control lists of the four Multilateral Export Control Regimes",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Singapour : le Strategic Goods (Control)"
+ },
+ {
+  "affirmation": "Essentiel : la réglementation vise la transmission électronique de technologies stratégiques.",
+  "url": "https://www.customs.gov.sg/businesses/strategic-goods-control-1/overview/legislation",
+  "extrait": "Any electronic transmission of controlled strategic goods technology in Singapore, such as via email or fax",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Singapour : le Strategic Goods (Control)"
+ },
+ {
+  "affirmation": "Chapô SBOM : l’ENISA devient l’une des trois racines du programme CVE.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "ENISA joins CISA and MITRE, a U.S. federally funded organisation, as the Program's three Top-Level -Roots",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô SBOM : les agences américaines, puis l’ENISA, appellent à préparer la cryptographie aux progrès de l’IA.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "ENISA has been monitoring the latest developments with regards to frontier AI and its potential impact on certain categories of post-quantum algorithms",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Le 3 décembre 2026, l’ENISA rejoint la CISA et MITRE comme racine de premier niveau.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "Press Release 3 Dec 2026 The European Union Agency for Cybersecurity (ENISA) joins CISA and MITRE as Top-Level Root (TL-Root)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Elle attribuera en dernier recours des CVE aux failles signalées aux CSIRT de l’UE.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "vulnerabilities that are reported to or observed either by ENISA or a member of the EU CSIRT Network and that are not covered by another CVE Numbering Authority's scope",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Essentiel : troisième racine de premier niveau ; autorité de numérotation de dernier recours.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "Now designated as a CVE Top-Level Root (TL-Root) and CVE Numbering Authority of Last Resort (CNA-LR)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Essentiel et papier : annonce finale à Paris, en marge de la plénière du groupe de travail cybersécurité du G7.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "The final announcement was made in the margins of the G7 Cybersecurity Working Group plenary meeting in Paris",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Essentiel et papier : comme racine, elle recrute, forme et supervise des autorités européennes.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "As CVE Root, ENISA recruits, trains, onboards and oversees European CNAs within its scope",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Essentiel et papier : plus de 30 autorités de numérotation relèvent déjà d’elle.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "There are currently over 30 CNAs under the ENISA Root",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Papier : l’ENISA était déjà racine (depuis 2025).",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "Role of ENISA as a CVE Root from 2025",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Statut, essentiel et papier : ralliement volontaire et progressif des autorités et racines européennes éligibles.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "Existing European CNAs and Roots eligible to join the ENISA TL-Root hierarchy will have the opportunity to transition voluntarily, through a phased and coordinated process",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Aucun calendrier n’est donné dans le communiqué (constat d’absence).",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Papier : comme racine de premier niveau, l’agence conduira sa propre hiérarchie.",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "with responsibility for the governance, coordination, and operational oversight of its own CVE hierarchy",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Contexte et papier : l’ENISA exploite la base européenne des vulnérabilités (EUVD).",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "European Vulnerability Database (EUVD)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : le 3 décembre 202"
+ },
+ {
+  "affirmation": "Le 2 décembre 2026, trois agences américaines (ONCD, NSA, CISA) publient une déclaration commune.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page lue avec WebFetch (curl : 403 Access Denied) ; date affichée « December 02, 2026 ».",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Les progrès des modèles d’IA ne menacent pas de façon immédiate et généralisée la cryptographie actuelle.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "do not present an immediate and widespread threat to that cryptography",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page lue avec WebFetch (curl : 403).",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Le 7 décembre, l’ENISA recommande l’agilité cryptographique.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "ENISA recommends a risk-based approach whereby ICT vendors invest in implementing crypto agility",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "L’ENISA recommande un inventaire (cartographie) des dépendances cryptographiques.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "Mapping of cryptographic dependencies via Cryptographic Bills of Materials or other means is a solid first step",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Statut : note de l’ENISA du 7 décembre 2026.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "News Item 7 Dec 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : des modèles d’IA de pointe ont résolu des problèmes mathématiques jusque-là non résolus.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "previously unsolved problems in the field of mathematics",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue avec WebFetch (curl : 403).",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel : après avoir consulté les entreprises concernées.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "in consultation with these technology companies",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue avec WebFetch (curl : 403).",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : renvoi au décret 14412 sur la transition post-quantique.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue avec WebFetch (curl : 403).",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Papier : elles appellent l’industrie et l’État à moderniser rapidement leurs infrastructures.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "expeditiously upgrade our digital infrastructure and cybersecurity capabilities",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue avec WebFetch (curl : 403).",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : l’ENISA suit l’effet de ces progrès sur certains algorithmes post-quantiques.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "its potential impact on certain categories of post-quantum algorithms and their robustness",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : l’ENISA recommande l’hybridation.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "Crypto hybridisation that combines two or more cryptographic methods or algorithms is recommended",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : l’ENISA renvoie aux recommandations des autorités nationales.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "ENISA advises that national authorities recommendations are followed",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "Contexte et papier : alignement des mécanismes cryptographiques agréés du groupe européen de certification, préparation post-quantique, cohérence avec le CRA.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "to align the Agreed Cryptographic Mechanisms (ACM) under the European Cybersecurity Certification Group and prepare it for the post-quantum era, also in line with Cyber Resilience Act provisions",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026"
+ },
+ {
+  "affirmation": "CycloneDX 2.0 : ratification par Ecma annoncée pour décembre 2026 ; version attendue à l’automne.",
+  "url": "https://cyclonedx.org/news/cyclonedx-v2.0-coming-soon",
+  "extrait": "CycloneDX 2.0, due this fall with Ecma International approval anticipated in December",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CycloneDX 2.0 : la ratification est anno"
+ },
+ {
+  "affirmation": "L’Assemblée générale d’Ecma siège les 8 et 9 décembre.",
+  "url": "https://ecma-international.org/meeting-calendar/",
+  "extrait": "GA 132nd meeting 08.12.2026 - 09.12.2026 Geneva, Switzerland",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CycloneDX 2.0 : la ratification est anno"
+ },
+ {
+  "affirmation": "ECMA-424 correspond encore à CycloneDX 1.7 (2e édition).",
+  "url": "https://ecma-international.org/publications-and-standards/standards/ecma-424/",
+  "extrait": "2nd edition, December 2025 This Standard defines the CycloneDX v1.7 Bill of materials specification",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CycloneDX 2.0 : la ratification est anno"
+ },
+ {
+  "affirmation": "Essentiel : extension aux modèles de menaces, registres de risques, inventaires de contrôles.",
+  "url": "https://cyclonedx.org/news/cyclonedx-v2.0-coming-soon",
+  "extrait": "A threat model can exist on its own, and likewise a risk register, a privacy profile, a control inventory",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CycloneDX 2.0 : la ratification est anno"
+ },
+ {
+  "affirmation": "Essentiel : provenance des composants physiques.",
+  "url": "https://cyclonedx.org/news/cyclonedx-v2.0-coming-soon",
+  "extrait": "the origins of its physical components",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CycloneDX 2.0 : la ratification est anno"
+ },
+ {
+  "affirmation": "L’approbation de 17 projets de l’ETSI devait s’achever entre mi-septembre et mi-novembre 2026.",
+  "url": "https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/",
+  "extrait": "The approval procedure will run until mid-September to mid-November 2026, depending on the vertical",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Aucun résultat d’approbation relevé au 1er décembre (constat d’absence).",
+  "ref": "Normes verticales du CRA : l’approbation"
+ },
+ {
+  "affirmation": "Statut et essentiel : procédure ouverte le 13 août 2026.",
+  "url": "https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/",
+  "extrait": "Sophia Antipolis, France, 13 August 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Normes verticales du CRA : l’approbation"
+ },
+ {
+  "affirmation": "Essentiel : 17 projets de normes verticales en enquête publique.",
+  "url": "https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/",
+  "extrait": "the availability of the 17 vertical final draft standards developed in the framework of the EU Cyber Resilience Act (CRA) and currently under Public Enquiry",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Normes verticales du CRA : l’approbation"
+ },
+ {
+  "affirmation": "Essentiel : série EN 304, numéros 617 à 627 et 631 à 636.",
+  "url": "https://www.cyberresilienceact.eu/news/etsi-17-cra-product-standards-public-enquiry-13-august-2026.html",
+  "extrait": "numbered EN 304 617 to EN 304 627 and EN 304 631 to EN 304 636",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Repris de l’édition précédente (lu avec WebFetch) ; la page refuse le client automatique.",
+  "ref": "Normes verticales du CRA : l’approbation"
+ },
+ {
+  "affirmation": "Statut et contexte : projets destinés à devenir des normes harmonisées.",
+  "url": "https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/",
+  "extrait": "These standards aim to become Harmonised Standards",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Normes verticales du CRA : l’approbation"
+ },
+ {
+  "affirmation": "Impact avéré : les projets sont publiés et consultables.",
+  "url": "https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/",
+  "extrait": "The 17 Final Draft standards under Public Enquiry are publicly available",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Normes verticales du CRA : l’approbation"
+ },
+ {
+  "affirmation": "Impact potentiel : les produits de défense sont exclus du CRA.",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+  "extrait": "Products with digital elements that are developed or modified exclusively for national security or defence purposes",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Normes verticales du CRA : l’approbation"
+ },
+ {
+  "affirmation": "Chapô Outils : ScanCode sépare sa base de licences de l’outil.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "Remove the licensedcode data and built license indexes from the main scancode-toolkit built wheel, and release them as seperate wheels which scancode-toolkit depends on",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô Outils : Trivy repère les clés et les certificats faibles.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "an RSA key is shorter than 2048 bits",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub lue avec WebFetch (curl : accès refusé)."
+ },
+ {
+  "affirmation": "ScanCode Toolkit 33.0.0 publiée le 1er décembre 2026.",
+  "url": "https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v33.0.0",
+  "extrait": "01 Dec",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch (« 01 Dec », année non affichée ; curl : accès refusé). Attention : le CHANGELOG du dépôt date la v33.0.0 du 2026-10-30 (date de préparation) ; la publication de la version est bien le 1er décembre.",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Base de licences et index de détection publiés dans deux paquets séparés, dont l’outil dépend.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "Remove the licensedcode data and built license indexes from the main scancode-toolkit built wheel, and release them as seperate wheels which scancode-toolkit depends on",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : paquets licensedcode-data et licensedcode-index.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "with the licensedcode-data and licensedcode-index being published in two seperate wheels",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : publication séparée de la base ; paquet principal nettement plus léger.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "This enables to release scancode licensedb data/index wheels seperately whenever necessary and also reduces the scancode wheel size greatly",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : listes de licences SPDX 3.28.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "including support for the SPDX License List 3.28",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : listes de licences SPDX 3.29.",
+  "url": "https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v33.0.0",
+  "extrait": "Update to Spdx license list 3.29 and update sync scripts",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch.",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : prise en charge du gestionnaire de paquets Python uv.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "Add support for the Python UV package manager",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : sortie JSON compacte.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "Add a new CLI option for a compact JSON output with ``--compact-json``",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : cache de résultats expérimental.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/CHANGELOG.rst",
+  "extrait": "Add experimental option for using cached results during scan time",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Essentiel et papier : l’option courte -c de --config-file disparaît.",
+  "url": "https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v33.0.0",
+  "extrait": "Drop -c short flag from --config-file to fix duplicate parameter warning",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch.",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Licence et papier : Apache-2.0 pour le code, CC-BY-4.0 pour les données de référence.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/README.rst",
+  "extrait": "* `Apache-2.0 `_ is the overall license. * `CC-BY-4.0 `_ applies to reference datasets.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Réseau et papier : les archives de version embarquent toutes les dépendances sauf Python.",
+  "url": "https://scancode-toolkit.readthedocs.io/en/latest/getting-started/installation/install-scancode-from-release-archives.html",
+  "extrait": "ScanCode archives come with packaged with all required dependencies except for Python that has to be downloaded and installed separately",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "Contexte : ScanCode, du projet AboutCode, détecte les licences, les droits d’auteur et les paquets.",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/scancode-toolkit/develop/README.rst",
+  "extrait": "ScanCode Toolkit is a set of code scanning tools that detect the origin (copyrights), license and vulnerabilities of code, packages and dependencies in a codebase. ScanCode Toolkit is an `AboutCode project `_.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ScanCode Toolkit 33.0.0 : publiée le 1er"
+ },
+ {
+  "affirmation": "ORT 100.0.0 publiée le 3 décembre 2026.",
+  "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
+  "extrait": "03 Dec 08:32",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch (année non affichée ; curl : accès refusé).",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "La correspondance des identifiants devient plus stricte.",
+  "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
+  "extrait": "fix(model)!: Make identifier version matching stricter",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Des configurations de paquets peuvent s’appliquer à moins de paquets.",
+  "url": "https://github.com/oss-review-toolkit/ort/commit/6ff42cfa7ebd826df4cb63775ecdd34653e2ee50",
+  "extrait": "The previous behavior was introduced for package configurations only to align their matching",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Commit lu avec WebFetch.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : quatre changements incompatibles du modèle de données.",
+  "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
+  "extrait": "refactor(model)!: Remove the legacy `scopeRoots` from `DependencyGraph`",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "WebFetch : quatre entrées sous « Breaking Changes », toutes fix(model)!/refactor(model)!.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : un identifiant sans nom ne correspond plus à un filtre qui précise un nom.",
+  "url": "https://github.com/oss-review-toolkit/ort/commit/6275c548b3d81b0b7f7ab12806ab47e864d0f5d3",
+  "extrait": "Ensure identifiers without a name do not match a matcher that specifies one.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Commit lu avec WebFetch.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : un identifiant sans version ne correspond plus à un filtre qui précise une version.",
+  "url": "https://github.com/oss-review-toolkit/ort/commit/6ff42cfa7ebd826df4cb63775ecdd34653e2ee50",
+  "extrait": "Do not match identifiers without a version against matchers that specify one",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Commit lu avec WebFetch.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : les choix de licences sont rapprochés comme les configurations de paquets.",
+  "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
+  "extrait": "Match package license choices like package configurations",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : correction d’une faille potentielle de l’outil de téléchargement.",
+  "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
+  "extrait": "Fix potential security issue in the download helper",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : un nom de fichier contenant « ../ » pouvait écrire hors du répertoire cible.",
+  "url": "https://github.com/oss-review-toolkit/ort/commit/d912c94ab7bd2f0eb9d1cbe265911e24812d663f",
+  "extrait": "Converting filename into File type gets rid of \"../\" in the path and added a check that resolved path",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Commit lu avec WebFetch (suite : « is not outside the target directory »).",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Essentiel et papier : méthode qui compare les dépendances de deux résultats.",
+  "url": "https://github.com/oss-review-toolkit/ort/releases/tag/100.0.0",
+  "extrait": "compare: Add a method to diff the dependencies of ORT results",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page de version lue avec WebFetch.",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Licence : Apache-2.0.",
+  "url": "https://raw.githubusercontent.com/oss-review-toolkit/ort/main/LICENSE",
+  "extrait": "Apache License Version 2.0, January 2004",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Réseau : le module de recherche de vulnérabilités interroge des services configurés.",
+  "url": "https://raw.githubusercontent.com/oss-review-toolkit/ort/main/README.md",
+  "extrait": "Retrieves security advisories for used dependencies from configured vulnerability data services",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Réseau : rapport HTML autonome.",
+  "url": "https://oss-review-toolkit.org/ort/docs/tools/reporter",
+  "extrait": "Static HTML ( -f StaticHtml )",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Réseau : VulnerableCode peut être auto-hébergé (ORT interroge une instance VulnerableCode).",
+  "url": "https://raw.githubusercontent.com/aboutcode-org/vulnerablecode/main/README.rst",
+  "extrait": "the project also provides the tools to build your own instance of the database",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Contexte : ORT enchaîne analyse, recherche de vulnérabilités, évaluation de règles et rapports.",
+  "url": "https://raw.githubusercontent.com/oss-review-toolkit/ort/main/README.md",
+  "extrait": "Evaluates custom policy rules along with custom license classifications against the data gathered in preceding stages",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Contexte : les versions 99.2.0 et 99.3.0 avaient corrigé ses rapports SPDX (N° 9).",
+  "url": "https://revue.dejeun.es/2026-12-01/",
+  "extrait": "ORT 99.2.0 et 99.3.0 : publiées les 26 et 27 novembre 2026, ces versions de la boîte à outils d’analyse des composants et des licences corrigent l’expression des licences dans les rapports SPDX",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ORT 100.0.0 : publiée le 3 décembre 2026"
+ },
+ {
+  "affirmation": "Trivy 0.77.0 publiée le 1er décembre 2026.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "Trivy v0.77.0 is now available.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Discussion GitHub lue avec WebFetch, datée Dec 1, 2026 (curl : accès refusé).",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Contrôles expérimentaux des certificats et des clés faibles.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "Cryptographic asset scanning is still experimental.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Lecture des magasins PKCS#12 et JKS, dont cacerts.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "Trivy now reads certificates and private keys from PKCS#12 and JKS keystores, including the Java trust store `cacerts`.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Essentiel et papier : certificat signé en SHA-1.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "a certificate is signed with SHA-1",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Essentiel et papier : clé RSA de moins de 2 048 bits.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "an RSA key is shorter than 2048 bits",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Essentiel et papier : courbe elliptique faible comme P-192.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "a key uses a weak elliptic curve, such as P-192",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Essentiel et papier : certificat expiré.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "a certificate has expired",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Essentiel et papier : clé privée EC devinable, seul contrôle critique.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "an EC private key is so small that it can be guessed (`CRYPTO-0005`, CRITICAL)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch ; les autres contrôles sont MEDIUM ou HIGH.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Essentiel et papier : un paquet peut porter plusieurs empreintes avec leur origine.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "Each digest records where Trivy got the value and which bytes it covers.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Essentiel, impact et papier : le champ Digest, déprécié, sera retiré au plus tôt le 1er juin 2027.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "the earliest removal date is June 1, 2027.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Licence : Apache-2.0.",
+  "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/LICENSE",
+  "extrait": "Apache License Version 2.0, January 2004",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Réseau et papier : fonctionnement possible en environnement totalement déconnecté.",
+  "url": "https://trivy.dev/docs/latest/advanced/air-gap/",
+  "extrait": "how to configure Trivy to work in restricted networks environments, including completely air-gapped environments",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Réseau et papier : par défaut, bases téléchargées depuis mirror.gcr.io et ghcr.io.",
+  "url": "https://trivy.dev/docs/latest/configuration/db/",
+  "extrait": "Trivy will attempt to pull images from the following registries in the order specified. mirror.gcr.io/aquasec ghcr.io/aquasecurity",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Contexte : Trivy, d’Aqua Security, analyse images, systèmes de fichiers et dépôts, produit des SBOM.",
+  "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/README.md",
+  "extrait": "Targets (what Trivy can scan): - Container Image - Filesystem - Git Repository (remote)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Contexte : projet d’Aqua Security.",
+  "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/README.md",
+  "extrait": "Trivy is an [Aqua Security][aquasec] open source project",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2"
+ },
+ {
+  "affirmation": "Depuis le 8 décembre 2026, GitHub suspend les alertes sur la plupart des dépôts sans activité depuis un an.",
+  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+  "extrait": "Starting December 8, 2026, GitHub will turn off Dependabot alerts on most repositories with no activity in the past year",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Statut : annoncé le 10 novembre 2026.",
+  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+  "extrait": "Dependabot alerts will pause on inactive repositories",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Changelog daté du 10 novembre 2026 (adresse 2026-11-10).",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Essentiel : alertes archivées, restaurables à tout moment.",
+  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+  "extrait": "Their existing alerts are archived, not deleted, and you can restore them at any time",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Essentiel : pas de désactivation sous configuration de sécurité imposée.",
+  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+  "extrait": "GitHub won’t turn off alerts on repositories with an enforced security configuration that enables Dependabot alerts",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Impact avéré : ni sous politique d’entreprise qui verrouille les alertes.",
+  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+  "extrait": "It also skips repositories in enterprises whose Dependabot alerts policy doesn’t allow repository administrators to enable or disable alerts",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Essentiel : demandes de rejet déléguées ouvertes un an au lieu d’une semaine (16 novembre).",
+  "url": "https://github.blog/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year",
+  "extrait": "dismissal requests now stay open for one year instead of one week",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Contexte : synchronisation horaire sur GitHub Enterprise Server.",
+  "url": "https://docs.github.com/en/enterprise-server@latest/admin/configuring-settings/configuring-github-connect/enabling-dependabot-for-your-enterprise",
+  "extrait": "vulnerability data is synced from the GitHub Advisory Database to your instance once every hour",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Réseau : GitHub Connect exigé sur serveur installé sur site.",
+  "url": "https://docs.github.com/en/enterprise-server@latest/admin/configuring-settings/configuring-github-connect/enabling-dependabot-for-your-enterprise",
+  "extrait": "You must enable GitHub Connect",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Réseau : données hébergées aux États-Unis par défaut.",
+  "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency",
+  "extrait": "By default, GitHub stores data for GitHub.com in the USA",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Réseau : résidence des données possible dans l’UE (régions Azure).",
+  "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency",
+  "extrait": "EU (includes Azure regions in EFTA countries, currently Norway and Switzerland)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Licence : assignation des alertes sous licence GitHub Code Security ou Advanced Security.",
+  "url": "https://docs.github.com/en/code-security/dependabot/dependabot-alerts/about-dependabot-alerts",
+  "extrait": "GitHub Code Security or GitHub Advanced Security, including for public repositories",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependabot : depuis le 8 décembre 2026, "
+ },
+ {
+  "affirmation": "Depuis le 18 novembre 2026, 5.2.2 (publiée le 18 novembre).",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/5.2.2",
+  "extrait": "released this 18 Nov",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch (année non affichée ; curl : accès refusé).",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Ces versions parent la faille java4shell (CVE-2026-114938).",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/5.2.2",
+  "extrait": "Disable Hotspot base64 intrinsics to mitigate CVE-2026-114938",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "CVE-2026-114938 est surnommée java4shell.",
+  "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+  "extrait": "la vulnérabilité CVE-2026-114938, surnommée java4shell",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "La branche 4 arrive en fin de vie en décembre 2026.",
+  "url": "https://raw.githubusercontent.com/DependencyTrack/dependency-track/main/README.md",
+  "extrait": "v4 will reach end-of-life in December 2026, *~6 months* after v5 GA",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Statut : 4.14.7 publiée le 18 novembre ; parade java4shell reportée.",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/4.14.7",
+  "extrait": "Disable Hotspot base64 intrinsics to mitigate",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch (« released this 18 Nov »).",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Essentiel : FreeMarker fixé en 2.3.35 contre CVE-2026-84939.",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/5.2.2",
+  "extrait": "Pin FreeMarker to 2.3.35 to fix CVE-2026-84939",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Essentiel : révocation des sessions après changement de mot de passe ou suspension.",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/5.2.2",
+  "extrait": "Fix user sessions not being revoked on password change or suspension",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Essentiel : flux annuel de la NVD non retéléchargé si le flux des modifications suffit.",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/5.2.2",
+  "extrait": "Skip yearly NVD feed when modified feed covers time since last mirror",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Essentiel : source par défaut du catalogue KEV de l’ENISA mise à jour.",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/5.2.2",
+  "extrait": "Update default ENISA EU KEV Catalogue source",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Essentiel : 4.14.7 étend aux paquets Red Hat la comparaison de versions par distribution.",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/4.14.7",
+  "extrait": "Extend distro-aware version matching with Red Hat support",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Lu avec WebFetch.",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Contexte : projet de l’OWASP s’appuyant sur les SBOM.",
+  "url": "https://raw.githubusercontent.com/DependencyTrack/dependency-track/main/README.md",
+  "extrait": "Dependency-Track takes a unique and highly beneficial approach by leveraging the capabilities of Software Bill of Materials (SBOM)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Réseau : OSV utilisable hors ligne.",
+  "url": "https://docs.dependencytrack.org/datasources/osv/",
+  "extrait": "offline mode (without having internet access to the DT API server)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Réseau : miroir NVD tenu à jour depuis la source.",
+  "url": "https://docs.dependencytrack.org/datasources/nvd/",
+  "extrait": "includes a full mirror, which is kept up-to-date on a daily basis",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Réseau : la source des avis GitHub exige une connexion.",
+  "url": "https://docs.dependencytrack.org/datasources/github-advisories/",
+  "extrait": "Dependency-Track integrates with GHSA by mirroring advisories via GitHub’s public GraphQL API",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Licence : Apache-2.0.",
+  "url": "https://raw.githubusercontent.com/DependencyTrack/dependency-track/main/LICENSE.txt",
+  "extrait": "Apache License Version 2.0, January 2004",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track 5.2.2 et 4.14.7 : depui"
+ },
+ {
+  "affirmation": "Chapô chaîne : OpenSSL publie des correctifs.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "OpenSSL 4.1 users should upgrade to OpenSSL 4.1.1",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô chaîne : Xen publie des correctifs.",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "Applying the attached patch resolves this issue",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Chapô chaîne : le noyau Linux publie des correctifs.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "The fix is available in the following stable releases: 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": ""
+ },
+ {
+  "affirmation": "Avis du CERT@VDE du 30 novembre 2026.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "VDE-2026-169 Last update 11/30/2026 11:00 Published at 11/30/2026 11:00",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Relayé par le CERT-FR le 7 décembre (bulletin ACT-051).",
+  "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+  "extrait": "Date de la première version 07 décembre 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Exécution de code à distance sans authentification.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "allow an unauthenticated remote attacker to execute arbitrary code by sending specially crafted online service requests via the CODESYS online protocol",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Correctif pour Linux prévu en décembre.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "Update the following products to version 4.24.0.0. The release of this version is planned in December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Statut et essentiel : corrigé en 3.5.22.50 pour les variantes Windows, RTE, Runtime Toolkit.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "Remediation Update the following products to version 3.5.22.50. * CODESYS Control RTE (SL) * CODESYS Control RTE (for Beckhoff CX) SL * CODESYS Control Win (SL) * CODESYS Runtime Toolkit",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Statut et papier : aucune preuve de concept publique selon le CERT-FR.",
+  "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+  "extrait": "Aucune preuve de concept n'est disponible publiquement",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Essentiel et papier : CVE-2026-127148, CVSS 3.1 de 9,8.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "CVE-2026-127148 9.8 Published 11/30/2026 09:28 Severity 9.8 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Essentiel et papier : écriture hors limites dans les composants qui gèrent les canaux de communication ; paquet forgé.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Essentiel et papier : sans identifiants ni interaction de l’utilisateur.",
+  "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+  "extrait": "permet une exécution de code à distance sans identifiants ni interaction utilisateur",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Essentiel : autres failles de score 4,3 à 7,1.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "CVE-2026-127146 4.3 Published 11/30/2026 09:28 Severity 4.3",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Les autres failles de l’avis notent 7.1, 6.5, 5.5 et 4.3.",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Essentiel et papier : variantes Linux, Linux ARM, PLCnext, PFC100/PFC200, Raspberry Pi, Virtual Control attendent la 4.24.0.0.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "CODESYS Control for Linux ARM SL * CODESYS Control for Linux SL * CODESYS Control for PFC100 SL * CODESYS Control for PFC200 SL * CODESYS Control for PLCnext SL * CODESYS Control for Raspberry Pi SL",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Essentiel et papier : Virtual Control fait partie des variantes à la 4.24.0.0.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "CODESYS Virtual Control SL * CODESYS Edge Gateway for Linux",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Essentiel, impact et papier : restreindre l’accès réseau aux services du protocole en ligne par pare-feu et segmentation.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "Restrict network access to the CODESYS online protocol services using firewalls and network segmentation",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Contexte et papier : moteur embarqué dans les automates de nombreux fabricants.",
+  "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+  "extrait": "Cet environnement d'exécution est présent sur près de 1000 types d'automates de plus de 500 fabricants",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Contexte et papier : moteur propriétaire, sous licence.",
+  "url": "https://store.codesys.com/media/n98_media_assets/files/2302000051/4/CODESYS%20Control%20Standard%20M_en.pdf",
+  "extrait": "So you only pay for exactly as much CODESYS as you use",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Fiche produit de licence CODESYS (store.codesys.com) ; le site codesys.com est illisible (vérification Vercel, 429).",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Contexte : failles signalées par des chercheurs de Limes Security et de Nozomi Networks.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "f0rw4rd aka Felix Eberstaller from Limes Security / QuellSec for reporting Luca Borzacchiello from Nozomi Networks for reporting",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@"
+ },
+ {
+  "affirmation": "Versions publiées le 1er décembre 2026 (avis du 1er décembre).",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "OpenSSL Security Advisory [1st December 2026]",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Trois failles modérées propres aux branches 4.x (ex. CVE-2026-123780).",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "OpenSSL 4.1 and 4.0 are vulnerable to this issue. OpenSSL 3.5, 3.0, 1.1.1 and 1.0.2 are not affected by this issue",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Phrase répétée pour CVE-2026-120665, CVE-2026-120667 et CVE-2026-123780, toutes « Severity: Moderate ».",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Une faille faible touche aussi les branches 3.5 et 3.0.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "OpenSSL 4.1, 4.0, 3.5 and 3.0 are vulnerable to this issue",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Essentiel et papier : CVE-2026-120665, client TLS avec ECH amené à accepter le certificat d’un domaine choisi par l’attaquant.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "A TLS client using Encrypted Client Hello (ECH) can be made to accept a certificate for a domain chosen by an attacker as valid for the server name the application requested",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Essentiel et papier : CVE-2026-123780, épuisement de la mémoire par un pair non authentifié.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "An unauthenticated peer can exhaust a server's memory by sending ClientHellos that the server retains",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Essentiel et papier : CVE-2026-120667, écriture hors limites lors de l’analyse d’un certificat, d’une CRL ou d’une CSR forgés.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "An application that parses a maliciously crafted DER CRL, certificate or CSR from a buffer larger than 4 GiB may trigger a heap buffer overflow",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Condition omise par l’article : tampon de plus de 4 Gio.",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Essentiel et papier : CVE-2026-120666, faible, mode AES-SIV.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext (CVE-2026-120666) ================================================================================================= Severity: Low",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Essentiel, impact et papier : correctif 3.0.24 réservé au support premium.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "Premium support customers only: OpenSSL 3.0 users should upgrade to OpenSSL 3.0.24",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Impact : 3.5 passe en 3.5.10.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "OpenSSL 3.5 users should upgrade to OpenSSL 3.5.10",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Contexte : OpenSSL avait annoncé ces versions fin novembre.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/24/14",
+  "extrait": "The OpenSSL project team would like to announce the upcoming release of OpenSSL versions 4.1.1, 4.0.4, and 3.5.10",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Contexte : failles signalées notamment par l’outil OSS Scanner d’Anthropic.",
+  "url": "https://openssl-library.org/news/secadv/20261201.txt",
+  "extrait": "This issue was reported on 15 October 2026 by Anthropic's OSS Scanner",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OpenSSL 4.1.1, 4.0.4 et 3.5.10 : publiée"
+ },
+ {
+  "affirmation": "Message du 7 décembre 2026 sur oss-security.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "Date: Mon, 7 Dec 2026 15:11:13 -0500",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Faille présente depuis la version 4.11.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "The flaw was introduced in v4.11 (2017) by a performance optimization that skipped conflict checks under certain circumstances",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Un utilisateur non privilégié peut détourner un port déjà utilisé et son trafic.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "An unprivileged user, process, or sandboxed app can hijack a port in use by another process and get all of its traffic",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Corrigée dans les noyaux stables.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "the fix keeps the optimization and is available on all supported stable releases",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Statut : CVE-2026-143532, divulguée le 7 décembre 2026.",
+  "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143532",
+  "extrait": "\"datePublished\":\"2026-12-07T01:27:44.845Z\"",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Enregistrement CVE (la page NVD, rendue en JavaScript, est illisible par curl).",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Essentiel et papier : raccourci d’optimisation, SO_REUSEPORT, vérification des conflits sautée.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "lets later SO_REUSEPORT sockets that resemble it skip the check entirely",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Essentiel et papier : introduite en version 4.11, en avril 2017.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "Introduced in: v4.11 (2017-04-30)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Essentiel et papier : score CVSS 3.1 de 7,8.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "CVSS: 7.8 High - CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Essentiel et papier : correctifs dans 6.1.194, 6.6.164, 6.12.121, 6.18.67 et 7.3.8.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "The fix is available in the following stable releases: 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Statut, essentiel et papier : le message contient une preuve de concept.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "A deterministic proof of concept of the attack is available below",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Papier : aucune configuration particulière requise.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "extrait": "No special configuration is needed to be vulnerable",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Statut et papier : aucune exploitation active signalée.",
+  "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "extrait": "\"catalogVersion\":",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Constat d’absence : CVE-2026-143532 ne figure pas au catalogue KEV de la CISA à la date de lecture.",
+  "ref": "Noyau Linux, ports TCP : selon un messag"
+ },
+ {
+  "affirmation": "Le 3 décembre 2026, deux avis pour x86 (XSA-543).",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "XSA-543 Public release 2026-12-03 21:20",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "XSA-542 publié le 3 décembre 2026.",
+  "url": "https://xenbits.xen.org/xsa/advisory-542.html",
+  "extrait": "XSA-542 Public release 2026-12-03 21:20",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "XSA-543 : sans contournement connu, peut mener à une élévation de privilèges.",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "This can lead to privilege escalation, Denial of Service (DoS) affecting the entire host, and information leaks",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "XSA-543 : aucun contournement connu.",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "There is no known mitigation",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Huit autres avis restent sous embargo jusqu’au 15 décembre (XSA-533, XSA-534 et XSA-536 à XSA-541).",
+  "url": "https://xenbits.xen.org/xsa/",
+  "extrait": "XSA-534 2026-12-15 12:00 assigned, but embargoed",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Liste des avis : huit avis sous embargo jusqu’au 15 décembre 2026 à 12:00.",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Statut : XSA-533, XSA-534 et XSA-536 à XSA-541 sous embargo jusqu’au 15 décembre.",
+  "url": "https://xenbits.xen.org/xsa/",
+  "extrait": "XSA-541 2026-12-15 12:00 assigned, but embargoed",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Essentiel : XSA-543 = CVE-2026-142564 ; contrôles insuffisants lors de la libération des pages partagées (grants) par les domaines HVM/PVH.",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "Xen Security Advisory CVE-2026-142564 / XSA-543 x86: insufficient grant unmapping checks for HVM domains",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Essentiel et papier : le domaine conserve une projection en écriture que Xen ne suit plus.",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "Xen then no longer accounts for a writable mapping, but the guest still has it",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Essentiel et papier : versions 4.0 et suivantes touchées.",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "Xen versions 4.0 and onwards are vulnerable",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Essentiel : XSA-542 = CVE-2026-142563 ; un invité malveillant peut faire planter Xen et tout l’hôte.",
+  "url": "https://xenbits.xen.org/xsa/advisory-542.html",
+  "extrait": "A malicious guest may be able to crash Xen, causing Denial of Service (DoS) affecting the entire host",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Essentiel et papier : seuls les systèmes x86 concernés ; Arm non concerné par XSA-543.",
+  "url": "https://xenbits.xen.org/xsa/advisory-543.html",
+  "extrait": "Only x86 systems are vulnerable. Arm systems are not vulnerable",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Essentiel et papier : correctifs publiés.",
+  "url": "https://xenbits.xen.org/xsa/advisory-542.html",
+  "extrait": "Applying the attached patch resolves this issue",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Essentiel et papier : XSA-542 découverte par un outil d’analyse automatisé d’AMD.",
+  "url": "https://xenbits.xen.org/xsa/advisory-542.html",
+  "extrait": "This issue was discovered by an automated scan run by AMD",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Contexte et papier : le 26 novembre, XSA-535 avait corrigé trois failles (trois CVE) sur x86.",
+  "url": "https://xenbits.xen.org/xsa/",
+  "extrait": "XSA-535 2026-11-26 16:14 2026-11-26 16:14 1 CVE-2026-119781 CVE-2026-119782 CVE-2026-119783 x86: Incorrect ordering of page-freeing and p2m flush",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Xen : le 3 décembre 2026, l’hyperviseur "
+ },
+ {
+  "affirmation": "Faille du serveur NFS du noyau, sans authentification.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "a pre-auth heap overflow in the kernel's NFS server, nfsd",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Elle donne à distance les droits root.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "chained, that gives a root shell",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Correctifs dans les noyaux stables ; message du 28 novembre 2026.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "Date: Sat, 28 Nov 2026 21:19:26 +0200",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Statut : CVE-2026-99362.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "CVE-2026-99362: Pre-auth heap overflow in the Linux NFS server \"NFS2ROOT\"",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Statut : corrigée dans 6.12.117, 6.18.61, 7.3.2 et 7.4-rc1.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "Fixed in Linux 6.12.117, 6.18.61, 7.3.2 and 7.4-rc1",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Statut : aucune exploitation active relevée.",
+  "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "extrait": "\"catalogVersion\":",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Constat d’absence : CVE-2026-99362 absente du catalogue KEV à la date de lecture.",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Essentiel : tout hôte servant NFSv4.1/4.2 (par défaut) sur tcp/2049 joignable.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "any Linux host serving NFSv4.1 or 4.2 (the default) on a reachable tcp/2049",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Essentiel : une connexion TCP écrit 61 octets au-delà d’un objet du tas.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "one TCP connection writes 61 bytes past a kernel heap object",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Essentiel : score CVSS 3.1 de 9,8.",
+  "url": "https://cveawg.mitre.org/api/cve/CVE-2026-99362",
+  "extrait": "\"baseScore\":9.8",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Essentiel : correctif amont SEQUENCE.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "nfsd: preflight SEQUENCE replies before accepting a slot",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Essentiel : filtrer le port tcp/2049 en attendant.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "Until then, firewall tcp/2049",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Essentiel : CERT-FR recommande de désactiver nfsd et bloquer le port.",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+  "extrait": "le CERT-FR recommande de désactiver le service nfsd et de bloquer port tcp/2049",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Essentiel : Debian a publié des mises à jour.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/28/2",
+  "extrait": "Debian has updates for all supported releases according to Security Tracker",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Contexte : bulletin CERT-FR du 30 novembre.",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+  "extrait": "Date de la première version 30 novembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NFS2ROOT : la faille du serveur NFS du n"
+ },
+ {
+  "affirmation": "Depuis le 23 novembre 2026, les branches à long terme portent le correctif (5.15.226).",
+  "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.226",
+  "extrait": "Date: Mon Nov 23 08:12:00 2026 +0100 Linux 5.15.226",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "La page d’accueil kernel.org citée par l’article n’affiche plus les versions du 23 novembre (elle montre désormais 6.1.194, 6.6.164 du 6 décembre et 5.15.227/5.10.276 [EOL] du 1er décembre) : le lien kernel.org ne justifie plus la date ; préférer les ChangeLog.",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Statut et essentiel : 5.10.275 publiée le 23 novembre.",
+  "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.275",
+  "extrait": "Date: Mon Nov 23 08:06:03 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Statut et essentiel : 6.1.193 publiée le 23 novembre.",
+  "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.193",
+  "extrait": "Date: Mon Nov 23 08:17:59 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Statut et essentiel : 6.6.163 publiée le 23 novembre.",
+  "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.163",
+  "extrait": "Date: Mon Nov 23 08:27:08 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Essentiel : correctif amont 4e2b3ef19e0e, « inet: reject unhashed sockets during established lookups ».",
+  "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.226",
+  "extrait": "inet: reject unhashed sockets during established lookups [ Upstream commit 4e2b3ef19e0e04adca38442f07dd6bc93c712bf1 ]",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Statut : branches 6.12, 6.18 et 7.3 corrigées depuis le 10 novembre.",
+  "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.117",
+  "extrait": "Date: Tue Nov 10 13:05:09 2026 -0500",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Essentiel : CVE-2026-99288 permet à distance une panique du noyau.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/15/2",
+  "extrait": "the TCP receive path dereferences the NULL listener, which causes a kernel panic. In the end, a remote DoS can be triggered",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Essentiel : le 20 novembre, un contributeur notait qu’hors embarqué il n’est pas trop difficile de passer à la dernière LTS.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/20/3",
+  "extrait": "except for embedded or platforms with specific hardware it's generally not too hard to switch to the latest LTS",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Contexte : le N° 7 relevait l’absence de correctif CVE pour 5.10, 5.15, 6.1 et 6.6.",
+  "url": "https://revue.dejeun.es/2026-11-17/",
+  "extrait": "l’enregistrement CVE donne des correctifs pour les branches 6.12, 6.18 et 7.3, pas pour les branches 5.10, 5.15, 6.1 et 6.6",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Contexte : désactiver les SYN cookies réduit la résistance aux inondations.",
+  "url": "https://www.openwall.com/lists/oss-security/2026/11/15/2",
+  "extrait": "Disabling it lowers the protection against SYN floods",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "NoisyTCP : les branches à long terme du "
+ },
+ {
+  "affirmation": "Chapô Commerce : le département d’État vise 50 jours pour instruire les licences ITAR.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "DDTC will aim to complete the review and adjudication of license applications within 50 days of receipt",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Chapô Commerce : le BIS précise sa règle sur l’accès à distance aux puces (FAQ).",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "The following FAQs provide additional clarification and guidance",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Chapô Commerce : la Chine soumet à licence les logiciels des robots à pattes.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "三、2D905．专门设计用于所有类型的腿式机器人的以下软件",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Avis du département d’État publié au Federal Register le 8 décembre 2026.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "This document is scheduled to be published in the Federal Register on 2026-12-08",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Applicable dès le jour de publication (date d’effet = date de publication).",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "The effective date of this policy is [INSERT DATE OF PUBLICATION IN THE FEDERAL REGISTER]",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Date de publication : 8 décembre 2026 (FR Doc. 2026-24867).",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "[FR Doc. 2026-24867 Filed: 12/7/2026 8:45 am; Publication Date: 12/8/2026]",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "La DDTC vise à instruire les demandes de licence en 50 jours, « dans la mesure du possible ».",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "DDTC will aim to complete the review and adjudication of license applications within 50 days of receipt, as practicable within the context of the license application",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "La DDTC vise à approuver les demandes sauf lacune administrative ou critère de l’article 120.18 de l’ITAR (motif de refus prévu par l’ITAR).",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "DDTC will aim to approve license applications unless the application has administrative deficiencies that must be corrected or meets one or more of the criteria in ITAR § 120.18",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "L’article 120.18 de l’ITAR prévoit les cas de refus des licences.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "Licenses or approvals shall be denied or revoked whenever required by any statute of the United States",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "L’avis applique les décrets 14268 et 14383 sur les ventes d’armes.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "Implementation of Executive Orders 14268 and 14383: New Procedures and Policies for the Adjudication of Direct Commercial Sales License Applications",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Les décrets 14268 et 14383 portent sur les ventes d’armes (réforme des ventes de défense, stratégie de transferts d’armes).",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "Executive Orders 14268, “Reforming Foreign Defense Sales to Improve Speed and Accountability,” and 14383, “Establishing an America First Arms Transfer Strategy.”",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Un service du département d’État qui mène un réexamen interne doit en indiquer par écrit la nature et l’état dans les 30 jours.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "The Department of State reviewer must relay within 30 days of internal staffing, in writing, the nature and status of the review to the Office of Defense Trade Controls Licensing",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "À défaut, la DDTC peut délivrer la licence.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "Otherwise, DDTC may exercise its authority to issue the license",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "L’avis entend soutenir l’exportation de technologies commerciales largement disponibles tout en protégeant celles qui donnent un avantage militaire ou de renseignement critique.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "support the export of widely available commercial technologies while protecting technology that gives the United States a critical military or intelligence advantage",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Politique d’instruction, sans modification du texte de l’ITAR (administration des autorités existantes).",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "This notice clarifies timelines, expectations, and internal coordination procedures to support more effective and transparent administration of existing authorities",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Aucune modification réglementaire n’est publiée : l’avis porte sur l’administration des autorités existantes.",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "La DDTC (Directorate of Defense Trade Controls) instruit les demandes de licence ITAR.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "the Department of State’s Directorate of Defense Trade Controls (DDTC) is providing notice of updated policy guidance regarding the review and adjudication of license applications",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Contexte : le DTAG, comité consultatif, se réunit le 15 décembre.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "DATES: Tuesday, December 15, 2026, from 10:00 a.m. until 1:00 p.m",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "Contexte : la DDTC relève du département d’État (licences des articles et services de défense).",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "who advise the Department on U.S. laws, policies, and regulations regarding exports of defense articles, defense services, and related technical data",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Confirmation indirecte du champ (articles, services de défense, données techniques) ; la définition de la USML relève de la connaissance générale.",
+  "ref": "ITAR : selon un avis du département d’Ét"
+ },
+ {
+  "affirmation": "FAQ du BIS mise à jour le 1er décembre 2026.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "REMOTE ACCESS RULE FREQUENTLY ASKED QUESTIONS (FAQs) [Last Updated December 1, 2026]",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Règle intérimaire sur l’accès à distance aux semi-conducteurs avancés en vigueur depuis le 19 novembre 2026.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "On November 19, 2026, the interim final rule “Addressing Remote Access to Advanced Semiconductors” (RIN 0694-AK50) (“Remote Access Rule”) took effect",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Les centres de données qui servaient au 19 novembre des entités D:5 au-delà de 12 000 000 de TPP agrégés ont 90 jours, jusqu’au 17 février 2027, pour obtenir une autorisation.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "data centers that have been providing remote access to D:5 entities as of November 19, 2026 in excess of 12,000,000 aggregate TPP (i.e., the level specified in § 744.24) have 90 days (i.e., until February 17, 2027) to obtain BIS authorization to continue to do so",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Le même délai vaut pour l’infraction à l’article 744.23 liée aux seuls systèmes de recommandation commerciaux.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "are only violating this provision by providing remote access for ‘commercial recommender systems’ are afforded 90 days (i.e., until February 17, 2027) to obtain BIS authorization",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Pour toute autre infraction à l’article 744.23, le BIS demande une divulgation volontaire.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "Data centers that have violated § 744.23 as described in the IFR in any way other than by “providing commercial recommender systems” are directed to submit a voluntary self-disclosure (VSD)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Aucun délai de grâce ne couvre les accès ouverts après le 19 novembre.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "There is no 90-day grace period for covered activities, such as providing remote access to D:5 entities, that commence after November 19, 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "La clause de sauvegarde ne couvre que les expéditions physiques en route au 19 novembre, pas l’accès à distance.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "the savings clause only applies to physical shipments of advanced computing items en route as of November 19, 2026, and it does not apply to the provision of remote access",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Les commentaires sur la règle sont ouverts jusqu’au 19 janvier 2027.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+  "extrait": "Comments on the revisions and additions in this rule must be received by BIS no later than January 19, 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "La règle intérimaire est en vigueur depuis le 19 novembre 2026.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+  "extrait": "This rule is effective November 19, 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "La règle étend le contrôle à l’accès à distance aux semi-conducteurs avancés (titre de la règle).",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+  "extrait": "Addressing Remote Access to Advanced Semiconductors",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Faute d’autorisation, le service pourrait devoir être interrompu (le BIS peut juger que l’accès doit cesser).",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "or if that remote access presents national security concerns and should be stopped",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Groupe de pays D:5 : entités situées ou ayant leur siège dans un pays du groupe D:5.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "companies located or headquartered in countries that belong to Country Group D:5 or Macau",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Accès à distance aux puces d’IA : dans u"
+ },
+ {
+  "affirmation": "Annonce n° 63 de 2026 du ministère du Commerce et de l’Administration générale des douanes.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "商务部 海关总署公告2026年第63号",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Annonce datée du 30 novembre 2026.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "【发文日期】2026年11月30日",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "En vigueur le 29 décembre 2026.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "本公告自2026年12月29日起正式实施",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Fondement : loi chinoise sur le contrôle des exportations et règlement sur le contrôle des exportations de biens à double usage.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "根据《中华人民共和国出口管制法》《中华人民共和国对外贸易法》《中华人民共和国海关法》《中华人民共和国两用物项出口管制条例》有关规定",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Robots à pattes soumis à contrôle (2B905).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "一、2B905.a．以下“腿式机器人”",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Nuance : seuls les robots à pattes qui présentent l’une des caractéristiques listées (masse ≥ 80 kg, vitesse ≥ 20 km/h, etc.) sont visés ; l’article dit « les robots à pattes » sans seuil.",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Articulations intégrées (2B905.b).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "二、2B905.b．具有以下两种特性，专门设计用于2B905.a项所管制物项的“一体化关节”",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Nuance : seules les articulations spécialement conçues pour les robots contrôlés et dépassant 200 N·m et 100 N·m/kg.",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Logiciels 2D905 spécialement conçus pour tous les robots à pattes : système d’exploitation, simulation virtuelle, plateforme collaborative nuage-périphérie-terminal, collecte de données et entraînement de modèles.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "2D905．专门设计用于所有类型的腿式机器人的以下软件： a．机器人操作系统； b．虚拟仿真系统； c．云-边-端协同平台； d．数据采集与模型训练系统",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Technologies associées (2E905).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "四、2E905．专门设计用于所有类型的腿式机器人的以下技术",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "La technologie de commande du mouvement et des tâches utilisée pour la recherche fondamentale n’est pas contrôlée.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "2E905.f项不管制用于基础研究的运动与作业控制技术",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Les exportateurs demandent une licence au ministère du Commerce.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "向国务院商务主管部门申请许可",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Papier : les robots à pattes et roues entrent aussi dans la liste.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "2B905.a.2．具有以下任一特性的轮足机器人",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Contexte : le MOFCOM étend la liste des biens à double usage (liste mise à jour simultanément).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "《中华人民共和国两用物项出口管制清单》同步予以更新",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Annonce émise par le ministère du Commerce et les douanes (source officielle MOFCOM).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "公布对部分腿式机器人相关物项实施出口管制的决定",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "La clause transitoire pour les envois en route prend fin le 23 décembre 2026.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "provided the export, reexport, or transfer (in-country) is completed no later than December 23, 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "Sept entités inscrites (Malaisie, Singapour, Thaïlande).",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "Règle publiée au Federal Register le 25 novembre 2026.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "Federal Register Volume 91, Number 226 (Wednesday, November 25, 2026)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "Règle en vigueur depuis le 23 novembre 2026.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "This rule is effective November 23, 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "Entités de Malaisie : MSFusion Sdn. Bhd., PT Megaspeed International, Speedmatrix Sdn Bhd.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "MSFusion Sdn. Bhd., PT Megaspeed International, and Speedmatrix Sdn Bhd, under the destination of Malaysia",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "Megaspeed International Pte. Ltd. également appelée 7Road International.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "--7Road International; and --7Road International Pte. Ltd. 152 Beach Road, 189721, Singapore",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "Motif : risque important de détournement de produits de calcul avancé ; licence pour tous les articles soumis à l’EAR, présomption de refus.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to unauthorized end uses or end users. These entities will be added with a license requirement for all items subject to the EAR and licenses will be reviewed under a presumption of denial",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "Contexte : la règle intérimaire du 19 novembre soumet à licence les semi-conducteurs avancés vers l’Indonésie, la Malaisie, Singapour, la Thaïlande et le Brésil.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+  "extrait": "a license will be required to export, reexport, or transfer (in-country) advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Entity List : la clause transitoire pour"
+ },
+ {
+  "affirmation": "La phase 2 du CMMC est suspendue depuis le 13 juillet 2026.",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "On 13 July 2026 the US Department of War (DoW) announced the immediate suspension of Phase II of the Cybersecurity Maturity Model Certification (CMMC) programme",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "La phase 2 était prévue le 10 novembre 2026.",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "which had been due to take effect on 10 November 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Class deviation révision 3 publiée le 3 septembre 2026.",
+  "url": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/",
+  "extrait": "Revision 3 of Class Deviation 2026-O0025 was released on September 3",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Elle demande de retirer ou réviser les exigences CMMC des appels d’offres et contrats.",
+  "url": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/",
+  "extrait": "Contracting officers must collaborate with requiring activities to remove or revise CMMC requirements in new and existing solicitations and contracts",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Aucune date de reprise fixée.",
+  "url": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/",
+  "extrait": "No reinstatement, no replacement date, no hint of one",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Constat de Serabrynn au 9 septembre 2026 ; aucune source plus récente consultée.",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "NIST SP 800-171 (révision 2) au titre de DFARS 252.204-7012 reste applicable.",
+  "url": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/",
+  "extrait": "Baseline compliance with NIST SP 800-171 Revision 2 stays in place under DFARS 252.204-7012",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Déclaration des incidents sous 72 heures maintenue.",
+  "url": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/",
+  "extrait": "still report cyber incidents to DIBNet within 72 hours of discovery",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Selon Wolf Theiss, la phase 1 (auto-évaluation, SPRS) reste en place.",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "Phase I remains firmly in place, including Level 1 and Level 2 self-assessments, submission of scores to the Supplier Performance Risk System (SPRS) and annual affirmations",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Selon Wolf Theiss, les primes répercutent les exigences sur leurs fournisseurs.",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "The prime contractor’s own obligation to safeguard CUI and flow requirements down to subcontractors at all tiers remains unchanged",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Contrôles de la DCMA restants.",
+  "url": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/",
+  "extrait": "Where DCMA conducts the assessment, those results take precedence over any other assessment",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Revue engagée par le ministère (task force de réforme).",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "establishes a CMMC Reform Task Force to conduct a comprehensive review of the programme within 60 days",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Chapô France-UE : la commission mixte paritaire sur la loi Résilience se réunit le 10 décembre.",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Réunion de CMP 10 déc. 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Chapô France-UE : l’Allemagne applique le 9 décembre sa nouvelle loi sur la responsabilité du fait des produits.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 9. Dezember 2026 in Kraft",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Chapô France-UE : l’habilitation française n’est pas encore examinée (dossier limité au dépôt au 7 décembre).",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Première lecture au Sénat Les thèmes associés à ce dossier",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "La commission mixte paritaire est convoquée le 10 décembre 2026 à 9 h 30, à l’Assemblée nationale.",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Réunion de CMP 10 déc. 2026 Horaire : 9 h 30 Lieu : Assemblée nationale",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Issue non publiée (résultat vide sur la page de la CMP).",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Lieu : Assemblée nationale Résultat : Le dossier législatif",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Sénateurs titulaires dont Damien Michallet et Cédric Perrin (sept sénateurs).",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Sénateurs : M. Damien Michallet, Mme Marie-Claire Carrère-Gée, M. Cédric Perrin, M. Olivier Cadic, Mme Audrey Linkenheld, Mme Michelle Gréaume et M. Bernard Fialaire",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Députés titulaires dont Éric Bothorel et Philippe Latombe (sept députés).",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Députés : M. Alexandre Sabatou, Mme Lisette Pollet, M. Éric Bothorel, M. René Pilato, M. Sébastien Saint-Pasteur, Mme Virginie Duby-Muller et M. Philippe Latombe",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Le 1er décembre, la Conférence des présidents a inscrit, sous réserve de leur dépôt, la lecture des conclusions de la CMP parmi les votes solennels.",
+  "url": "https://www2.assemblee-nationale.fr/17/la-conference-des-presidents/releve-de-conclusions/reunion-du-mardi-1er-decembre-2026",
+  "extrait": "sous réserve de leur dépôt, sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Il s’agit de votes solennels sur les lectures des conclusions des CMP.",
+  "url": "https://www2.assemblee-nationale.fr/17/la-conference-des-presidents/releve-de-conclusions/reunion-du-mardi-1er-decembre-2026",
+  "extrait": "Votes en la forme solennelle : feront l’objet de votes par scrutin public les lectures des conclusions des CMP",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Conférence des présidents du 1er décembre 2026.",
+  "url": "https://www2.assemblee-nationale.fr/17/la-conference-des-presidents/releve-de-conclusions/reunion-du-mardi-1er-decembre-2026",
+  "extrait": "Relevé de conclusions de la Conférence des présidents du mardi 1er décembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Le texte transpose notamment la directive NIS2.",
+  "url": "https://next.ink/268104/derniere-ligne-droite-pour-le-pjl-resilience-qui-passe-le-vote-solennel-a-lassemblee/",
+  "extrait": "Il transpose les directives européennes NIS2, DORA et REC",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Projet de loi adopté par le Sénat le 12 mars 2025.",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "Texte n° 78 (2024-2025) adopté par le Sénat le 12 mars 2025",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Adopté avec modifications par l’Assemblée nationale le 17 novembre 2026.",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "Texte n° 366 modifié par l'Assemblée nationale le 17 novembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Le texte vise les entités essentielles ou importantes (catégories de NIS2).",
+  "url": "https://www.senat.fr/leg/pjl26-189.html",
+  "extrait": "les entités essentielles ou importantes assujetties à un acte d’exécution pris en application de la directive (UE) 2022/2555",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Titre du projet de loi : résilience des infrastructures critiques et renforcement de la cybersécurité.",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité Réunion de CMP",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la commiss"
+ },
+ {
+  "affirmation": "Loi allemande publiée au BGBl. 2026 I n° 321 du 27 octobre 2026.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Bundesgesetzblatt Teil I 2026 Ausgegeben zu Bonn am 27. Oktober 2026 Nr. 321",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Loi de modernisation du droit de la responsabilité du fait des produits.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Gesetz zur Modernisierung des Produkthaftungsrechts und zur Änderung weiterer Vorschriften",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Entrée en vigueur le 9 décembre 2026.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Artikel 17 Inkrafttreten (1) Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 9. Dezember 2026 in Kraft",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session. Nuance : les articles 2 et 5 à 16 entrent en vigueur dès le lendemain de la promulgation ; la loi sur la responsabilité (article 1) au 9 décembre.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "La loi transpose la directive (UE) 2024/2853.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Dieses Gesetz dient der Umsetzung der Richtlinie (EU) 2024/2853",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Le 9 décembre 2026 est la date limite de transposition de la directive (UE) 2024/2853.",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+  "extrait": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 9 December 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Les logiciels sont des produits, sauf les logiciels libres et open source développés ou fournis hors d’une activité commerciale.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "3. Software mit Ausnahme von freier und Open-Source-Software, die außerhalb einer Geschäftstätigkeit entwickelt oder bereitgestellt wird",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Un produit intégré à un autre reste un produit.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Es ist unerheblich, ob das Produkt in ein anderes Produkt oder in eine unbewegliche Sache integriert oder damit verbunden ist",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Papier : les fichiers de conception numériques qui pilotent des machines entrent aussi dans les produits.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "weil sie die automatische Steuerung von Maschinen oder Werkzeugen ermöglichen (digitale Konstruktionsunterlagen)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "L’ancienne loi de 1989 s’applique aux produits mis sur le marché ou en service jusqu’au 8 décembre 2026 inclus.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Für Produkte, die bis einschließlich 8. Dezember 2026 in Verkehr gebracht oder in Betrieb genommen worden sind, ist das Produkthaftungsgesetz vom 15. Dezember 1989",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Papier : vote du Bundestag le 8 octobre 2026.",
+  "url": "https://dserver.bundestag.de/brd/2026/0584-26.pdf",
+  "extrait": "Der Deutsche Bundestag hat in seiner 99. Sitzung am 8. Oktober 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Gesetzesbeschluss transmis au Bundesrat (Drucksache 584/26).",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "France : projet de loi n° 192 déposé au Sénat le 25 novembre 2026.",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Texte n° 192 (2026-2027) de M. Roland LESCURE, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, déposé au Sénat le 25 novembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Au 7 décembre, la fiche du projet de loi n° 192 n’indique ni commission saisie ni date d’examen.",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Page mise à jour le 7 décembre 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "La fiche ne mentionne que le dépôt (« Première lecture au Sénat ») sans commission ni date de séance ; absence constatée, non citable mot pour mot.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Le projet de loi habilite le Gouvernement à transposer la directive par ordonnance dans les neuf mois suivant sa promulgation.",
+  "url": "https://www.senat.fr/leg/pjl26-192.html",
+  "extrait": "le Gouvernement est habilité à prendre par voie d’ordonnance, dans un délai de neuf mois à compter de la promulgation de la présente loi",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "L’ordonnance vise à transposer la directive (UE) 2024/2853.",
+  "url": "https://www.senat.fr/leg/pjl26-192.html",
+  "extrait": "1° Transposer la directive (UE) 2024/2853 du Parlement européen et du Conseil du 23 octobre 2024",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "Proposition de la Commission du 25 novembre 2026 (Quantum Act).",
+  "url": "https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act",
+  "extrait": "Proposal for a Quantum Act POLICY AND LEGISLATION Publication 25 November 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Référence COM(2026) 965.",
+  "url": "https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act",
+  "extrait": "COM(2026) 965 - Proposal for a Regulation (Quantum Act)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Les administrations soumises à NIS2 n’attribueraient certains marchés qu’à des offres post-quantiques et crypto-agiles.",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+  "extrait": "contracts are awarded only for products and services that support post-quantum cryptography and crypto-agility",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Entités de l’administration publique relevant de NIS2.",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+  "extrait": "Public administration entities, as defined in Article 6(35) of Directive (EU) 2022/2555",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Exigences techniques fixées par des actes d’exécution.",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+  "extrait": "The Commission shall adopt implementing acts that set out the technical requirements under which products or services can be deemed to support post-quantum cryptography and crypto-agility",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "À défaut de solution post-quantique adaptée : offre crypto-agile avec plan de migration documenté.",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+  "extrait": "contracts may be awarded only if the products and services support crypto-agility and include a documented migration plan",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Systèmes quantiques exclusivement militaires ou de défense exclus.",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+  "extrait": "excluding quantum systems specifically designed and intended exclusively for military or defence purposes",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Procédures lancées à partir de six mois après l’entrée en vigueur.",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+  "extrait": "please insert the date falling six months after the entry into force of this Regulation",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Proposition à adopter par le Parlement européen et le Conseil.",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026PC0965",
+  "extrait": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Quantum Act : selon la proposition de la"
+ },
+ {
+  "affirmation": "Le 29 octobre 2026, la Commission a invité les États membres à un deuxième appel SAFE.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "The European Commission is inviting Member States to participate in the second round of the Security Action for Europe (SAFE) instrument",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "Date : 29 octobre 2026.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "Publication date 29 October 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "Enveloppe de 21,3 milliards d’euros ouverte à tous.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "With an allocation of €21.3 billion, this second call will be open to all Member States",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "Priorités : défense aérienne et antimissile, drones et anti-drones, munitions et missiles.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "prioritise the urgent needs of Ukrainian and Member States' armed forces in the areas of air and missile defence systems, drones and counter-drone systems, and ammunition and missiles",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "Accords de prêt des 19 États participants approuvés.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "the EU has approved loan agreements from all 19 Member States who decided to participate in the instrument",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "16 accords signés.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "For 16 of those, the Commission has already signed their loan agreements",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "Près de 13,5 milliards d’euros versés à 11 États membres.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "The Commission has so far disbursed almost €13.5 billion across 11 Member States",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "SAFE est un instrument de prêts.",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+  "extrait": "part of the €150 billion in long-maturity SAFE loans adopted in May 2025",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SAFE : le 29 octobre 2026, la Commission"
+ },
+ {
+  "affirmation": "Chapô Licences : Amazon publie les poids d’Ergo sous une licence propre qui permet la redistribution sous conditions.",
+  "url": "https://aws.amazon.com/products/ergo/",
+  "extrait": "You can download the model weights free of charge, run, fine-tune, modify, redistribute, and build Ergo into commercial products, as long as you follow the license and its Acceptable Use Policy",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Ergo publié le 1er décembre 2026.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "extrait": "Release date December 1, 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Modèle d’IA pour le code et les agents.",
+  "url": "https://aws.amazon.com/products/ergo/",
+  "extrait": "A frontier open weight model for software engineering and agentic workflows",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Licence propre à Amazon : Amazon Ergo Open-Weights License.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "Amazon Ergo Open-Weights License Amazon hereby grants permission, free of charge",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Redistribution à condition de joindre la licence à chaque copie.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "Licensee shall include this license in all copies or substantial portions of the Model",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Respect d’une politique d’usage acceptable annexée.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "adhere to the Acceptable Use Policy attached as Exhibit A",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Politique d’usage datée du 1er décembre 2026.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "EXHIBIT A - Acceptable Use Policy Dated: December 1, 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "La licence permet de modifier et de redistribuer le modèle.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "to use, run, deploy, copy, fine-tune or otherwise modify, merge, publish, distribute, sublicense, and/or sell copies of the Model",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Selon Amazon, le modèle peut servir dans des produits et services commerciaux.",
+  "url": "https://aws.amazon.com/products/ergo/",
+  "extrait": "Yes, you can use Amazon Ergo in commercial products and services",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Accord écrit séparé exigé seulement pour un service hébergé si le chiffre d’affaires avec les affiliés dépasse 20 millions de dollars.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "If Licensee or any of its affiliates operates a Model as a Service business (defined below), and the aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Nuance : seuil apprécié sur toute période de 12 mois consécutifs.",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Service hébergé : accès à des modèles via API ou point de terminaison hébergé.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "providing third parties with access to artificial intelligence models for inference or fine-tuning, via API or hosted endpoint",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "L’usage du modèle comme composant du produit du licencié n’est pas visé.",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "extrait": "Licensee's use of the Model as a component to power features of the Licensee's own product or service that is not part of a Model as a Service business",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Les poids sont publiés sur Hugging Face.",
+  "url": "https://aws.amazon.com/products/ergo/",
+  "extrait": "Amazon Ergo's weights are available on Hugging Face under the Amazon Ergo Open-Weights License",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "Impact potentiel : obligations AI Act des modèles d’IA à usage général (Amazon se déclare fournisseur au sens de l’AI Act).",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "extrait": "Under the EU AI Act, Amazon Media EU S.à r.l. is the provider",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Amazon Ergo : publié le 1er décembre 202"
+ },
+ {
+  "affirmation": "La SFC compte plaider à la mi-février contre Vizio.",
+  "url": "https://sfconservancy.org/news/2026/nov/25/2026-fundraiser-match-begins/",
+  "extrait": "with which we finally expect to be in court arguing in mid-February",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SFC contre Vizio : l’association compte "
+ },
+ {
+  "affirmation": "Billet consacré à la campagne de dons.",
+  "url": "https://sfconservancy.org/news/2026/nov/25/2026-fundraiser-match-begins/",
+  "extrait": "2026 fundraiser match begins!",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SFC contre Vizio : l’association compte "
+ },
+ {
+  "affirmation": "La campagne court jusqu’au 15 janvier 2027.",
+  "url": "https://sfconservancy.org/news/2026/nov/25/2026-fundraiser-match-begins/",
+  "extrait": "Until January 15, 2027, all donations will be doubled",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SFC contre Vizio : l’association compte "
+ },
+ {
+  "affirmation": "Page du dossier mise à jour le 27 février 2026, procès indiqué fin 2026.",
+  "url": "https://sfconservancy.org/vizio/",
+  "extrait": "Last Update: February 27, 2026 Trial Date: late 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SFC contre Vizio : l’association compte "
+ },
+ {
+  "affirmation": "Cour supérieure de Californie (comté d’Orange) ; en cours.",
+  "url": "https://sfconservancy.org/vizio/",
+  "extrait": "Court Type: Orange County Superior Court Status: Ongoing",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SFC contre Vizio : l’association compte "
+ },
+ {
+  "affirmation": "Action fondée sur la GPL (tiers bénéficiaire) ; la SFC poursuit Vizio depuis 2021.",
+  "url": "https://sfconservancy.org/vizio/",
+  "extrait": "So in October 2021 SFC sued Vizio in California state court. The lawsuit is filed as a third-party beneficiary of GPLv2",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SFC contre Vizio : l’association compte "
+ },
+ {
+  "affirmation": "Remise MCBA jusqu’à 50 % pour une signature d’ici le 31 décembre 2026.",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "Up to 50% for Licensees that join both pools and execute the MCBA on or before December 31, 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Communiqué du 11 novembre 2026 ; réduction en deux temps approuvée par les concédants HEVC Advance et VVC Advance.",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "BOSTON – November 11, 2026 – Access Advance LLC today announced that the Licensors of the HEVC Advance and VVC Advance Patent Pools have independently approved a two-step, phased reduction",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Jusqu’à 40 % du 1er janvier au 30 juin 2027.",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "Up to 40% for Licensees that join both pools and execute the MCBA from January 1, 2027, through June 30, 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Puis jusqu’à 25 %.",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "Up to 25% for Licensees that join both pools and execute the MCBA on or after July 1, 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Téléphone mobile en région 1 : 0,50, puis 0,60, puis 0,75 dollar.",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "carries a royalty of $0.50 for Licensees that sign by December 31, 2026, $0.60 for those that sign in the first half of 2027, and $0.75 for those that sign on or after July 1, 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Le MCBA est un accord administratif, pas une licence distincte.",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "The MCBA is an administrative agreement, not a separate license",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "9 décembre 2026 : entrée en vigueur de la loi allemande sur la responsabilité du fait des produits.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 9. Dezember 2026 in Kraft",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "9 décembre 2026 Allemagne : entrée en vi"
+ },
+ {
+  "affirmation": "Date limite de transposition de la directive (UE) 2024/2853 le même jour.",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+  "extrait": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 9 December 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "9 décembre 2026 Allemagne : entrée en vi"
+ },
+ {
+  "affirmation": "La directive s’applique aux produits mis sur le marché ou mis en service après le 9 décembre 2026.",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+  "extrait": "This Directive shall apply to products placed on the market or put into service after 9 December 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "9 décembre 2026 Allemagne : entrée en vi"
+ },
+ {
+  "affirmation": "La directive étend la responsabilité du fait des produits aux logiciels.",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+  "extrait": "no-fault liability for defective products should apply to all movables, including software",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "9 décembre 2026 Allemagne : entrée en vi"
+ },
+ {
+  "affirmation": "En France, l’habilitation à légiférer par ordonnance n’est pas encore votée (projet déposé, première lecture au Sénat).",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Première lecture - Sénat 25 novembre 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "9 décembre 2026 Allemagne : entrée en vi"
+ },
+ {
+  "affirmation": "Wolf Theiss range la directive parmi les exigences de sécurité plus strictes annoncées pour les logiciels, produits numériques et l’IA.",
+  "url": "https://www.wolftheiss.com/insights/software-digital-products-and-ai-stricter-safety-requirements-on-the-horizon/",
+  "extrait": "Software, digital products and AI: stricter safety requirements on the horizon",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "9 décembre 2026 Allemagne : entrée en vi"
+ },
+ {
+  "affirmation": "10 décembre 2026 : CMP sur la loi Résilience, 9 h 30 à l’Assemblée nationale.",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Réunion de CMP 10 déc. 2026 Horaire : 9 h 30 Lieu : Assemblée nationale",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 décembre 2026 Commission mixte parita"
+ },
+ {
+  "affirmation": "La loi Résilience transpose NIS2.",
+  "url": "https://next.ink/268104/derniere-ligne-droite-pour-le-pjl-resilience-qui-passe-le-vote-solennel-a-lassemblee/",
+  "extrait": "Il transpose les directives européennes NIS2, DORA et REC",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 décembre 2026 Commission mixte parita"
+ },
+ {
+  "affirmation": "Lecture des conclusions inscrite parmi les votes solennels, sous réserve de leur dépôt.",
+  "url": "https://www2.assemblee-nationale.fr/17/la-conference-des-presidents/releve-de-conclusions/reunion-du-mardi-1er-decembre-2026",
+  "extrait": "sous réserve de leur dépôt, sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 décembre 2026 Commission mixte parita"
+ },
+ {
+  "affirmation": "Sénat 12 mars 2025 ; Assemblée 17 novembre 2026 (contexte).",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "Texte n° 366 modifié par l'Assemblée nationale le 17 novembre 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 décembre 2026 Commission mixte parita"
+ },
+ {
+  "affirmation": "Texte transmis au Sénat après la lecture de l’Assemblée : n° 189 (2026-2027).",
+  "url": "https://www.senat.fr/leg/pjl26-189.html",
+  "extrait": "Texte n° 189 (2026-2027) transmis au Sénat le 24 novembre 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 décembre 2026 Commission mixte parita"
+ },
+ {
+  "affirmation": "15 décembre 2026 : réunion publique du DTAG, de 10 h à 13 h.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "DATES: Tuesday, December 15, 2026, from 10:00 a.m. until 1:00 p.m",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Réunion en ligne (Microsoft Teams).",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "The public may attend virtually via Microsoft Teams",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Inscription jusqu’au 11 décembre.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "by COB Friday, December 11, 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Thèmes : exemption 126.4, liste commune de technologies exportables sans licence par transaction vers des alliés (OTAN).",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "Steps that could be taken to increase the use of ITAR section 126.4 (``by or for'' U.S. Government); 2. How to structure a common list of defense technologies/ capabilities that would not require a transactional license for export to designated allies (e.g., NATO)",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Thèmes : réforme des transferts à des tiers (FMS) et critères des ventes G2G.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "How to reform the Third Party Transfer process (TPT)",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Thème : critères des ventes réservées aux accords d’État à État.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "Feedback on the recently updated Government-to-Government (G2G)-only criteria and the 2025 G2G-Only List",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Avis publié au Federal Register le 23 novembre 2026.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "extrait": "Federal Register Volume 91, Number 224 (Monday, November 23, 2026)",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Révision de la USML proposée le 1er octobre 2026, commentaires jusqu’au 30 novembre.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20079.htm",
+  "extrait": "Send comments by November 30, 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "Révision de la liste des munitions (titre de la règle proposée).",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20079.htm",
+  "extrait": "Review of the U.S. Munitions List and Related Definitions and License Exemptions ACTION: Proposed rule",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "15 décembre 2026 Réunion publique du DTA"
+ },
+ {
+  "affirmation": "23 décembre 2026 : fin de la clause transitoire Entity List.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "provided the export, reexport, or transfer (in-country) is completed no later than December 23, 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "23 décembre 2026 Entity List : fin de la"
+ },
+ {
+  "affirmation": "Envois en route le 23 novembre 2026, date d’effet.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "that were en route aboard a carrier to a port of export, reexport, or transfer (in-country), on November 23, 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Nuance : le détail dit « envois partis avant le 23 novembre » ; la règle vise les envois en route le 23 novembre.",
+  "ref": "23 décembre 2026 Entity List : fin de la"
+ },
+ {
+  "affirmation": "Ensuite, licence pour tout article soumis à l’EAR, présomption de refus.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "These entities will be added with a license requirement for all items subject to the EAR and licenses will be reviewed under a presumption of denial",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "23 décembre 2026 Entity List : fin de la"
+ },
+ {
+  "affirmation": "Sept entités de Malaisie, Singapour, Thaïlande.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "23 décembre 2026 Entity List : fin de la"
+ },
+ {
+  "affirmation": "29 décembre 2026 : licence d’exportation chinoise exigée.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "本公告自2026年12月29日起正式实施",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "29 décembre 2026 Chine : licence d’expor"
+ },
+ {
+  "affirmation": "Logiciels visés : système d’exploitation, simulation, plateforme collaborative, collecte de données et entraînement de modèles.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "a．机器人操作系统； b．虚拟仿真系统； c．云-边-端协同平台； d．数据采集与模型训练系统",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "29 décembre 2026 Chine : licence d’expor"
+ },
+ {
+  "affirmation": "Annonce n° 63 datée du 30 novembre 2026.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "商务部 海关总署 2026年11月30日",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "29 décembre 2026 Chine : licence d’expor"
+ },
+ {
+  "affirmation": "Licence du ministère du Commerce.",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "向国务院商务主管部门申请许可",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "29 décembre 2026 Chine : licence d’expor"
+ },
+ {
+  "affirmation": "Recherche fondamentale exclue (commande du mouvement et des tâches).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "2E905.f项不管制用于基础研究的运动与作业控制技术",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "29 décembre 2026 Chine : licence d’expor"
+ },
+ {
+  "affirmation": "10 janvier 2027 : fin de la suspension de la règle des affiliés.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "This final rule extends the suspension through January 10, 2027",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Règle finale publiée au Federal Register le 9 novembre 2026.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "Federal Register Volume 91, Number 215 (Monday, November 9, 2026)",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "La suspension d’un an devait prendre fin le 9 novembre 2026.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "imposing a one-year suspension of the Affiliates Rule, which was set to end November 9, 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Commentaires examinés dans des règles ultérieures.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "Public comments received on the Affiliates Rule will be considered for future, subsequent rulemakings",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "La règle ne donne pas de motif à la prolongation.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "BIS is extending the suspension until January 10, 2027. Export Control Reform Act of 2018",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Absence de motif constatée à la lecture de la règle (aucune justification après l’annonce de la prolongation).",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Règle des affiliés : détention à 50 % ou plus par des entités inscrites (Baker McKenzie).",
+  "url": "https://sanctionsnews.bakermckenzie.com/bis-extends-suspension-of-the-affiliates-rule-through-january-10-2027/",
+  "extrait": "to foreign entities owned 50% or more, directly or indirectly, individually or in the aggregate, by one or more such listed parties",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Selon Baker McKenzie, date de fin de la trêve commerciale.",
+  "url": "https://sanctionsnews.bakermckenzie.com/bis-extends-suspension-of-the-affiliates-rule-through-january-10-2027/",
+  "extrait": "the United States and China had agreed to extend the trade truce through January 10, 2027",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Selon Nixon Peabody, date de fin de la trêve commerciale.",
+  "url": "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027",
+  "extrait": "The new date tracks the extended US-China trade truce",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Baker McKenzie recommande de poursuivre la préparation du filtrage fondé sur la détention.",
+  "url": "https://sanctionsnews.bakermckenzie.com/bis-extends-suspension-of-the-affiliates-rule-through-january-10-2027/",
+  "extrait": "companies should continue to prepare ownership-based screening and due diligence procedures",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Suspension décidée en novembre 2025.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "stayed on November 10, 2025, at 90 FR 50857",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "17 février 2027 : date limite des autorisations des centres de données.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "have 90 days (i.e., until February 17, 2027) to obtain BIS authorization to continue to do so",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "17 février 2027 BIS : date limite des de"
+ },
+ {
+  "affirmation": "Accès fournis au 19 novembre au-delà de 12 000 000 de TPP agrégés à des entités D:5.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "data centers that have been providing remote access to D:5 entities as of November 19, 2026 in excess of 12,000,000 aggregate TPP",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "17 février 2027 BIS : date limite des de"
+ },
+ {
+  "affirmation": "Aucun délai de grâce pour les accès ouverts après le 19 novembre.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "There is no 90-day grace period for covered activities, such as providing remote access to D:5 entities, that commence after November 19, 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "17 février 2027 BIS : date limite des de"
+ },
+ {
+  "affirmation": "Règle en vigueur depuis le 19 novembre ; commentaires jusqu’au 19 janvier 2027.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+  "extrait": "Comments on the revisions and additions in this rule must be received by BIS no later than January 19, 2027",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "17 février 2027 BIS : date limite des de"
+ },
+ {
+  "affirmation": "Divulgation volontaire pour les autres infractions à 744.23.",
+  "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "extrait": "are directed to submit a voluntary self-disclosure (VSD)",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "17 février 2027 BIS : date limite des de"
+ },
+ {
+  "affirmation": "11 décembre 2027 : application complète du CRA.",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+  "extrait": "This Regulation shall apply from 11 December 2027",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "Selon l’ENISA, les stewards open source soumis à la déclaration à la même date.",
+  "url": "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched",
+  "extrait": "these reporting obligations will also apply to open-source software stewards to the extent that they are involved in the development of products with digital elements. This article shall apply from 11 December 2027",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "Selon l’ENISA, 79 % des organisations comptent être prêtes sur les SBOM.",
+  "url": "https://www.enisa.europa.eu/sites/default/files/2026-06/SBOM%20Adoption%20State%20of%20Play%202026.pdf",
+  "extrait": "79% of the organisations will reach the necessary SBOM maturity level by the time that the CRA will be fully applicable",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "Le règlement habilite la Commission à adopter des actes délégués.",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+  "extrait": "The Commission should be empowered to adopt delegated acts to supplement this Regulation",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "… et des actes d’exécution.",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+  "extrait": "should be able to adopt implementing acts establishing common specifications for the essential cybers",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "Plénière de Wassenaar à Vienne le 2 décembre 2026.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "took place in Vienna on 2 December 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "Leur plénière s’est réunie à Vienne le 2 décembre.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "took place in Vienna on 2 December 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "Listes de contrôle mises à jour (listes 2026 adoptées).",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf",
+  "extrait": "The WA Control Lists were updated and improved",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "Catégorie 5 partie 2 : mise à jour des exemples d’algorithmes.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+  "extrait": "Category 5 – Part 2 5.A.2.a. Technical Note 2.c. - update of the example algorithms",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "La liste cite ML-KEM, NTRU, FrodoKEM, CSIDH, HQC et Classic McEliece.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+  "extrait": "(e.g., ML-KEM (CRYSTALS-Kyber), NTRU, FrodoKEM); 2. Finding isogenies between Supersingular elliptic curves (e.g., CSIDH); or 3. Decoding random codes (e.g., HQC, Classic McEliece)",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "Algorithmes post-quantiques (conçus pour résister à un ordinateur quantique).",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/List-of-DU-Goods-and-Techn.-and-ML-2026.pdf",
+  "extrait": "may be referred to as being post-quantum, quantum-safe or quantum-resi",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "L’an dernier, la liste citait NewHope ou SIKE.",
+  "url": "https://www.aalto.fi/sites/default/files/2025-11/EU-list-of-dual-use-items-%28Annex-1%29.pdf",
+  "extrait": "(e.g., NewHope, Frodo, NTRUEncrypt, Kyber, Titanium); 2. Finding isogenies between Supersingular elliptic curves (e.g., Supersingular Isogeny Key Encapsulation)",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Liste 2025 de Wassenaar introuvable en ligne ; vérifié dans l’annexe I de l’UE en vigueur en 2025 (copie hébergée par Aalto), qui reprend les listes de Wassenaar. SIKE y figure sous son nom développé.",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "La catégorie 4 (calculateurs) ne change pas.",
+  "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+  "extrait": "Category 4 No amendments were made to Category 4",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "Les listes de Wassenaar n’ont pas d’effet direct ; reprise par l’UE, les États-Unis, le Royaume-Uni.",
+  "url": "https://eur-lex.europa.eu/eli/reg/2021/821/oj/eng",
+  "extrait": "The list of dual-use items contained in this Annex implements internationally agreed dual-use controls, including the Australia Group",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "L’annexe I de l’UE met en œuvre les contrôles convenus, dont Wassenaar (la note citée se poursuit par « … the Wassenaar Arrangement ») ; la reprise par les États-Unis et le Royaume-Uni n’a pas été relue dans une page.",
+  "ref": "Arrangement de Wassenaar : la plénière r",
+  "sujet": "Wassenaar : la cryptographie post-quantique"
+ },
+ {
+  "affirmation": "Le 2 décembre, trois agences américaines dont la NSA et la CISA ont publié une déclaration commune.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page bloquée pour curl (« Access Denied ») ; extrait lu via WebFetch.",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Des modèles d’IA de pointe ont résolu des problèmes mathématiques jusque-là non résolus.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "the capability to solve some of the most complex and previously unsolved problems in the field of mathematics",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page bloquée pour curl (« Access Denied ») ; extrait lu via WebFetch.",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Après consultation des entreprises, pas de menace immédiate et généralisée pour la cryptographie actuelle.",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "extrait": "do not present an immediate and widespread threat to that cryptography",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page bloquée pour curl (« Access Denied ») ; extrait lu via WebFetch.",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Le 7 décembre, l’ENISA a pris position.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "Impact of AI On Post Quantum Cryptography Back to News News Item 7 Dec 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "L’ENISA suit l’effet de ces progrès sur certains algorithmes post-quantiques.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "ENISA has been monitoring the latest developments with regards to frontier AI and its potential impact on certain categories of post-quantum algorithms and their robustness",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Agilité cryptographique : facile de changer d’algorithme ou de longueur de clé.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "it is quite easy to change the cipher algorithm or the key length when needed",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Hybridation combinant plusieurs méthodes.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "Crypto hybridisation that combines two or more cryptographic methods or algorithms is recommended",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "La cartographie des dépendances cryptographiques est une première étape solide.",
+  "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+  "extrait": "Mapping of cryptographic dependencies via Cryptographic Bills of Materials or other means is a solid first step",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "IA et cryptographie : le 2 décembre 2026",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Trivy 0.77.0 publiée le 1er décembre.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "0770-2026-12-01",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page GitHub non lisible par curl dans la session ; extrait lu via WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Contrôles expérimentaux : clé RSA de moins de 2 048 bits, certificat signé en SHA-1.",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "an RSA key is shorter than 2048 bits",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page GitHub non lisible par curl dans la session ; extrait lu via WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Trivy lit les magasins de clés (Java JKS).",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "now reads certificates and private keys from PKCS#12 and JKS keystores",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page GitHub non lisible par curl dans la session ; extrait lu via WebFetch.",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Trivy est open source.",
+  "url": "https://github.com/aquasecurity/trivy",
+  "extrait": "Apache-2.0 license",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Dépôt GitHub illisible par curl dans la session ; licence lue via WebFetch (barre latérale du dépôt).",
+  "ref": "Trivy 0.77.0 : publiée le 1er décembre 2",
+  "sujet": "IA et cryptographie : préparer l’agilité"
+ },
+ {
+  "affirmation": "Avis du CERT@VDE du 30 novembre.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "Published at 11/30/2026 11:00",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Relayé par le CERT-FR le 7 décembre.",
+  "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+  "extrait": "Date de la première version 07 décembre 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Exécution de code à distance sans authentification, paquet forgé.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Score de gravité 9,8.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "CVE-2026-127148 9.8",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Sans identifiants ni action de l’utilisateur (PR:N/UI:N).",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Windows corrigé ; Linux attend la 4.24, prévue en décembre.",
+  "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+  "extrait": "Pour l'environnement Windows passer en version 3.5.22.50 ; Pour CODESYS Visualization passer en version 4.11.0.0 ; Pour Linux passer sur la version 4.24.0.0. Ce correctif est attendu courant du mois de décembre",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Restreindre l’accès réseau aux services du protocole en ligne par pare-feu et segmentation.",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "Restrict network access to the CODESYS online protocol services using firewalls and network segmentation",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Moteur embarqué dans les automates de nombreux fabricants.",
+  "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+  "extrait": "Cet environnement d'exécution est présent sur près de 1000 types d'automates de plus de 500 fabricants",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : selon un avis du CERT@",
+  "sujet": "CODESYS : une faille dans les automates"
+ },
+ {
+  "affirmation": "Avis publié le 8 décembre, applicable dès ce jour.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "The effective date of this policy is [INSERT DATE OF PUBLICATION IN THE FEDERAL REGISTER]",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét",
+  "sujet": "ITAR : cinquante jours pour une licence"
+ },
+ {
+  "affirmation": "La DDTC vise 50 jours pour instruire les demandes.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "DDTC will aim to complete the review and adjudication of license applications within 50 days of receipt",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét",
+  "sujet": "ITAR : cinquante jours pour une licence"
+ },
+ {
+  "affirmation": "Réexamen interne : indication écrite dans les 30 jours, sinon licence délivrable.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "must relay within 30 days of internal staffing, in writing, the nature and status of the review to the Office of Defense Trade Controls Licensing. Otherwise, DDTC may exercise its authority to issue the license",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét",
+  "sujet": "ITAR : cinquante jours pour une licence"
+ },
+ {
+  "affirmation": "Approbation sauf lacune administrative ou motif ITAR.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "DDTC will aim to approve license applications unless the application has administrative deficiencies that must be corrected or meets one or more of the criteria in ITAR § 120.18",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét",
+  "sujet": "ITAR : cinquante jours pour une licence"
+ },
+ {
+  "affirmation": "Le texte de l’ITAR ne change pas.",
+  "url": "https://public-inspection.federalregister.gov/2026-24867.pdf",
+  "extrait": "administration of existing authorities",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ITAR : selon un avis du département d’Ét",
+  "sujet": "ITAR : cinquante jours pour une licence"
+ },
+ {
+  "affirmation": "La directive devait être transposée au plus tard le 9 décembre.",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+  "extrait": "necessary to comply with this Directive by 9 December 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "La loi allemande entre en vigueur le 9 décembre.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "am 9. Dezember 2026 in Kraft",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "Logiciels = produits, sauf open source hors activité commerciale.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Software mit Ausnahme von freier und Open-Source-Software, die außerhalb einer Geschäftstätigkeit entwickelt oder bereitgestellt wird",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "Un produit intégré à un autre reste un produit.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Es ist unerheblich, ob das Produkt in ein anderes Produkt oder in eine unbewegliche Sache integriert oder damit verbunden ist",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "Projet de loi d’habilitation déposé au Sénat le 25 novembre.",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "déposé au Sénat le 25 novembre 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "Habilitation à transposer par ordonnance.",
+  "url": "https://www.senat.fr/leg/pjl26-192.html",
+  "extrait": "le Gouvernement est habilité à prendre par voie d’ordonnance",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "Au 7 décembre, ni commission saisie ni date d’examen.",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Page mise à jour le 7 décembre 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Absence constatée sur la fiche (seul le dépôt figure).",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "L’ancienne loi s’applique aux produits mis sur le marché jusqu’au 8 décembre inclus.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Für Produkte, die bis einschließlich 8. Dezember 2026 in Verkehr gebracht oder in Betrieb genommen worden sind",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Page lue via WebFetch (PDF enregistré puis converti par pdftotext) : curl reçoit 403 de recht.bund.de depuis la session.",
+  "ref": "Responsabilité du fait des produits : l’",
+  "sujet": "Responsabilité produit : l’Allemagne prête"
+ },
+ {
+  "affirmation": "Le 10 décembre à 9 h 30, CMP sur la loi Résilience.",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "Réunion de CMP 10 déc. 2026 Horaire : 9 h 30",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 décembre 2026 Commission mixte parita",
+  "sujet": "Date à retenir"
+ },
+ {
+  "affirmation": "Sept sénateurs et sept députés.",
+  "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "extrait": "M. Damien Michallet, Mme Marie-Claire Carrère-Gée, M. Cédric Perrin, M. Olivier Cadic, Mme Audrey Linkenheld, Mme Michelle Gréaume et M. Bernard Fialaire",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Sept sénateurs titulaires énumérés (et sept députés titulaires sur la même page).",
+  "ref": "10 décembre 2026 Commission mixte parita",
+  "sujet": "Date à retenir"
+ },
+ {
+  "affirmation": "La loi Résilience transpose notamment NIS2.",
+  "url": "https://next.ink/268104/derniere-ligne-droite-pour-le-pjl-resilience-qui-passe-le-vote-solennel-a-lassemblee/",
+  "extrait": "Il transpose les directives européennes NIS2, DORA et REC",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "10 décembre 2026 Commission mixte parita",
+  "sujet": "Date à retenir"
+ },
+ {
+  "affirmation": "Seuls certains robots à pattes sont visés, par exemple une masse d’au moins 80 kg (article, synthèse, papier).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "额定负载下设备总重（含电池）大于等于80 kg",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Annonce n° 63, poste 2B905.a.1, caractéristique a (traduction de travail).",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Ou une vitesse maximale d’au moins 20 km/h (synthèse, papier).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "最大运动速度大于等于20 km/h",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Poste 2B905.a.1, caractéristique d.",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "Les logiciels 2D905 visent tous les types de robots à pattes (article, papier).",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "2D905．专门设计用于所有类型的腿式机器人的以下软件",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Chine : selon une annonce du ministère d"
+ },
+ {
+  "affirmation": "La loi allemande entre pour l’essentiel en vigueur le 9 décembre 2026 (article 17).",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 9. Dezember 2026 in Kraft.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Article 17 du texte publié au BGBl. ; les articles 2 et 5 à 16 entrent en vigueur le lendemain de la promulgation.",
+  "ref": "Responsabilité du fait des produits : l’"
+ },
+ {
+  "affirmation": "L’ancienne loi de 1989 reste applicable aux produits mis sur le marché ou en service jusqu’au 8 décembre 2026 inclus.",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/321/regelungstext.pdf?__blob=publicationFile&v=1",
+  "extrait": "Für Produkte, die bis einschließlich 8. Dezember 2026 in Verkehr gebracht oder in Betrieb genommen worden",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "§ 23, disposition transitoire.",
+  "ref": "Responsabilité du fait des produits : l’"
+ }
+]

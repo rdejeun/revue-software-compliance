@@ -1,0 +1,28 @@
+{
+ "n": 10,
+ "date_iso": "2026-12-08",
+ "date_long": "Mardi 8 décembre 2026",
+ "date": "8 décembre 2026",
+ "site": "https://revue.dejeun.es/",
+ "toc": [
+  "À la une",
+  "SBOM et normes",
+  "Outils",
+  "Chaîne d’approvisionnement",
+  "Commerce international",
+  "France et UE",
+  "Licences",
+  "Agenda"
+ ],
+ "redaction": "Anthropic Claude Opus 5.5",
+ "agenda_refs": [
+  "https://www.recht.bund.de/bgbl/1/2026/321/VO.html",
+  "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
+  "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23775.htm",
+  "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+  "https://eur-lex.europa.eu/eli/reg/2024/2847/oj"
+ ]
+}

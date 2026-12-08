@@ -57,58 +57,6 @@
   "motif": "place de la version imprimable et budget de lecture"
  },
  {
-  "sujet": "Xen : trois failles de l’hyperviseur sur x86",
-  "mis_en_reserve": "2026-12-01",
-  "rubrique": "Sécurité de la chaîne d’approvisionnement",
-  "cote": [
-   2,
-   1,
-   3
-  ],
-  "fiabilite": "B",
-  "item": [
-   {
-    "t": "Xen : selon un avis publié le 26 novembre 2026, trois failles de l’hyperviseur, présentes depuis la version 4.7, permettent à certaines machines virtuelles invitées sur x86 une élévation de privilèges, un déni de service de tout l’hôte ou des fuites d’informations ("
-   },
-   {
-    "t": "oss-security",
-    "href": "https://www.openwall.com/lists/oss-security/2026/11/26/6"
-   },
-   {
-    "t": ")."
-   }
-  ],
-  "attrs": {
-   "date": "2026-11-26",
-   "rappel": false,
-   "themes": [
-    "chaine"
-   ],
-   "fiabilite": "B",
-   "cote": [
-    2,
-    1,
-    3
-   ]
-  },
-  "sum": {
-   "titre": "Xen : trois failles de l’hyperviseur sur x86",
-   "statut": "Avis XSA-535 publié le 26 novembre 2026 (CVE-2026-119781, CVE-2026-119782, CVE-2026-119783) ; aucune exploitation connue",
-   "fonctions": "PSIRT, ingénierie logicielle, intégration système",
-   "essentiel": "Selon l’avis, les versions 4.7 et suivantes de Xen sont vulnérables, mais seulement sur les systèmes x86. Seuls les invités HVM et PVH qui utilisent la pagination assistée par le matériel (HAP) peuvent exploiter la faille. Les conséquences possibles sont une élévation de privilèges, un déni de service touchant l’ensemble de l’hôte et des fuites d’informations.",
-   "contexte": "Xen est un hyperviseur open source utilisé pour faire cohabiter plusieurs systèmes sur un même calculateur, y compris dans des équipements embarqués qui isolent des fonctions de criticités différentes. Les invités HVM sont des machines virtuelles entièrement virtualisées ; les invités PVH combinent virtualisation matérielle et interfaces paravirtualisées. Les processeurs Arm ne sont pas concernés par cet avis.",
-   "impact_avere": "Un produit x86 qui embarque Xen et accueille des invités HVM ou PVH doit recevoir les correctifs de l’avis XSA-535.",
-   "impact_potentiel": "Une isolation entre fonctions de criticités différentes reposant sur Xen pourrait être franchie par un invité compromis.",
-   "a_verifier": [
-    "Nos produits embarquent-ils Xen sur x86 ?",
-    "Nos invités sont-ils de type HVM ou PVH avec HAP ?",
-    "Notre fournisseur de plate-forme a-t-il publié les correctifs ?"
-   ],
-   "papier": "Seuls les invités HVM et PVH qui utilisent la pagination assistée par le matériel, ou HAP, peuvent exploiter les failles. Les processeurs Arm ne sont pas concernés. {{3|Les trois failles portent les identifiants CVE-2026-119781 à CVE-2026-119783.}}\n\nUn hyperviseur sert à faire cohabiter plusieurs systèmes sur un même calculateur, y compris dans des équipements qui isolent des fonctions de criticités différentes.\n\nL’intégrateur d’un produit x86 qui embarque Xen doit appliquer les correctifs de l’avis. {{1|Une isolation entre fonctions reposant sur Xen pourrait être franchie par un invité compromis.}}"
-  },
-  "motif": "place de la version imprimable (débordement)"
- },
- {
   "sujet": "zstd : une fuite de mémoire dans la décompression",
   "mis_en_reserve": "2026-12-01",
   "rubrique": "Sécurité de la chaîne d’approvisionnement",
@@ -159,5 +107,63 @@
    "papier": "Des données compressées spécialement construites peuvent faire apparaître, dans la sortie décompressée, le contenu d’un tampon interne de la bibliothèque.\n\nZstandard est très répandue et souvent recopiée dans le code d’autres composants, ce qui la rend difficile à repérer. {{3|Le cas de Brotli, exploité en octobre, l’a montré.}}\n\nLe fabricant doit rechercher zstd dans ses SBOM, copies intégrées comprises, et passer en 1.6.0 les produits qui décompressent des données reçues de l’extérieur. {{1|Des données sensibles en mémoire pourraient sinon fuiter vers l’expéditeur.}}"
   },
   "motif": "place de la version imprimable (débordement)"
+ },
+ {
+  "sujet": "Royaume-Uni : 14,3 millions de livres de règlements transactionnels",
+  "mis_en_reserve": "2026-12-08",
+  "rubrique": "Commerce international : exportations et sanctions",
+  "cote": [
+   2,
+   1,
+   3
+  ],
+  "fiabilite": "A",
+  "item": [
+   {
+    "t": "Royaume-Uni : selon l'avis aux exportateurs 2026/26 du 3 décembre 2026, trois entreprises ont versé au troisième trimestre 14,3 millions de livres de règlements transactionnels pour des infractions au contrôle des exportations ou aux sanctions ("
+   },
+   {
+    "t": "ECJU",
+    "href": "https://www.gov.uk/government/publications/notice-to-exporters-202626-update-on-compound-settlements/notice-to-exporters-202626-update-on-compound-settlements"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "HMRC",
+    "href": "https://www.gov.uk/government/publications/businesses-agreeing-to-a-compound-settlement-for-strategic-export-and-sanction-offences/agreed-compound-settlements-for-strategic-export-and-sanction-offences"
+   },
+   {
+    "t": ")."
+   }
+  ],
+  "attrs": {
+   "date": "2026-12-03",
+   "rappel": false,
+   "themes": [
+    "sanctions",
+    "export-ue"
+   ],
+   "fiabilite": "A",
+   "cote": [
+    2,
+    1,
+    3
+   ]
+  },
+  "sum": {
+   "titre": "Royaume-Uni : 14,3 millions de livres de règlements transactionnels",
+   "statut": "Avis aux exportateurs 2026/26 publié le 3 décembre 2026 ; règlements versés au troisième trimestre 2026",
+   "fonctions": "Contrôle des exportations, juridique, filiales britanniques",
+   "essentiel": "Au troisième trimestre 2026, trois entreprises britanniques ont versé au fisc et aux douanes britanniques (HMRC) 14 318 081,53 livres de règlements transactionnels, qui éteignent les poursuites. Selon la page de HMRC, Airbus Operations Limited a versé 6 409 388 livres pour n'avoir pas tenu, à plusieurs reprises, des registres exacts des transferts de technologie contrôlée exigés par trois licences générales d'exportation (OGEL). Illumina Cambridge Limited a versé 7 438 840,13 livres pour des infractions au règlement Russie : des biens sous sanctions ont rejoint la Russie indirectement, par une chaîne d'approvisionnement, sans exportation depuis le Royaume-Uni. Un troisième règlement, de 469 853,40 livres, sanctionne une exportation sans licence de biens à double usage.",
+   "contexte": "L'unité conjointe de contrôle des exportations (ECJU) publie ces règlements dans des avis aux exportateurs ; la page de HMRC mentionne aussi un règlement d'octobre 2026, de 256 504,99 livres.",
+   "impact_avere": "Une filiale britannique qui utilise une licence générale doit tenir, pour chaque transfert de technologie contrôlée, le registre que la licence exige.",
+   "impact_potentiel": "Un groupe dont des filiales étrangères reçoivent des biens britanniques pourrait être poursuivi si ces biens rejoignent un pays sous sanctions.",
+   "a_verifier": [
+    "Nos entités britanniques tiennent-elles le registre exigé par chaque OGEL ?",
+    "Nos flux entre filiales sont-ils contrôlés au regard des sanctions ?"
+   ],
+   "papier": "Le plus important, 7 438 840,13 livres, a été versé par Illumina Cambridge Limited au titre du règlement Russie, selon la page du fisc et des douanes britanniques (HMRC). Des biens sous sanctions ont rejoint la Russie indirectement, par une chaîne d'approvisionnement, sans exportation depuis le Royaume-Uni.\n\nAirbus Operations Limited a versé 6 409 388 livres : l'entreprise n'a pas tenu, à plusieurs reprises, des registres exacts des transferts de technologie contrôlée exigés par trois licences générales d'exportation (OGEL). {{2|Un troisième règlement, de 469 853,40 livres, sanctionne une exportation sans licence de biens à double usage.}} {{3|La page ajoute un règlement d'octobre 2026, de 256 504,99 livres.}}\n\nUne filiale britannique qui utilise une licence générale doit tenir le registre exigé pour chaque transfert de technologie. {{1|Un groupe dont des filiales étrangères reçoivent des biens britanniques pourrait être poursuivi si ces biens rejoignent un pays sous sanctions.}}"
+  }
  }
 ]
