@@ -1,0 +1,83 @@
+{
+ "duree_s": 426,
+ "octets": 3544455,
+ "mots": 1212,
+ "modele": "eleven_v4",
+ "seed": 20261004,
+ "voix": {
+  "A": {
+   "nom": "Julie",
+   "voice": "d3AXX0BlgJHYFCuH9X88"
+  },
+  "B": {
+   "nom": "Guillaume",
+   "voice": "cTNP6ZM2mLTKj2BFhxEh"
+  }
+ },
+ "genere_le": "2026-12-08T04:14:56Z",
+ "sha_script": "a192bbef5982853b2017ad448e71ad607ac209372d05161657fa661691f6ec3f",
+ "extrait": false,
+ "repliques": 40,
+ "prononciation": "dictionnaire ElevenLabs FpDecNHetQlxYGxwx5UJ",
+ "qc": {
+  "Loudness intégré du master": "-19.0 LUFS",
+  "True peak": "-1.0 dBTP",
+  "Écart de loudness A/B": "0.00 LU",
+  "Écart de timbre A/B (150 Hz–8 kHz)": "9.6 → 1.1 dB",
+  "Réverbération propre à une voix (fins de mots −20 → −45 dB)": "A 68 → 28 ms, B 23 → 21 ms",
+  "Durée": "414.1 s (blocs : 414.4 s)",
+  "Clics": "0 saut(s) anormal(aux)",
+  "Fidélité au script (faster-whisper)": "10.3 % de mots différents sur 1286"
+ },
+ "requetes": 6,
+ "chapitres": [
+  {
+   "titre": "Ouverture",
+   "court": "Ouverture",
+   "debut_s": 0.0
+  },
+  {
+   "titre": "Wassenaar : la cryptographie post-quantique",
+   "court": "Wassenaar",
+   "debut_s": 31.4,
+   "long": "Wassenaar : cryptographie post-quantique"
+  },
+  {
+   "titre": "IA et cryptographie : préparer l’agilité",
+   "court": "IA et cryptographie",
+   "debut_s": 115.6,
+   "long": "IA et cryptographie : l’agilité recommandée"
+  },
+  {
+   "titre": "CODESYS : une faille dans les automates",
+   "court": "CODESYS",
+   "debut_s": 219.7,
+   "long": "CODESYS Control : faille critique"
+  },
+  {
+   "titre": "ITAR : cinquante jours pour une licence",
+   "court": "ITAR",
+   "debut_s": 281.4,
+   "long": "ITAR : objectif de cinquante jours"
+  },
+  {
+   "titre": "Responsabilité produit : l’Allemagne prête",
+   "court": "Responsabilité produit",
+   "debut_s": 340.2,
+   "long": "Responsabilité du fait des produits"
+  },
+  {
+   "titre": "Date à retenir",
+   "court": "Agenda",
+   "debut_s": 393.3,
+   "long": "Date à retenir"
+  },
+  {
+   "titre": "Clôture",
+   "court": "Clôture",
+   "debut_s": 412.7
+  }
+ ],
+ "fichier": "episode.m4a",
+ "figeage": "7866a6af807d"
+}
