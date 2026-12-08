@@ -11,7 +11,9 @@
   "texte": false,
   "legendes": [],
   "candidats": 2,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e5.0.svg",
+  "source": "e5.0-2.svg"
  },
  {
   "id": "e8.1",
@@ -34,7 +36,7 @@
   "message": "La base de licences de ScanCode est désormais un paquet à part, qu'il faut emporter avec l'outil.",
   "repere": "un gros dictionnaire orange à la couverture vierge, la base de licences",
   "action": "une collègue court derrière un technicien qui part avec sa caisse à outils et lui tend le gros livre oublié",
-  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left: a technician walks away to the left carrying a big toolbox. Right: a colleague hurries after him, holding out a huge thick book with a blank cover in both arms, calling him back. Faces fully drawn: technician surprised, looking back over his shoulder; colleague insistent. Orange on the big book.",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left: a technician with a big toolbox stops and turns around, mouth open in surprise. Right: his colleague runs toward him, holding out one huge thick orange dictionary with a large blank cover, in both arms. Only these two characters and two objects, nothing else. Faces fully drawn: technician surprised, colleague urgent. Orange on the dictionary.",
   "alt": "Une collègue court derrière un technicien qui part avec sa caisse à outils et lui tend un gros livre qu'il a oublié.",
   "format": "3:2",
   "texte": false,
@@ -48,7 +50,7 @@
   "message": "Une faille permet de prendre la main à distance sur des automates, sans mot de passe ; il faut les isoler du réseau.",
   "repere": "une armoire de commande industrielle dont la porte s'ouvre toute seule",
   "action": "un intrus pointe une grosse télécommande vers l'armoire pendant qu'une technicienne dresse une barrière entre eux",
-  "brief": "Simple wide scene, thick bold outlines, two characters and one object, no background. Left: a big industrial control cabinet with its door swinging open, showing a few large switches inside. Right: a sneaky burglar in a striped sweater points a large remote control at the cabinet from a distance. Middle foreground: a woman technician in overalls quickly plants a small fence between them. Faces fully drawn: burglar grinning, technician determined. Orange on the remote control.",
+  "brief": "Simple wide scene, thick bold outlines, two characters and one object, no background. Left: one big industrial control cabinet, its door wide open. Middle: a burglar in a striped sweater grins and points a big orange remote control at it. Right: a woman technician in overalls holds up both hands, shouting stop, determined. Only these elements, nothing else. Faces fully drawn. Orange on the remote control.",
   "alt": "Un cambrioleur ouvre à distance une armoire de commande avec une télécommande ; une technicienne plante une barrière entre eux.",
   "format": "3:2",
   "texte": false,
@@ -68,7 +70,9 @@
   "texte": false,
   "legendes": [],
   "candidats": 1,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e17.2.svg",
+  "source": "e17.2-1.svg"
  },
  {
   "id": "e20.1",
@@ -76,7 +80,7 @@
   "message": "En Allemagne, le fabricant répond désormais des défauts du logiciel intégré à ses produits.",
   "repere": "un aigle allemand stylisé sur le pupitre du juge",
   "action": "le juge tend la note à un fabricant dont le robot aspirateur, écran en panne, a renversé un vase",
-  "brief": "Simple wide scene, thick bold outlines, two characters and one object, no background. Right: a judge in a black robe sits behind a small bench decorated with a simple stylized eagle, and hands a long bill to the manufacturer. Left: a manufacturer in overalls holds the bill with a worried face; at his feet, a robot vacuum cleaner with a small glitching screen has knocked over a vase. Faces fully drawn: judge stern, manufacturer worried. Orange on the robot vacuum cleaner.",
+  "brief": "Simple wide scene, thick bold outlines, two characters and one object, no background. Left: a worried manufacturer holds out a big orange robot vacuum cleaner with smoke rising from it. Right: a stern judge in a robe behind a high bench points a finger at it. Only these elements, nothing else. Faces fully drawn: manufacturer anxious, judge stern. Orange on the vacuum cleaner.",
   "alt": "Un juge, derrière un pupitre orné d'un aigle, tend une facture à un fabricant dont le robot aspirateur a renversé un vase.",
   "format": "3:2",
   "texte": false,
