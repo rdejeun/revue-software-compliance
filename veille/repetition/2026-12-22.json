@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-22",
+ "commit": "fed3bf93150da095dbcd013cacce9fe6ed147b88",
+ "le": "2026-12-22T03:11:08Z",
+ "verdict": "rouge",
+ "motifs": [
+  "construction du site en échec",
+  "contrôle bloquant en échec (0 erreur(s))"
+ ],
+ "script": "235dcbfea0f1ecc6927192e515d7faad37aadd3a578a76a75c1e7cf739da630f",
+ "sources": "c9feb5931d7a9224305fc747d11743a25379724ccd63fe76964441c66b431d4a",
+ "controle": {
+  "code": 1,
+  "erreurs": [],
+  "avertissements": []
+ },
+ "ecarter": {
+  "date": "2026-12-22",
+  "echecs": 0,
+  "extraits_retrouves": 275,
+  "illisibles": [
+   {
+    "affirmation": 1,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 2,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 10,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 11,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 13,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 14,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 15,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 16,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 17,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 20,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 137,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 138,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 160,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 161,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 162,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 163,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 164,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 165,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 166,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 167,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 168,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 169,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 170,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 172,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 173,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 174,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 175,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 176,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 177,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 178,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 179,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 180,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 183,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+   },
+   {
+    "affirmation": 190,
+    "raison": "PDF",
+    "url": "https://assets.publishing.service.gov.uk/media/6b216802963d6bb841d0c841/OGEL-Software_and_Source_Code_MG.pdf"
+   },
+   {
+    "affirmation": 203,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 205,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html"
+   },
+   {
+    "affirmation": 206,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+   },
+   {
+    "affirmation": 207,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+   },
+   {
+    "affirmation": 208,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 209,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 210,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/scrutin-public/2026/scr2026-263.html"
+   },
+   {
+    "affirmation": 212,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 213,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 214,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 215,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 216,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+   },
+   {
+    "affirmation": 218,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 219,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 221,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html"
+   },
+   {
+    "affirmation": 222,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/leg/pjl26-192.html"
+   },
+   {
+    "affirmation": 223,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html"
+   },
+   {
+    "affirmation": 244,
+    "raison": "PDF",
+    "url": "https://www.eerstekamer.nl/bijlage/20261126/com_2026_965_proposal_for_a/document3/f=/vn2yc1b1jp4s.pdf"
+   },
+   {
+    "affirmation": 245,
+    "raison": "PDF",
+    "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf"
+   },
+   {
+    "affirmation": 291,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 292,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 293,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 294,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 296,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 297,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 298,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+   },
+   {
+    "affirmation": 299,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+   },
+   {
+    "affirmation": 300,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 301,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+   },
+   {
+    "affirmation": 302,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 303,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 304,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 305,
+    "raison": "URLError",
+    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+   },
+   {
+    "affirmation": 328,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 329,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 330,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 331,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 332,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 333,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 349,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   },
+   {
+    "affirmation": 350,
+    "raison": "PDF",
+    "url": "https://public-inspection.federalregister.gov/2026-26072.pdf"
+   }
+  ],
+  "elements": [],
+  "sans_element": [],
+  "podcast_affirmations": [],
+  "sujets_podcast": []
+ },
+ "podcast": {
+  "code": 0,
+  "sortie": "2026-12-22 : 50 répliques, 1249 mots (≈ 8 min)"
+ },
+ "essai_audio": {
+  "code": 0,
+  "controle": "en écart",
+  "sortie": "2026-12-22 : 50 répliques, 1249 mots, 7 requête(s) (essai à blanc)\n  requête 1/7 (449 caractères) : Ouverture\n  requête 2/7 (1349 caractères) : CRA : pas de dérogation\n  requête 3/7 (1050 caractères) : Loi Résilience : adoptée\n  requête 4/7 (1308 caractères) : Noyau Linux : les droits root\n  requête 5/7 (1515 caractères) : ITAR et EAR : le spatial, ITAR et EAR : et l’OTAN ?\n  requête 6/7 (1639 caractères) : Dependency-Track : mettre à jour, Codecs : un pool audio unique\n  requête 7/7 (556 caractères) : Date à retenir, Clôture\n2026-12-22 : essai à blanc terminé : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-22/out/episode.m4a (9.2 min), contrôle en écart ; rapport : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-22/qc_report.md. Aucun fichier écrit dans content/."
+ },
+ "solde": {
+  "date": "2026-12-22",
+  "besoin": 9469,
+  "reste": 59751,
+  "raz": "04/01/2027",
+  "suffisant": true,
+  "raison": ""
+ },
+ "duree_s": 1940
+}
