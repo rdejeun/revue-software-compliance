@@ -827,7 +827,7 @@ def compact_email(h):
         css.append(f'.{cl}{{{x}}}')
         h=h.replace(f' style="{x}"',f' class="{cl}"'+(f' style="{keep}"' if keep else ''))
     return h.replace('<style>','<style>'+''.join(css),1)
-IGNORE_SIGLES={'UE','IA','AI','I','II','III','IV','V','VI','VII','VIII','IX','X','T1','T2','T3','T4'}
+IGNORE_SIGLES={'UE','IA','AI','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','T1','T2','T3','T4'}
 def sigles_sans_definition():
     """sigles présents dans la partie publiée mais absents du glossaire"""
     txt=[]

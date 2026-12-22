@@ -1,5 +1,17 @@
 # terme (regex) : (libellé, définition ≤30 mots, URL officielle vérifiée ou None)
 G = [
+(r"MPEG-H", "MPEG-H", "MPEG-H 3D Audio : norme de codage audio immersif du groupe MPEG, utilisée notamment en radiodiffusion ; ses brevets essentiels sont en partie regroupés dans des pools.", None),
+(r"MPEG", "MPEG", "Moving Picture Experts Group : groupe de travail de l'ISO et de la CEI qui normalise les formats de compression audio et vidéo.", None),
+(r"AAC", "AAC", "Advanced Audio Coding : norme de compression audio très répandue, dont les brevets essentiels sont regroupés dans des pools de licences.", None),
+(r"BPF", "BPF", "Berkeley Packet Filter : mécanisme du noyau Linux qui exécute de petits programmes pour filtrer les paquets réseau ou observer le système.", None),
+(r"C4", "C4", "Centre de coordination des crises cyber : instance française qui rassemble l'ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI.", None),
+(r"CE", "Marquage CE", "Marquage par lequel le fabricant atteste qu'un produit satisfait aux exigences de la législation de l'UE qui lui est applicable, dont le CRA.", None),
+(r"FED", "FED", "Fonds européen de la défense : programme de l'UE qui finance la recherche et le développement collaboratifs en matière de défense.", "https://defence-industry-space.ec.europa.eu/"),
+(r"MIT", "Licence MIT", "Licence open source permissive : elle autorise la réutilisation et la redistribution à condition de joindre l'avis de droit d'auteur et le texte de la licence.", "https://opensource.org/license/mit"),
+(r"SPIRE", "SPIRE", "Système britannique en ligne de demande et de gestion des licences d'exportation, où se déposent aussi les rapports annuels des licences générales.", None),
+(r"TLS", "TLS", "Transport Layer Security : protocole de chiffrement des communications réseau, successeur de SSL ; le noyau Linux peut le prendre en charge (kTLS).", None),
+(r"VERS", "VERS", "Version Range Specifier : syntaxe normalisée (ECMA-436) pour décrire des plages de versions de paquets, par exemple dans les avis de vulnérabilité.", "https://ecma-international.org/publications-and-standards/standards/ecma-436/"),
+(r"XCP", "XCP", "Universal Measurement and Calibration Protocol : protocole de mesure et d'étalonnage des calculateurs électroniques, notamment automobiles.", None),
 (r"TCP", "TCP", "Transmission Control Protocol : protocole de transport d'Internet qui établit des connexions fiables entre deux systèmes ; un service attend les connexions sur un port TCP.", None),
 (r"NoisyTCP", "NoisyTCP", "Nom donné à la faille CVE-2026-99288 de la pile TCP du noyau Linux, qui permet de provoquer à distance une panique du noyau.", "https://www.openwall.com/lists/oss-security/2026/11/15/2"),
 (r"HEVC", "HEVC", "High Efficiency Video Coding (H.265) : norme de compression vidéo dont les brevets essentiels sont en partie regroupés dans des pools de licences.", None),

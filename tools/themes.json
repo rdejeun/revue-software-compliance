@@ -80,6 +80,17 @@
     "poids": 2
    },
    {
+    "date": "2026-12-11",
+    "texte": "FAQ de la Commission : pas de repli sur le contrôle interne faute d’organisme notifié",
+    "poids": 2
+   },
+   {
+    "date": "2027-01",
+    "libelle": "Janvier 2027",
+    "texte": "Publication attendue de la norme EN 40000-1-3 sur le traitement des vulnérabilités",
+    "poids": 2
+   },
+   {
     "date": "2027-12-11",
     "texte": "Application complète : exigences essentielles, documentation technique, marquage CE",
     "poids": 3
@@ -128,6 +139,11 @@
     "date": "2026-12-03",
     "texte": "L’ENISA devient racine de premier niveau du programme CVE",
     "poids": 2
+   },
+   {
+    "date": "2026-12-08",
+    "texte": "Ecma approuve PURL (ECMA-427, 2e édition) et VERS (ECMA-436) ; CycloneDX 2.0 non ratifié",
+    "poids": 2
    }
   ],
   "recherche": "SBOM et nomenclatures"
@@ -152,6 +168,11 @@
    {
     "date": "2026-12-08",
     "texte": "GitHub désactive les alertes Dependabot sur la plupart des dépôts inactifs depuis un an",
+    "poids": 1
+   },
+   {
+    "date": "2026-12-10",
+    "texte": "Dependency-Track : fin de vie de la branche 4 ; 4.14.8 corrige une faille OIDC",
     "poids": 1
    }
   ]
@@ -215,6 +236,16 @@
    {
     "date": "2026-11-28",
     "texte": "NFS2ROOT : faille du serveur NFS du noyau Linux permettant un accès root à distance (CVE-2026-99362)",
+    "poids": 2
+   },
+   {
+    "date": "2026-12-09",
+    "texte": "Faille BPF du noyau Linux (CVE-2026-52910) inscrite au catalogue KEV",
+    "poids": 1
+   },
+   {
+    "date": "2026-12-16",
+    "texte": "Dirty Wrap : faille du module TLS du noyau Linux donnant les droits root, exploit public (CVE-2026-145930)",
     "poids": 2
    }
   ]
@@ -302,6 +333,11 @@
     "poids": 2
    },
    {
+    "date": "2026-12-18",
+    "texte": "Royaume-Uni : 43 licences générales d’exportation republiées ; référence d’enregistrement exigée en douane",
+    "poids": 2
+   },
+   {
     "date": "2026-12-29",
     "texte": "Chine : entrée en vigueur du contrôle à l’exportation des robots à pattes et de leurs logiciels (annonce n° 63 de 2026)",
     "poids": 2
@@ -360,6 +396,21 @@
     "poids": 1
    },
    {
+    "date": "2026-12-18",
+    "texte": "Entity List : 47 entités inscrites, dont Novagate Cloud (Paris)",
+    "poids": 2
+   },
+   {
+    "date": "2026-12-21",
+    "texte": "Règles intérimaires : refonte des catégories IV et XV de l’USML et réforme spatiale de l’EAR",
+    "poids": 3
+   },
+   {
+    "date": "2026-12-22",
+    "texte": "ITAR : exemption de réexportation vers l’OTAN et cinq alliés étendue aux pièces (§ 126.8)",
+    "poids": 2
+   },
+   {
     "date": "2026-12-23",
     "texte": "Entity List : fin de la clause transitoire pour les envois en route vers les sept entités inscrites le 25 novembre",
     "poids": 1
@@ -378,6 +429,11 @@
     "date": "2027-02-17",
     "texte": "BIS : date limite des demandes d’autorisation des centres de données au titre de la règle sur l’accès à distance",
     "poids": 2
+   },
+   {
+    "date": "2027-06-01",
+    "texte": "Application de la refonte des catégories IV et XV de l’USML et de la réforme spatiale de l’EAR",
+    "poids": 3
    }
   ]
  },
@@ -484,9 +540,14 @@
     "date": "2026-12-10",
     "texte": "Loi Résilience : réunion de la commission mixte paritaire",
     "poids": 2
+   },
+   {
+    "date": "2026-12-15",
+    "texte": "Adoption définitive de la loi Résilience par le Sénat",
+    "poids": 3
    }
   ],
-  "statut": "Projet de loi de transposition adopté par le Sénat le 12 mars 2025, puis, avec modifications, par l’Assemblée nationale le 17 novembre 2026 ; commission mixte paritaire convoquée le 10 décembre 2026"
+  "statut": "Loi Résilience définitivement adoptée par le Sénat le 15 décembre 2026, après l’accord en commission mixte paritaire du 10 décembre ; promulgation et décrets d’application attendus"
  },
  "ai-act": {
   "nom": "AI Act",
@@ -604,6 +665,11 @@
     "date": "2026-11-25",
     "texte": "SFC contre Vizio : audience attendue à la mi-février selon la SFC",
     "poids": 1
+   },
+   {
+    "date": "2026-12-16",
+    "texte": "Via Licensing Alliance lance le pool MPEG Audio (AAC et MPEG-H 3D Audio)",
+    "poids": 2
    }
   ]
  },
@@ -634,6 +700,16 @@
    {
     "date": "2026-10-29",
     "texte": "SAFE : deuxième appel de 21,3 milliards d’euros ouvert à tous les États membres",
+    "poids": 2
+   },
+   {
+    "date": "2026-12-17",
+    "texte": "SAFE : allocation indicative de près de 12,7 milliards d’euros à dix États",
+    "poids": 2
+   },
+   {
+    "date": "2027-02-15",
+    "texte": "SAFE : date limite des plans nationaux d’investissement",
     "poids": 2
    },
    {
