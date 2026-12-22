@@ -5,7 +5,7 @@
   "message": "Sans organisme notifié disponible, le fabricant ne peut pas se passer de l'évaluation par un tiers : il faut réserver tôt.",
   "repere": "un guichet surmonté de la couronne d'étoiles de l'UE, avec un panneau « complet » vierge, l'organisme notifié",
   "action": "un fabricant qui tient sa boîte de produit veut se tamponner lui-même son dossier ; la guichetière lui retire gentiment le tampon des mains et montre la longue file d'attente",
-  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Center: a small service counter topped by a big circle of stars, with a blank sign hanging on it. Right, behind the counter: a clerk gently takes a large rubber stamp out of the hand of a man. Left: the man, holding a product box under his arm, was trying to stamp his own papers; he looks embarrassed. Faces fully drawn: clerk calm and firm, man sheepish. Orange on the circle of stars and the rubber stamp.",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Right: a stern clerk behind a counter topped by a big circle of stars, raising one open palm to say stop. Left: a man holding a product box under one arm and a big rubber stamp in his other hand, mouth open in disappointment. Faces fully drawn: clerk firm, man dismayed. Orange on the circle of stars and the stamp.",
   "alt": "Au guichet de l'Union européenne, une employée reprend calmement le tampon des mains d'un fabricant qui voulait valider lui-même son dossier.",
   "format": "3:2",
   "texte": false,
@@ -34,7 +34,7 @@
   "message": "Les États-Unis font passer des pièces de satellites et de lanceurs d'une liste de contrôle à une autre, plus souple.",
   "repere": "un satellite avec ses panneaux solaires, d'un drapeau étoilé américain",
   "action": "un déménageur porte une pièce de satellite d'une grande caisse marquée d'une étoile vers une caisse plus petite et ouverte",
-  "brief": "Simple wide scene, thick bold outlines, one character and two crates, no background. Left: a heavy locked crate with a big star painted on it. Right: a lighter open crate. Center: a mover in overalls carries a small satellite with two solar panels from the locked crate to the open crate, carefully, with both hands. Face fully drawn: focused and careful. Orange on the satellite.",
+  "brief": "Simple wide scene, thick bold outlines, one character, no background. Left: a heavy closed door with a big padlock and a star. Right: a wide open door. Center: a mover pushes a hand truck carrying one large satellite with two big solar panels toward the open door, smiling. Face fully drawn: cheerful and relieved. Orange on the satellite.",
   "alt": "Un déménageur transporte un petit satellite d'une caisse verrouillée vers une caisse ouverte.",
   "format": "3:2",
   "texte": false,
@@ -48,7 +48,7 @@
   "message": "Une faille du noyau Linux permet à n'importe quel utilisateur de prendre le contrôle total de la machine.",
   "repere": "le pingouin de Linux, assis à son bureau",
   "action": "un petit visiteur sans badge glisse derrière le pingouin et lui chipe sa grosse couronne de chef",
-  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left: a big friendly penguin sits at a desk, typing on a keyboard, wearing a large crown. Right: a small visitor with an empty badge clip tiptoes behind the penguin and lifts the crown off its head. Faces fully drawn: penguin unaware and busy, visitor sneaky and pleased. Orange on the crown.",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Center: a small intruder sits proudly in the big boss chair, wearing a huge crown and holding a big ring of keys. Left: a big penguin stands beside the chair with empty hands and wide shocked eyes. Faces fully drawn: intruder smug, penguin shocked. Orange on the crown.",
   "alt": "Un petit visiteur sans badge soulève discrètement la couronne d'un pingouin occupé à taper sur son clavier.",
   "format": "3:2",
   "texte": false,
@@ -68,7 +68,9 @@
   "texte": false,
   "legendes": [],
   "candidats": 2,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e20.0.svg",
+  "source": "e20.0-2.svg"
  },
  {
   "id": "e23.0",
@@ -76,12 +78,12 @@
   "message": "Les brevets de deux codecs audio se négocient désormais à un seul guichet, et c'est le fabricant du produit final qui paie.",
   "repere": "une grosse paire d'écouteurs posée sur un comptoir",
   "action": "un fabricant paie à une seule caisse, où deux vendeurs qui tenaient chacun leur stand se sont réunis",
-  "brief": "Simple wide scene, thick bold outlines, three characters, no background. Center: one shop counter with a big pair of headphones on it. Behind the counter, two cheerful sellers stand side by side, sharing one cash register. Left: a manufacturer holding a radio set under his arm hands over a coin. Faces fully drawn: sellers welcoming, manufacturer resigned but fine. Orange on the headphones.",
+  "brief": "Simple wide scene, thick bold outlines, three characters, no background. Center: one shop counter with a big pair of headphones on it. Behind the counter, two merchants shake hands and share one cash box. Left: a customer in front of the counter drops a single coin into the one cash box and smiles. Faces fully drawn: merchants cheerful, customer content. Orange on the headphones and the coin.",
   "alt": "Deux vendeurs réunis derrière un même comptoir encaissent un fabricant qui tient un poste de radio.",
   "format": "3:2",
   "texte": false,
   "legendes": [],
-  "candidats": 1,
+  "candidats": 2,
   "modele": "recraftv4_styles_vector"
  }
 ]
