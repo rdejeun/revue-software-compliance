@@ -1,33 +1,101 @@
 {
  "date": "2026-12-22",
- "commit": "fed3bf93150da095dbcd013cacce9fe6ed147b88",
- "le": "2026-12-22T03:11:08Z",
- "verdict": "rouge",
- "motifs": [
-  "construction du site en échec",
-  "contrôle bloquant en échec (0 erreur(s))"
- ],
+ "commit": "7b125d4ce20eab6152f5b9ee56212edc2a8619b0",
+ "le": "2026-12-22T04:00:43Z",
+ "verdict": "verte",
+ "motifs": [],
  "script": "235dcbfea0f1ecc6927192e515d7faad37aadd3a578a76a75c1e7cf739da630f",
  "sources": "c9feb5931d7a9224305fc747d11743a25379724ccd63fe76964441c66b431d4a",
  "controle": {
-  "code": 1,
+  "code": 0,
   "erreurs": [],
-  "avertissements": []
+  "avertissements": [
+   "bloc 5 (ul), puce 2 (À la une) : synthèse de 139 mots (170 à 245 visés)",
+   "bloc 5 (ul), puce 3 (À la une) : synthèse de 112 mots (170 à 245 visés)",
+   "bloc 8 (ul), puce 2 (SBOM, normes et référentiels) : synthèse de 102 mots (170 à 245 visés)",
+   "bloc 8 (ul), puce 3 (SBOM, normes et référentiels) : synthèse de 131 mots (170 à 245 visés)",
+   "bloc 11 (ul), puce 2 (Outils et services de conformité) : synthèse de 111 mots (170 à 245 visés)",
+   "bloc 11 (ul), puce 3 (Outils et services de conformité) : synthèse de 90 mots (170 à 245 visés)",
+   "bloc 14 (ul), puce 5 (Sécurité de la chaîne d’approvisionnement) : synthèse de 106 mots (170 à 245 visés)",
+   "bloc 14 (ul), puce 6 (Sécurité de la chaîne d’approvisionnement) : synthèse de 119 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 5 (Commerce international) : synthèse de 93 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 6 (Commerce international) : synthèse de 107 mots (170 à 245 visés)",
+   "bloc 20 (ul), puce 5 (France et UE) : synthèse de 96 mots (170 à 245 visés)",
+   "bloc 20 (ul), puce 6 (France et UE) : synthèse de 89 mots (170 à 245 visés)",
+   "bloc 23 (ul), puce 3 (Licences open source et logiciels embarqués) : synthèse de 100 mots (170 à 245 visés)",
+   "bloc 23 (ul), puce 4 (Licences open source et logiciels embarqués) : synthèse de 107 mots (170 à 245 visés)",
+   "agenda, ligne 1 : synthèse de 110 mots (170 à 245 visés)",
+   "agenda, ligne 2 : synthèse de 99 mots (170 à 245 visés)",
+   "agenda, ligne 3 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 4 : synthèse de 88 mots (170 à 245 visés)",
+   "agenda, ligne 5 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 6 : synthèse de 75 mots (170 à 245 visés)",
+   "agenda, ligne 7 : synthèse de 73 mots (170 à 245 visés)",
+   "agenda, ligne 8 : synthèse de 85 mots (170 à 245 visés)",
+   "Lien non vérifiable (403) : https://dodcio.defense.gov/CMMC/",
+   "Lien non vérifiable (429) : https://www.codesys.com/",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 1, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 10, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 11, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 13, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 14, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 15, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 16, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 17, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 20, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 137, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 138, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 160, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 161, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 162, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 163, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 164, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 165, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 166, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 167, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 168, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 169, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 170, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 172, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 173, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 174, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 175, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 176, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 177, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 178, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 179, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 180, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 183, https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 190, https://assets.publishing.service.gov.uk/media/6b216802963d6bb841d0c841/OGEL-Software_and_Source_Code_MG.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 224, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 225, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 244, https://www.eerstekamer.nl/bijlage/20261126/com_2026_965_proposal_for_a/document3/f=/vn2yc1b1jp4s.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 245, https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 288, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 291, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 292, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 293, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 294, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 296, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 328, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 329, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 330, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 331, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 332, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 333, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 349, https://public-inspection.federalregister.gov/2026-26072.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 350, https://public-inspection.federalregister.gov/2026-26072.pdf"
+  ]
  },
  "ecarter": {
   "date": "2026-12-22",
   "echecs": 0,
-  "extraits_retrouves": 275,
+  "extraits_retrouves": 299,
   "illisibles": [
    {
     "affirmation": 1,
     "raison": "PDF",
     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
-   },
-   {
-    "affirmation": 2,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
    },
    {
     "affirmation": 10,
@@ -190,89 +258,14 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b216802963d6bb841d0c841/OGEL-Software_and_Source_Code_MG.pdf"
    },
    {
-    "affirmation": 203,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
+    "affirmation": 224,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
    },
    {
-    "affirmation": 205,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html"
-   },
-   {
-    "affirmation": 206,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
-   },
-   {
-    "affirmation": 207,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
-   },
-   {
-    "affirmation": 208,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 209,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 210,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/scrutin-public/2026/scr2026-263.html"
-   },
-   {
-    "affirmation": 212,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 213,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 214,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 215,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 216,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
-   },
-   {
-    "affirmation": 218,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 219,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 221,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html"
-   },
-   {
-    "affirmation": 222,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/leg/pjl26-192.html"
-   },
-   {
-    "affirmation": 223,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html"
+    "affirmation": 225,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
    },
    {
     "affirmation": 244,
@@ -283,6 +276,11 @@
     "affirmation": 245,
     "raison": "PDF",
     "url": "https://www.wassenaar.org/wp-content/uploads/2026/12/Summary-of-Changes-to-the-2025-Lists.pdf"
+   },
+   {
+    "affirmation": 288,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
    },
    {
     "affirmation": 291,
@@ -308,51 +306,6 @@
     "affirmation": 296,
     "raison": "PDF",
     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
-   },
-   {
-    "affirmation": 297,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 298,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
-   },
-   {
-    "affirmation": 299,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
-   },
-   {
-    "affirmation": 300,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 301,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
-   },
-   {
-    "affirmation": 302,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 303,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 304,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
-   },
-   {
-    "affirmation": 305,
-    "raison": "URLError",
-    "url": "https://www.senat.fr/petite-loi-ameli/2026-2027/267.html"
    },
    {
     "affirmation": 328,
@@ -417,5 +370,5 @@
   "suffisant": true,
   "raison": ""
  },
- "duree_s": 1940
+ "duree_s": 278
 }
