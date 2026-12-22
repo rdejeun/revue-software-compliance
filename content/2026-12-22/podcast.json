@@ -1,0 +1,274 @@
+{
+ "titre": "Revue Software Compliance, numéro 12 : le CRA et les organismes notifiés, la loi Résilience, une faille du noyau Linux et la refonte spatiale de l’ITAR",
+ "description": "Numéro douze : pas de dérogation au CRA faute d’organisme notifié, l’adoption définitive de la loi Résilience, la faille Dirty Wrap du noyau Linux, la refonte des contrôles spatiaux américains, la fin de la branche 4 de Dependency-Track et un pool de brevets unique pour les codecs audio.",
+ "repliques": [
+  {
+   "sujet": "Ouverture"
+  },
+  {
+   "v": "A",
+   "t": "Bonjour et bienvenue dans la revue de presse Software Compliance. Nous sommes le mardi vingt-deux décembre deux mille vingt-six, et voici le numéro douze."
+  },
+  {
+   "v": "B",
+   "t": "Bonjour. Au programme : le Cyber Resilience Act et les organismes notifiés, la loi Résilience enfin adoptée, une faille sérieuse du noyau Linux, la refonte des règles américaines sur le spatial, un outil de suivi des SBOM à mettre à jour, et un nouveau guichet pour les brevets des codecs audio."
+  },
+  {
+   "sujet": "CRA : pas de dérogation",
+   "court": "CRA",
+   "long": "CRA : pas de dérogation",
+   "elements": [
+    "CRA, organismes notifiés : selon une FAQ"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "On commence par la une. Le Cyber Resilience Act, le règlement européen sur la cybersécurité des produits numériques. Qu’est-ce qui s’est passé le onze décembre ?"
+  },
+  {
+   "v": "B",
+   "t": "Le onze décembre, c’était la date à laquelle les États membres devaient s’efforcer d’avoir assez d’organismes notifiés. Ce sont les organismes indépendants qui évaluent certains produits avant leur marquage CE. Ce jour-là, la Commission a publié une foire aux questions sur l’évaluation de la conformité."
+  },
+  {
+   "v": "A",
+   "t": "Et le message principal ?"
+  },
+  {
+   "v": "B",
+   "t": "Il est très clair : s’il n’y a pas d’organisme notifié disponible, ce n’est pas une excuse. Le fabricant ne peut pas se contenter d’une auto-évaluation, ce qu’on appelle le contrôle interne. Et aucune procédure accélérée n’est prévue pour notifier ces organismes."
+  },
+  {
+   "v": "A",
+   "t": "Donc si je fabrique un produit qui exige ce passage chez un tiers, je ne peux pas attendre le dernier moment."
+  },
+  {
+   "v": "B",
+   "t": "Exactement. Ça concerne les produits importants de classe deux et les produits critiques. Il faut prévoir l’intervention d’un organisme notifié européen avant le onze décembre deux mille vingt-sept, date d’application complète du règlement. Seuls des organismes établis selon le droit d’un État membre peuvent être notifiés."
+  },
+  {
+   "v": "A",
+   "t": "Et s’il en manque, en deux mille vingt-sept ?"
+  },
+  {
+   "v": "B",
+   "t": "Alors les délais de mise sur le marché pourraient s’allonger. Ceux qui réservent tôt seraient sans doute mieux placés."
+  },
+  {
+   "sujet": "Loi Résilience : adoptée",
+   "court": "Loi Résilience",
+   "long": "Loi Résilience : adoption définitive",
+   "elements": [
+    "Mise à jour, loi Résilience : après l’ac"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "En France, maintenant. La loi Résilience, c’est celle qui transpose la directive NIS2, si je me souviens bien ?"
+  },
+  {
+   "v": "B",
+   "t": "Oui, NIS2, la directive européenne qui impose des règles de cybersécurité à de nombreuses entreprises et administrations. Après un accord en commission mixte paritaire le dix décembre, l’Assemblée nationale a voté le texte le quatorze, puis le Sénat l’a adopté définitivement le quinze décembre."
+  },
+  {
+   "v": "A",
+   "t": "C’est donc la fin d’un long feuilleton ?"
+  },
+  {
+   "v": "B",
+   "t": "Presque. La loi doit encore être promulguée et publiée au Journal officiel. Et beaucoup de points renvoient à des décrets."
+  },
+  {
+   "v": "A",
+   "t": "Et pour un fabricant de matériel, concrètement, qu’est-ce que ça change ?"
+  },
+  {
+   "v": "B",
+   "t": "Deux choses retiennent l’attention. D’abord, les agents de l’ANSSI, l’agence nationale de la sécurité des systèmes d’information, pourront constater des manquements à plusieurs articles du Cyber Resilience Act. Ensuite, des exigences pourront restreindre ou interdire certains composants jugés à risque élevé pour la sécurité nationale. Un fournisseur de sous-ensembles numériques pourrait donc être concerné."
+  },
+  {
+   "sujet": "Noyau Linux : les droits root",
+   "court": "Noyau Linux",
+   "long": "Noyau Linux : deux failles",
+   "elements": [
+    "Noyau Linux, « Dirty Wrap » : selon un m",
+    "Catalogue KEV : le 9 décembre 2026, la C"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Passons à la sécurité. On parle d’une faille baptisée Dirty Wrap. De quoi s’agit-il ?"
+  },
+  {
+   "v": "B",
+   "t": "D’une faille du noyau Linux, dans son module TLS, celui qui chiffre les connexions directement dans le noyau. Elle permet à n’importe quel utilisateur sans privilège d’obtenir les droits root, c’est-à-dire le contrôle total de la machine."
+  },
+  {
+   "v": "A",
+   "t": "Et elle est récente ?"
+  },
+  {
+   "v": "B",
+   "t": "Elle a été divulguée le seize décembre, mais elle existe depuis la version quatre point vingt, en deux mille dix-huit. L’exploit est public. Les noyaux stables sont corrigés, mais attention : certains noyaux de distribution, plus anciens, ont reçu le code vulnérable par rétroportage."
+  },
+  {
+   "v": "A",
+   "t": "Pour nous, concrètement ?"
+  },
+  {
+   "v": "B",
+   "t": "Dans un équipement embarqué, le noyau est souvent figé pendant des années. Il faut vérifier si le module TLS est activé dans nos configurations, puis appliquer le correctif, ou désactiver le module."
+  },
+  {
+   "v": "A",
+   "t": "Et une deuxième faille du noyau a fait parler d’elle, je crois ?"
+  },
+  {
+   "v": "B",
+   "t": "Oui. Le neuf décembre, l’agence américaine de cybersécurité, la CISA, a inscrit dans son catalogue des failles activement exploitées une faille du noyau publiée en juin. Elle permet aussi une élévation locale de privilèges. Et pour un produit couvert par le Cyber Resilience Act, une faille activement exploitée dans un composant, ça se déclare à l’ENISA, l’agence européenne de cybersécurité."
+  },
+  {
+   "sujet": "ITAR et EAR : le spatial",
+   "court": "ITAR",
+   "long": "ITAR et EAR : la refonte spatiale",
+   "elements": [
+    "ITAR et EAR, lanceurs et satellites : de",
+    "ITAR, OTAN : selon une règle intérimaire"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Direction les États-Unis. L’ITAR, c’est la réglementation américaine sur le commerce des armes. Qu’est-ce qui change ?"
+  },
+  {
+   "v": "B",
+   "t": "Deux règles publiées le vingt et un décembre refondent les catégories quatre et quinze de la liste des munitions : les lanceurs, les missiles et les satellites. Des articles spatiaux et leurs logiciels passent dans l’EAR, la réglementation des biens à double usage, plus souple. Une exception est créée pour les activités spatiales commerciales."
+  },
+  {
+   "v": "A",
+   "t": "Ça s’applique quand ?"
+  },
+  {
+   "v": "B",
+   "t": "Le premier juin deux mille vingt-sept. Les autorisations existantes restent valables jusqu’à leur expiration. Et les commentaires sont possibles jusqu’au dix-neuf février."
+  },
+  {
+   "v": "A",
+   "t": "Et pour nous ?"
+  },
+  {
+   "v": "B",
+   "t": "Il faudra revoir le classement des composants, logiciels et données techniques spatiaux d’origine américaine qu’on intègre. Une autre règle, déposée le vingt et un décembre pour publication le lendemain, mérite aussi l’attention."
+  },
+  {
+   "sujet": "ITAR et EAR : et l’OTAN ?",
+   "suite": true
+  },
+  {
+   "v": "A",
+   "t": "Laquelle ?"
+  },
+  {
+   "v": "B",
+   "t": "Une exemption qui existait pour les composants est élargie aux pièces : réexporter des pièces et composants américains intégrés à un article de défense étranger, vers l’OTAN, un pays membre ou cinq autres pays alliés, se fera sans licence. Il faudra notifier le département d’État dans les trente jours. Les gros contrats d’équipements majeurs, de vingt-cinq millions de dollars ou plus, sont exclus."
+  },
+  {
+   "v": "A",
+   "t": "Ça pourrait changer le calcul entre composants américains et composants sans ITAR, non ?"
+  },
+  {
+   "v": "B",
+   "t": "Ça pourrait, oui, pour les ventes aux pays de la liste. Pour les autres destinations, une licence resterait nécessaire."
+  },
+  {
+   "sujet": "Dependency-Track : mettre à jour",
+   "court": "Dependency-Track",
+   "long": "Dependency-Track : fin de la branche 4",
+   "elements": [
+    "Dependency-Track 5.2.3 et 4.14.8 : publi"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Un mot sur les outils. Dependency-Track, c’est quoi exactement ?"
+  },
+  {
+   "v": "B",
+   "t": "Une plateforme open source qui reçoit les SBOM des produits, la liste des ingrédients d’un logiciel, et qui surveille en continu les failles de chaque composant. Le neuf décembre, deux versions ont corrigé une faille de sévérité haute dans la connexion par OpenID Connect."
+  },
+  {
+   "v": "A",
+   "t": "Et la branche quatre ?"
+  },
+  {
+   "v": "B",
+   "t": "Le lendemain, le projet l’a déclarée en fin de vie : plus aucun correctif, même de sécurité. Une instance de la branche quatre doit donc passer au moins en quatre point quatorze point huit, puis migrer vers la branche cinq. Sinon, l’outil qui surveille nos failles deviendrait lui-même vulnérable."
+  },
+  {
+   "v": "A",
+   "t": "Et dans un réseau coupé d’Internet, ça fonctionne ?"
+  },
+  {
+   "v": "B",
+   "t": "En partie. Chaque intégration qui va chercher des données publiques doit être remplacée, par exemple par un miroir interne des bases de vulnérabilités. Le guide pour le faire est encore en cours de rédaction."
+  },
+  {
+   "sujet": "Codecs : un pool audio unique",
+   "court": "Codecs audio",
+   "long": "Codecs : le pool MPEG Audio",
+   "elements": [
+    "Via Licensing Alliance : le 16 décembre "
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Terminons par les licences. Un nouveau pool de brevets ?"
+  },
+  {
+   "v": "B",
+   "t": "Oui. Le seize décembre, Via Licensing Alliance a lancé un programme qui réunit sous un seul accord les brevets essentiels des codecs audio AAC et MPEG-H. Quatorze titulaires y participent, qui couvrent plus de quatre-vingt-dix-sept pour cent des brevets connus."
+  },
+  {
+   "v": "A",
+   "t": "Et qui doit payer ?"
+  },
+  {
+   "v": "B",
+   "t": "Le fabricant du produit final. Un composant ou une bibliothèque n’est pas couvert : c’est celui qui l’intègre dans son équipement qui prend la licence. Les cinq mille premières unités sont gratuites, ce qui pourrait intéresser les petites séries."
+  },
+  {
+   "v": "A",
+   "t": "Et ceux qui ont déjà des contrats séparés ?"
+  },
+  {
+   "v": "B",
+   "t": "Les programmes distincts pour AAC et pour MPEG-H restent ouverts : on peut les garder si on préfère."
+  },
+  {
+   "sujet": "Date à retenir",
+   "court": "Agenda",
+   "long": "Date à retenir",
+   "elements": [
+    "Janvier 2027 Publication attendue de la "
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Et si on ne devait retenir qu’une date ?"
+  },
+  {
+   "v": "B",
+   "t": "Janvier deux mille vingt-sept. C’est le mois où doit paraître la norme européenne EN quarante mille un trois, la seule qui traitera les obligations du Cyber Resilience Act sur le traitement des vulnérabilités. Sa citation au Journal officiel est envisagée : les équipes chargées des failles de nos produits peuvent déjà s’y préparer."
+  },
+  {
+   "sujet": "Clôture"
+  },
+  {
+   "v": "A",
+   "t": "Merci Guillaume. C’était le numéro douze de la revue de presse Software Compliance."
+  },
+  {
+   "v": "B",
+   "t": "Merci Julie. Toutes les sources sont dans l’édition écrite. Bonnes fêtes, et à la semaine prochaine."
+  }
+ ]
+}
