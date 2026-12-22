@@ -1,0 +1,89 @@
+{
+ "duree_s": 432,
+ "octets": 3600612,
+ "mots": 1249,
+ "modele": "eleven_v4",
+ "seed": 20261004,
+ "voix": {
+  "A": {
+   "nom": "Julie",
+   "voice": "d3AXX0BlgJHYFCuH9X88"
+  },
+  "B": {
+   "nom": "Guillaume",
+   "voice": "cTNP6ZM2mLTKj2BFhxEh"
+  }
+ },
+ "genere_le": "2026-12-22T04:11:36Z",
+ "sha_script": "0ceb45231863c8b34bcfc5c3e49e40021a974ba9c4687044951823026404fd49",
+ "extrait": false,
+ "repliques": 50,
+ "prononciation": "dictionnaire ElevenLabs TR6LXfGRL9K6yLNuJQLM",
+ "qc": {
+  "Loudness intégré du master": "-19.0 LUFS",
+  "True peak": "-1.0 dBTP",
+  "Écart de loudness A/B": "0.00 LU",
+  "Écart de timbre A/B (150 Hz–8 kHz)": "10.5 → 0.8 dB",
+  "Réverbération propre à une voix (fins de mots −20 → −45 dB)": "A 71 → 29 ms, B 23 → 21 ms",
+  "Durée": "420.1 s (blocs : 420.5 s)",
+  "Clics": "0 saut(s) anormal(aux)",
+  "Fidélité au script (faster-whisper)": "9.5 % de mots différents sur 1312"
+ },
+ "requetes": 7,
+ "chapitres": [
+  {
+   "titre": "Ouverture",
+   "court": "Ouverture",
+   "debut_s": 0.0
+  },
+  {
+   "titre": "CRA : pas de dérogation",
+   "court": "CRA",
+   "debut_s": 32.1,
+   "long": "CRA : pas de dérogation"
+  },
+  {
+   "titre": "Loi Résilience : adoptée",
+   "court": "Loi Résilience",
+   "debut_s": 103.6,
+   "long": "Loi Résilience : adoption définitive"
+  },
+  {
+   "titre": "Noyau Linux : les droits root",
+   "court": "Noyau Linux",
+   "debut_s": 161.0,
+   "long": "Noyau Linux : deux failles"
+  },
+  {
+   "titre": "ITAR et EAR : le spatial",
+   "court": "ITAR",
+   "debut_s": 232.3,
+   "long": "ITAR et EAR : la refonte spatiale"
+  },
+  {
+   "titre": "Dependency-Track : mettre à jour",
+   "court": "Dependency-Track",
+   "debut_s": 312.0,
+   "long": "Dependency-Track : fin de la branche 4"
+  },
+  {
+   "titre": "Codecs : un pool audio unique",
+   "court": "Codecs audio",
+   "debut_s": 359.2,
+   "long": "Codecs : le pool MPEG Audio"
+  },
+  {
+   "titre": "Date à retenir",
+   "court": "Agenda",
+   "debut_s": 397.7,
+   "long": "Date à retenir"
+  },
+  {
+   "titre": "Clôture",
+   "court": "Clôture",
+   "debut_s": 417.2
+  }
+ ],
+ "fichier": "episode.m4a",
+ "figeage": "7b125d4ce20e"
+}
