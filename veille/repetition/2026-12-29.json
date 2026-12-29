@@ -1,23 +1,64 @@
 {
  "date": "2026-12-29",
- "commit": "004c0b1281c4d10243212dea439cb2acf5a45695",
- "le": "2026-12-29T02:28:17Z",
- "verdict": "rouge",
- "motifs": [
-  "construction du site en échec",
-  "contrôle bloquant en échec (0 erreur(s))"
- ],
+ "commit": "80e8a94bb0852824a190fe30aa7811683586159b",
+ "le": "2026-12-29T03:56:53Z",
+ "verdict": "verte",
+ "motifs": [],
  "script": "00544f6a22efd0f4cb905823f11cfcdb37eca5f52d021dc419560633bd716fc0",
  "sources": "7934d05bd7656cd9c3814598b890eefb403e6ca3b2d703bd17f23807d0cd5cea",
  "controle": {
-  "code": 1,
+  "code": 0,
   "erreurs": [],
-  "avertissements": []
+  "avertissements": [
+   "bloc 5 (ul), puce 3 (À la une) : synthèse de 94 mots (170 à 245 visés)",
+   "bloc 8 (ul), puce 4 (SBOM, normes et référentiels) : synthèse de 131 mots (170 à 245 visés)",
+   "bloc 11 (ul), puce 5 (Outils et services de conformité) : synthèse de 90 mots (170 à 245 visés)",
+   "bloc 14 (ul), puce 6 (Sécurité de la chaîne d’approvisionnement) : synthèse de 106 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 5 (Commerce international) : synthèse de 93 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 6 (Commerce international) : synthèse de 107 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 7 (Commerce international) : synthèse de 110 mots (170 à 245 visés)",
+   "bloc 20 (ul), puce 2 (France et UE) : synthèse de 126 mots (170 à 245 visés)",
+   "bloc 23 (ul), puce 3 (Licences open source et logiciels embarqués) : synthèse de 100 mots (170 à 245 visés)",
+   "bloc 23 (ul), puce 4 (Licences open source et logiciels embarqués) : synthèse de 107 mots (170 à 245 visés)",
+   "agenda, ligne 1 : synthèse de 99 mots (170 à 245 visés)",
+   "agenda, ligne 2 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 3 : synthèse de 88 mots (170 à 245 visés)",
+   "agenda, ligne 4 : synthèse de 89 mots (170 à 245 visés)",
+   "agenda, ligne 5 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 6 : synthèse de 75 mots (170 à 245 visés)",
+   "agenda, ligne 7 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 8 : synthèse de 85 mots (170 à 245 visés)",
+   "Lien non vérifiable (403) : https://dodcio.defense.gov/CMMC/",
+   "Lien non vérifiable (503) : https://galaxy.ansible.com/",
+   "Lien non vérifiable (The read operation timed out) : https://www.bis.gov",
+   "Lien non vérifiable (522) : https://www.bis.gov/regulations/ear",
+   "Lien non vérifiable (429) : https://www.codesys.com/",
+   "Lien non vérifiable (403) : https://www.iso.org/",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 28, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 30, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 31, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 32, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 33, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 34, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 35, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 38, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 215, https://www.boe.es/doue/2026/2846/L00001-00073.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 247, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 250, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 254, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 256, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 257, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 273, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 274, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 275, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 361, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 364, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+  ]
  },
  "ecarter": {
   "date": "2026-12-29",
   "echecs": 0,
-  "extraits_retrouves": 361,
+  "extraits_retrouves": 358,
   "illisibles": [
    {
     "affirmation": 28,
@@ -90,6 +131,21 @@
     "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
    },
    {
+    "affirmation": 273,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
+   },
+   {
+    "affirmation": 274,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
+   },
+   {
+    "affirmation": 275,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
+   },
+   {
     "affirmation": 361,
     "raison": "PDF",
     "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
@@ -122,5 +178,5 @@
   "suffisant": true,
   "raison": ""
  },
- "duree_s": 1960
+ "duree_s": 387
 }
