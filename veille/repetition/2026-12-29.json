@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-29",
+ "commit": "004c0b1281c4d10243212dea439cb2acf5a45695",
+ "le": "2026-12-29T02:28:17Z",
+ "verdict": "rouge",
+ "motifs": [
+  "construction du site en échec",
+  "contrôle bloquant en échec (0 erreur(s))"
+ ],
+ "script": "00544f6a22efd0f4cb905823f11cfcdb37eca5f52d021dc419560633bd716fc0",
+ "sources": "7934d05bd7656cd9c3814598b890eefb403e6ca3b2d703bd17f23807d0cd5cea",
+ "controle": {
+  "code": 1,
+  "erreurs": [],
+  "avertissements": []
+ },
+ "ecarter": {
+  "date": "2026-12-29",
+  "echecs": 0,
+  "extraits_retrouves": 361,
+  "illisibles": [
+   {
+    "affirmation": 28,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 30,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 31,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 32,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 33,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 34,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 35,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 38,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 215,
+    "raison": "PDF",
+    "url": "https://www.boe.es/doue/2026/2846/L00001-00073.pdf"
+   },
+   {
+    "affirmation": 247,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 250,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 254,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 256,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 257,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 361,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 364,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   }
+  ],
+  "elements": [],
+  "sans_element": [],
+  "podcast_affirmations": [],
+  "sujets_podcast": []
+ },
+ "podcast": {
+  "code": 0,
+  "sortie": "2026-12-29 : 42 répliques, 1223 mots (≈ 8 min)"
+ },
+ "essai_audio": {
+  "code": 0,
+  "controle": "en écart",
+  "sortie": "2026-12-29 : 42 répliques, 1223 mots, 7 requête(s) (essai à blanc)\n  requête 1/7 (450 caractères) : Ouverture\n  requête 2/7 (1578 caractères) : Loi Résilience : promulguée\n  requête 3/7 (1117 caractères) : Debian : une porte dérobée\n  requête 4/7 (1074 caractères) : Embarqué : wolfSSL et NimBLE\n  requête 5/7 (1194 caractères) : IA offensive : treize heures\n  requête 6/7 (1130 caractères) : Export : la réforme américaine\n  requête 7/7 (1190 caractères) : Qt : documents CRA, Date à retenir, Clôture\n2026-12-29 : essai à blanc terminé : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-29/out/episode.m4a (9.1 min), contrôle en écart ; rapport : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-29/qc_report.md. Aucun fichier écrit dans content/."
+ },
+ "solde": {
+  "date": "2026-12-29",
+  "besoin": 9286,
+  "reste": 56594,
+  "raz": "04/01/2027",
+  "suffisant": true,
+  "raison": ""
+ },
+ "duree_s": 1960
+}
