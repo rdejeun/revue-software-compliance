@@ -85,6 +85,11 @@
     "poids": 2
    },
    {
+    "date": "2026-12-23",
+    "texte": "Loi Résilience : les agents de l’ANSSI habilités à constater les manquements aux articles du CRA sur les organismes notifiés",
+    "poids": 2
+   },
+   {
     "date": "2027-01",
     "libelle": "Janvier 2027",
     "texte": "Publication attendue de la norme EN 40000-1-3 sur le traitement des vulnérabilités",
@@ -174,6 +179,11 @@
     "date": "2026-12-10",
     "texte": "Dependency-Track : fin de vie de la branche 4 ; 4.14.8 corrige une faille OIDC",
     "poids": 1
+   },
+   {
+    "date": "2026-12-24",
+    "texte": "cdxgen 13.12.0 protège les noms de paquets internes contre la confusion de dépendances",
+    "poids": 1
    }
   ]
  },
@@ -247,6 +257,21 @@
     "date": "2026-12-16",
     "texte": "Dirty Wrap : faille du module TLS du noyau Linux donnant les droits root, exploit public (CVE-2026-145930)",
     "poids": 2
+   },
+   {
+    "date": "2026-12-21",
+    "texte": "NimBLE : faille d’appairage Bluetooth sans code (CVE-2026-125417), corrigée en 1.11.0",
+    "poids": 1
+   },
+   {
+    "date": "2026-12-24",
+    "texte": "Porte dérobée découverte dans anacron, versions 2.3-46 à 2.3-53 de Debian (CVE-2026-159651)",
+    "poids": 2
+   },
+   {
+    "date": "2027-01-26",
+    "texte": "OpenSSL : versions correctives de trois failles de faible sévérité",
+    "poids": 1
    }
   ]
  },
@@ -338,6 +363,11 @@
     "poids": 2
    },
    {
+    "date": "2026-12-22",
+    "texte": "Royaume-Uni : la pause du service de classement CLC est prolongée (avis 2026/29)",
+    "poids": 2
+   },
+   {
     "date": "2026-12-29",
     "texte": "Chine : entrée en vigueur du contrôle à l’exportation des robots à pattes et de leurs logiciels (annonce n° 63 de 2026)",
     "poids": 2
@@ -345,6 +375,11 @@
    {
     "date": "2027-04-01",
     "texte": "Royaume-Uni : fin de la période transitoire de l’autorisation générale GEA001",
+    "poids": 2
+   },
+   {
+    "date": "2027-04-01",
+    "texte": "Royaume-Uni : point de l’ECJU sur l’avenir du service CLC, au plus tard",
     "poids": 2
    },
    {
@@ -406,6 +441,11 @@
     "poids": 3
    },
    {
+    "date": "2026-12-21",
+    "texte": "Le Congrès adopte l’Export Controls Modernization Act (S. 6088), en attente de signature",
+    "poids": 2
+   },
+   {
     "date": "2026-12-22",
     "texte": "ITAR : exemption de réexportation vers l’OTAN et cinq alliés étendue aux pièces (§ 126.8)",
     "poids": 2
@@ -455,7 +495,7 @@
    },
    {
     "date": "2026-10-12",
-    "texte": "22e paquet de sanctions de l’UE contre la Russie : 1 569 personnes et entités inscrites",
+    "texte": "22e paquet de sanctions contre la Russie : règlement (UE) 2026/2846, 19 entités, dont 17 de pays tiers, ajoutées à l’annexe IV",
     "poids": 3
    },
    {
@@ -482,6 +522,11 @@
     "date": "2026-11-16",
     "texte": "Règlements d’exécution (UE) 2026/2550 et 2026/2558 : NoName057(16) inscrit au régime cyber, 30 personnes et une entité au régime des activités déstabilisatrices",
     "poids": 2
+   },
+   {
+    "date": "2026-12-17",
+    "texte": "22e paquet de sanctions contre la Russie : règlement (UE) 2026/2846, 19 entités, dont 17 de pays tiers, ajoutées à l’annexe IV",
+    "poids": 3
    }
   ]
  },
@@ -545,9 +590,14 @@
     "date": "2026-12-15",
     "texte": "Adoption définitive de la loi Résilience par le Sénat",
     "poids": 3
+   },
+   {
+    "date": "2026-12-23",
+    "texte": "Promulgation de la loi Résilience (loi n° 2026-1234), publiée au JO du 24 décembre",
+    "poids": 3
    }
   ],
-  "statut": "Loi Résilience définitivement adoptée par le Sénat le 15 décembre 2026, après l’accord en commission mixte paritaire du 10 décembre ; promulgation et décrets d’application attendus"
+  "statut": "Loi Résilience promulguée : loi n° 2026-1234 du 23 décembre 2026, publiée au JO du 24 décembre ; décrets d’application attendus"
  },
  "ai-act": {
   "nom": "AI Act",
@@ -670,6 +720,16 @@
     "date": "2026-12-16",
     "texte": "Via Licensing Alliance lance le pool MPEG Audio (AAC et MPEG-H 3D Audio)",
     "poids": 2
+   },
+   {
+    "date": "2026-12-18",
+    "texte": "Meta publie Muse Glimmer 1.5 sous Apache-2.0",
+    "poids": 1
+   },
+   {
+    "date": "2026-12-21",
+    "texte": "Qt 6.12 LTS : documents de conformité au CRA réservés aux licences commerciales",
+    "poids": 1
    }
   ]
  },
@@ -705,6 +765,11 @@
    {
     "date": "2026-12-17",
     "texte": "SAFE : allocation indicative de près de 12,7 milliards d’euros à dix États",
+    "poids": 2
+   },
+   {
+    "date": "2026-12-21",
+    "texte": "EDIP : 61,2 millions d’euros pour cinq premiers projets d’acquisition conjointe",
     "poids": 2
    },
    {

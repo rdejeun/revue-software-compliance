@@ -1,0 +1,1908 @@
+[
+ {
+  "k": "h1",
+  "i": [
+   {
+    "t": "Revue de presse Software Compliance — N° 13 — 29 décembre 2026"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": " · "
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "La loi Résilience est promulguée et confie à l’ANSSI le contrôle des organismes notifiés du CRA ; une porte dérobée est découverte dans un utilitaire de Debian ; le Congrès américain adopte une réforme du contrôle des exportations ; Qt réserve ses documents CRA aux licences commerciales."
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "À la une : la loi Résilience promulguée"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "Publiée au Journal officiel du 24 décembre, la loi qui transpose NIS2 en droit français donne aussi à l’ANSSI un rôle dans la mise en œuvre du CRA."
+   }
+  ]
+ },
+ {
+  "k": "ul",
+  "items": [
+   [
+    {
+     "t": "Mise à jour, loi Résilience : la loi n° 2026-1234 du 23 décembre 2026, publiée au Journal officiel le lendemain, transpose NIS2 et habilite les agents de l’ANSSI à constater les manquements aux articles du CRA qui ==encadrent les organismes notifiés== ("
+    },
+    {
+     "t": "Sénat, dossier législatif",
+     "href": "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "texte de la loi",
+     "href": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "CRA, organismes notifiés : selon une FAQ de la Commission du 11 décembre 2026, l’absence d’organisme notifié disponible ne dispense pas de l’évaluation par un tiers ("
+    },
+    {
+     "t": "Commission, FAQ",
+     "href": "https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "texte de la FAQ",
+     "href": "https://ec.europa.eu/newsroom/dae/redirection/document/136393"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Application complète du CRA : le règlement s’applique pleinement le 11 décembre 2027 ("
+    },
+    {
+     "t": "Commission, mise en œuvre",
+     "href": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation"
+    },
+    {
+     "t": ")."
+    }
+   ]
+  ],
+  "attrs": [
+   {
+    "date": "2026-12-23",
+    "rappel": false,
+    "themes": [
+     "nis2",
+     "cra"
+    ],
+    "fiabilite": "A",
+    "cote": [
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "rappel": true,
+    "themes": [
+     "cra"
+    ]
+   },
+   {
+    "date": "2027-12-11",
+    "rappel": true,
+    "themes": [
+     "cra"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "Loi Résilience : promulguée, avec un volet CRA",
+    "statut": "Loi n° 2026-1234 du 23 décembre 2026, publiée au JO n° 300 du 24 décembre 2026 ; titre Ier en vigueur par décret, au plus tard un an après la promulgation ; nombreux décrets en Conseil d’État attendus",
+    "fonctions": "Juridique, sécurité des systèmes d’information, qualité et certification, direction générale",
+    "essentiel": "Adoptée définitivement par le Sénat le 15 décembre 2026, la loi relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité a été promulguée le 23 décembre. Son titre II transpose NIS2 : il distingue entités essentielles et entités importantes, parmi lesquelles figure le secteur de la fabrication de certains biens, équipements et produits. Les amendes peuvent atteindre dix millions d’euros ou 2 % du chiffre d’affaires annuel mondial pour une entité essentielle, sept millions ou 1,4 % pour une entité importante. L’article 29 habilite les agents assermentés de l’ANSSI à constater les manquements aux articles 39, 41, 47 et 49 du CRA, qui portent sur les organismes notifiés.",
+    "contexte": "Le titre Ier, sur les activités d’importance vitale, entrera en vigueur à une date fixée par décret en Conseil d’État, au plus tard un an après la promulgation. Le Premier ministre peut confier à un autre organisme que l’ANSSI certaines de ses responsabilités à l’égard d’entités actives dans le domaine de la défense.",
+    "impact_avere": "Un industriel qui relève des secteurs listés doit déterminer s’il est entité essentielle ou importante et s’enregistrer selon les modalités que fixeront les décrets.",
+    "impact_potentiel": "Le contrôle des organismes notifiés par l’ANSSI pourrait peser sur leur capacité d’évaluation des produits soumis au CRA en 2027.",
+    "a_verifier": [
+     "Notre activité relève-t-elle d’un secteur listé par le titre II ?",
+     "Quel organisme sera notre interlocuteur pour nos activités de défense ?",
+     "Qui suit la publication des décrets d’application ?"
+    ],
+    "papier": "Le titre II transpose NIS2 : il distingue entités essentielles et entités importantes, et le secteur de la fabrication de certains biens, équipements et produits figure parmi les secteurs critiques. {{2|La liste précise des sous-secteurs et des types d’entités sera fixée par décret en Conseil d’État.}}\n\nLes amendes peuvent atteindre dix millions d’euros ou 2 % du chiffre d’affaires annuel mondial pour une entité essentielle, sept millions ou 1,4 % pour une entité importante. {{3|Le titre Ier, sur les activités d’importance vitale, entrera en vigueur par décret, au plus tard un an après la promulgation.}}\n\nLes articles du CRA visés par la loi, 39, 41, 47 et 49, portent sur les organismes notifiés : exigences qui leur sont applicables, sous-traitance, obligations opérationnelles et d’information. {{2|Le Premier ministre peut confier à un autre organisme que l’ANSSI certaines de ses responsabilités à l’égard d’entités actives dans le domaine de la défense.}}\n\nUn industriel des secteurs listés doit établir s’il est entité essentielle ou importante et s’enregistrer selon les modalités des décrets. {{1|Ce contrôle pourrait peser sur la capacité d’évaluation des organismes notifiés en 2027.}}"
+   },
+   {
+    "titre": "CRA : pas de repli sur le contrôle interne faute d’organisme notifié",
+    "statut": "FAQ des services de la Commission publiée le 11 décembre 2026, appelée à être mise à jour ; document sans valeur juridique contraignante",
+    "fonctions": "Qualité et certification, ingénierie produit, juridique, achats",
+    "essentiel": "La FAQ indique que l’absence d’un organisme notifié ayant le champ ou la capacité requis ne crée pas d’exemption à l’évaluation par un tiers, et que le CRA ne prévoit pas de repli sur le contrôle interne au seul motif que la capacité des organismes notifiés manque. Seuls les organismes d’évaluation de la conformité établis selon le droit national d’un État membre peuvent devenir organismes notifiés au titre du CRA. Aucune procédure accélérée n’est prévue pour notifier les organismes ; une analyse d’écart de l’ENISA couvre les organismes notifiés de la directive sur les équipements radio, les organismes de certification EUCC et les laboratoires d’évaluation (ITSEF).",
+    "contexte": "L’article 35 du CRA demande aux États membres de s’efforcer de disposer, au 11 décembre 2026, d’un nombre suffisant d’organismes notifiés. La fiche de mise en œuvre de la Commission, mise à jour le 14 décembre, ne donne aucun bilan de ce jalon.",
+    "impact_avere": "Un fabricant dont le produit relève d’une procédure avec tiers (produits importants de classe II, produits critiques) doit prévoir l’intervention d’un organisme notifié européen avant le 11 décembre 2027, ==sans compter sur une dérogation==.",
+    "impact_potentiel": "Une pénurie d’organismes notifiés en 2027 pourrait allonger les délais de mise sur le marché ; les premiers fabricants à réserver une évaluation pourraient être servis en priorité.",
+    "a_verifier": [
+     "Quels produits relèvent d’une évaluation par un organisme notifié ?",
+     "Avons-nous identifié un organisme candidat dans l’UE ?",
+     "Notre calendrier de marquage CE intègre-t-il ce délai ?"
+    ]
+   },
+   {
+    "titre": "CRA : l’application complète dans un an",
+    "statut": "Application complète le 11 décembre 2027 (règlement (UE) 2024/2847)",
+    "fonctions": "Ingénierie produit, qualité, juridique",
+    "essentiel": "La fiche de mise en œuvre de la Commission situe au 11 décembre 2027 l’application complète du CRA.",
+    "contexte": "Les obligations de déclaration s’appliquent depuis le 11 septembre 2026 ; les dispositions sur les organismes notifiés depuis le 11 juin 2026.",
+    "impact_avere": "Les produits mis sur le marché de l’UE à partir du 11 décembre 2027 doivent satisfaire aux exigences essentielles.",
+    "impact_potentiel": "Les normes harmonisées encore en préparation pourraient ne pas toutes être citées au Journal officiel à cette date.",
+    "a_verifier": [
+     "Nos gammes civiles et à double usage sont-elles inventoriées au regard du CRA ?",
+     "Notre documentation technique sera-t-elle prête ?"
+    ]
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "SBOM, normes et référentiels"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "Ecma normalise les identifiants de paquets et les plages de versions, sans CycloneDX 2.0 ; le projet SLSA abandonne ses outils de provenance pour GitHub Actions."
+   }
+  ]
+ },
+ {
+  "k": "ul",
+  "items": [
+   [
+    {
+     "t": "Mise à jour, CycloneDX 2.0 : réunie le 8 décembre 2026, l’Assemblée générale d’Ecma a normalisé PURL, identifiant de paquets des SBOM, et VERS, syntaxe des plages de versions, mais pas CycloneDX 2.0 ; ECMA-424 reste CycloneDX 1.7 ("
+    },
+    {
+     "t": "Ecma",
+     "href": "https://ecma-international.org/news/ecma-international-approves-new-standards-13/"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "ECMA-424",
+     "href": "https://ecma-international.org/publications-and-standards/standards/ecma-424/"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "SLSA : selon un billet de l’OpenSSF du 9 décembre 2026, le projet abandonne slsa-github-generator et slsa-verifier ; la provenance déjà produite reste valide, et un nouveau vérificateur lit tout ce que l’ancien générateur a produit ("
+    },
+    {
+     "t": "OpenSSF",
+     "href": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "EN 40000-1-3 : selon le CEN-CENELEC, ce projet de norme sur le traitement des vulnérabilités du CRA paraîtra en janvier 2027 ("
+    },
+    {
+     "t": "CEN-CENELEC",
+     "href": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "ENISA, programme CVE : depuis le 3 décembre 2026, l’agence est racine de premier niveau du programme ; le Français Cyberwatch est autorité de numérotation sous cette racine ("
+    },
+    {
+     "t": "ENISA",
+     "href": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "CVE",
+     "href": "https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/news.json"
+    },
+    {
+     "t": ")."
+    }
+   ]
+  ],
+  "attrs": [
+   {
+    "date": "2026-12-08",
+    "rappel": false,
+    "themes": [
+     "sbom"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "rappel": false,
+    "themes": [
+     "chaine",
+     "sbom"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     2,
+     1,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "rappel": true,
+    "themes": [
+     "cra",
+     "sbom"
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "rappel": true,
+    "themes": [
+     "sbom",
+     "cra"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "Ecma : PURL et VERS normalisés, CycloneDX 2.0 attendra",
+    "statut": "ECMA-427 2e édition et ECMA-436 1re édition approuvées le 8 décembre 2026 ; ECMA-424 toujours en 2e édition (CycloneDX 1.7) au 29 décembre",
+    "fonctions": "Ingénierie logicielle, PSIRT, achats",
+    "essentiel": "La 132e Assemblée générale d’Ecma, tenue à Genève le 8 décembre 2026, a approuvé la 2e édition d’ECMA-427, la spécification Package-URL (PURL), et la 1re édition d’ECMA-436, le *{en}Version Range Specifier* (VERS). ECMA-424 n’est pas dans la liste : sa 2e édition, de décembre 2025, définit toujours CycloneDX 1.7. Cette édition d’ECMA-436 ne couvre que les versions linéaires, qui ne forment pas d’arbre.",
+    "contexte": "CycloneDX annonçait le 5 août 2026 une version 2.0 à l’automne et sa ratification par Ecma en décembre ; aucune annonce n’a suivi. PURL identifie les paquets dans les SBOM et les bases de vulnérabilités ; il est aussi à l’étude à l’ISO/IEC (DIS 27056).",
+    "impact_avere": "Les exigences contractuelles de SBOM peuvent continuer de viser CycloneDX 1.7 (ECMA-424) ou SPDX, versions normalisées.",
+    "impact_potentiel": "Des identifiants PURL et des plages VERS normalisés pourraient fiabiliser le rapprochement entre SBOM et avis de vulnérabilité.",
+    "a_verifier": [
+     "Nos SBOM portent-ils des PURL pour chaque composant ?",
+     "Nos cahiers des charges citent-ils une version normalisée de CycloneDX ?"
+    ],
+    "papier": "Le texte de la deuxième édition d’ECMA-427 décrit un identifiant qui sert à nommer un paquet logiciel dans toute la chaîne d’approvisionnement : nomenclatures, bases et avis de vulnérabilité. {{3|Il est aussi à l’étude à l’ISO/IEC, sous la référence DIS 27056.}} VERS, lui, ne couvre que les versions linéaires, qui ne forment pas d’arbre.\n\nCycloneDX annonçait le 5 août une version 2.0 pour l’automne et sa ratification en décembre ; aucune annonce n’a suivi.\n\nLes exigences de SBOM des contrats peuvent continuer de viser CycloneDX 1.7 ou SPDX, versions normalisées. {{2|Les nomenclatures gagnent à porter un PURL pour chaque composant.}} {{1|Des identifiants et des plages de versions normalisés pourraient fiabiliser le rapprochement automatique entre nomenclatures et avis de vulnérabilité.}}"
+   },
+   {
+    "titre": "SLSA : la fin de slsa-github-generator et de slsa-verifier",
+    "statut": "Outils dépréciés annoncés le 9 décembre 2026 ; plus maintenus activement depuis août 2026 ; fonctionnement inchangé à ce jour",
+    "fonctions": "Ingénierie logicielle, intégration continue, PSIRT",
+    "essentiel": "Selon l’OpenSSF, le projet SLSA déprécie slsa-github-generator et slsa-verifier, qui portent la mention « *{en}no longer actively maintained* » depuis août 2026. Rien ne casse aujourd’hui : la provenance produite par les anciens outils reste valide et les workflows réutilisables continuent de fonctionner jusqu’à ce que GitHub retire une brique sous-jacente. Les utilisateurs de slsa-verifier sont invités à passer au nouveau vérificateur, qui lit tout ce que l’ancien générateur a produit ; le nouvel attesteur peut lire les artefacts depuis des binaires, des artefacts de workflow, des fichiers de version et des SBOM.",
+    "contexte": "SLSA (*{en}Supply-chain Levels for Software Artifacts*) est le référentiel de l’OpenSSF pour l’intégrité des builds ; slsa-github-generator produisait des attestations de provenance dans GitHub Actions.",
+    "impact_avere": "Les chaînes qui vérifient la provenance avec slsa-verifier doivent planifier le passage au nouveau vérificateur.",
+    "impact_potentiel": "Un changement de GitHub sous les anciens workflows pourrait interrompre sans préavis la production d’attestations.",
+    "a_verifier": [
+     "Nos pipelines produisent-ils ou vérifient-ils une provenance avec ces outils ?",
+     "Nos clients exigent-ils des attestations SLSA ?"
+    ],
+    "papier": "Les deux outils portent la mention « *{en}no longer actively maintained* » depuis août. Rien ne casse aujourd’hui : la provenance qu’ils ont produite reste valide, et les workflows réutilisables fonctionnent jusqu’à ce que GitHub retire une brique sous-jacente.\n\nSLSA est le référentiel de l’OpenSSF pour l’intégrité des builds ; le générateur produisait des attestations de provenance dans GitHub Actions. {{3|Le nouvel attesteur lit les artefacts depuis des binaires, des artefacts de workflow, des fichiers de version et des SBOM.}}\n\nLes équipes qui vérifient la provenance avec slsa-verifier doivent planifier le changement d’outil. {{1|Un changement de GitHub sous les anciens workflows pourrait interrompre sans préavis la production d’attestations, exigées par certains clients.}}"
+   },
+   {
+    "titre": "EN 40000-1-3 : la norme sur le traitement des vulnérabilités attendue en janvier",
+    "statut": "Projet final (FprEN 40000-1-3) ; publication annoncée pour janvier 2027 et citation au Journal officiel de l’UE envisagée",
+    "fonctions": "PSIRT, ingénierie produit, qualité",
+    "essentiel": "Selon l’entretien publié par le CEN-CENELEC, le projet final FprEN 40000-1-3 sera publié en janvier et sa citation au Journal officiel de l’UE est envisagée. Ce sera la seule norme européenne à traiter les obligations de la partie II de l’annexe I du CRA, consacrée au traitement des vulnérabilités : identification et documentation des composants, correction, divulgation coordonnée, diffusion des mises à jour.",
+    "contexte": "Les normes EN 40000-1-1 (terminologie) et EN 40000-1-2 (principes de cybersécurité et gestion des risques) ont paru en novembre 2026. Le 10 novembre, la Commission a repoussé de trois mois le délai de livraison des normes verticales et de certaines normes horizontales.",
+    "impact_avere": "Le PSIRT peut confronter dès maintenant son processus de traitement des vulnérabilités au projet final, dont la citation au Journal officiel est ==envisagée, sans être acquise==.",
+    "impact_potentiel": "Une fois citée au Journal officiel, la norme pourrait conférer une présomption de conformité aux exigences de la partie II de l’annexe I.",
+    "a_verifier": [
+     "Notre processus de traitement des vulnérabilités couvre-t-il toute la partie II de l’annexe I ?",
+     "Avons-nous accès au projet final par notre organisme national de normalisation ?"
+    ]
+   },
+   {
+    "titre": "Programme CVE : l’ENISA racine de premier niveau",
+    "statut": "Rôle annoncé le 3 décembre 2026 ; Cyberwatch devenu autorité de numérotation (CNA) le 8 décembre 2026",
+    "fonctions": "PSIRT",
+    "essentiel": "Depuis le 3 décembre 2026, l’ENISA est l’une des racines de premier niveau du programme CVE, aux côtés de la CISA et de MITRE. Le 8 décembre, le programme a annoncé que Cyberwatch devenait la 16e autorité de numérotation (CNA) française, rattachée à la racine de l’ENISA. Le 15 décembre, il a publié une politique des éditeurs de données autorisés (ADP), qui enrichissent les fiches CVE.",
+    "contexte": "Les autorités de numérotation attribuent les identifiants CVE aux failles de leur périmètre.",
+    "impact_avere": "Un fabricant européen peut s’appuyer sur une racine européenne pour devenir autorité de numérotation de ses propres produits.",
+    "impact_potentiel": "Des fiches CVE enrichies par des tiers pourraient modifier les scores utilisés par les outils.",
+    "a_verifier": [
+     "Sommes-nous, ou devrions-nous être, autorité de numérotation pour nos produits ?",
+     "Nos outils lisent-ils les données ADP des fiches CVE ?"
+    ]
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "Outils et services de conformité"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "cdxgen protège les noms de paquets internes ; OSV-Scanner unifie sa sortie CycloneDX ; Grype corrige un défaut qui masquait des vulnérabilités."
+   }
+  ]
+ },
+ {
+  "k": "ul",
+  "items": [
+   [
+    {
+     "t": "cdxgen",
+     "href": "https://github.com/cdxgen/cdxgen",
+     "type": "projet"
+    },
+    {
+     "t": " 13.12.0 : publiée le 24 décembre 2026, cette version du générateur de SBOM protège les noms de paquets internes contre la confusion de dépendances et limite les téléchargements au miroir interne ; la 13.11.0, du 20 décembre, corrigeait quatre avis de sécurité ("
+    },
+    {
+     "t": "cdxgen, version 13.12.0",
+     "href": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "versions",
+     "href": "https://github.com/CycloneDX/cdxgen/releases"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "OSV-Scanner",
+     "href": "https://github.com/google/osv-scanner",
+     "type": "projet"
+    },
+    {
+     "t": " 2.8.0 et 2.8.1 : publiée le 17 décembre 2026, la 2.8.0 du scanner de Google ajoute un format de sortie unique cyclonedx-1, qui produit aujourd’hui du CycloneDX 1.7, déprécie les formats versionnés et rend reproductibles ses sorties ; la 2.8.1 a suivi le 22 décembre ("
+    },
+    {
+     "t": "OSV-Scanner, version 2.8.0",
+     "href": "https://github.com/google/osv-scanner/releases/tag/v2.8.0"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "versions",
+     "href": "https://github.com/google/osv-scanner/releases"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Grype",
+     "href": "https://github.com/anchore/grype",
+     "type": "projet"
+    },
+    {
+     "t": " 0.124.0 et "
+    },
+    {
+     "t": "Syft",
+     "href": "https://github.com/anchore/syft",
+     "type": "projet"
+    },
+    {
+     "t": " 1.58.0 : publiées les 17 et 16 décembre 2026, ces versions d’Anchore corrigent un défaut qui pouvait ==masquer des vulnérabilités actives== dans les analyses de toutes les couches d’une image, et le repérage des noyaux arm64 ("
+    },
+    {
+     "t": "Grype, version 0.124.0",
+     "href": "https://github.com/anchore/grype/releases/tag/v0.124.0"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "Syft, version 1.58.0",
+     "href": "https://github.com/anchore/syft/releases/tag/v1.58.0"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Dependency-Track",
+     "href": "https://github.com/DependencyTrack/dependency-track",
+     "type": "projet"
+    },
+    {
+     "t": " : depuis le 10 décembre 2026, la branche 4 de la plateforme de suivi des SBOM est en fin de vie ; la 5.2.3 corrige une faille OpenID Connect ("
+    },
+    {
+     "t": "avis de sécurité",
+     "href": "https://github.com/DependencyTrack/dependency-track/security/advisories/GHSA-58v4-33qg-wxj8"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "version 4.14.8",
+     "href": "https://github.com/DependencyTrack/dependency-track/releases/tag/4.14.8"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Trivy",
+     "href": "https://github.com/aquasecurity/trivy",
+     "type": "projet"
+    },
+    {
+     "t": " 0.77.0 : depuis le 1er décembre 2026, le scanner contrôle à titre expérimental les certificats et les clés faibles ("
+    },
+    {
+     "t": "Trivy, annonce",
+     "href": "https://github.com/aquasecurity/trivy/discussions/11808"
+    },
+    {
+     "t": ")."
+    }
+   ]
+  ],
+  "attrs": [
+   {
+    "date": "2026-12-24",
+    "rappel": false,
+    "themes": [
+     "sca",
+     "sbom",
+     "chaine"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "rappel": false,
+    "themes": [
+     "sca",
+     "sbom"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "rappel": false,
+    "themes": [
+     "sca",
+     "sbom"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "rappel": true,
+    "themes": [
+     "sca",
+     "sbom"
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "rappel": true,
+    "themes": [
+     "sca",
+     "sbom"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "cdxgen 13.12.0 : contre la confusion de dépendances",
+    "statut": "Version 13.12.0 publiée le 24 décembre 2026 ; version 13.11.0, du 20 décembre, qui corrige quatre avis de sécurité",
+    "fonctions": "Ingénierie logicielle, intégration continue, PSIRT",
+    "reseau": "Déconnecté (air-gapped) : fonctionnement partiel — l’analyse fonctionne sur un système de fichiers reconstitué localement ; la résolution des licences par les registres publics et l’enrichissement complet exigent un accès réseau.",
+    "licence": "Open source : Apache-2.0.",
+    "essentiel": "cdxgen 13.12.0 ajoute des options qui protègent les noms de paquets internes contre la confusion de dépendances : --internal-package-prefix, --internal-registry-only, qui ne laisse les gestionnaires de paquets joindre que le miroir de l’entreprise, et --egress-report. L’inventaire cryptographique (CBOM) s’enrichit des paramètres TLS. Sous Linux, les versions antérieures de l’outil de trace pouvaient enregistrer les requêtes HTTPS d’autres processus de la même machine. La version de spécification par défaut reste CycloneDX 1.7. La 13.11.0 corrigeait quatre avis, dont une exécution de code par un projet Python non fiable et une faille de l’environnement Node.js embarqué par les binaires et images 13.6.0 à 13.10.1.",
+    "contexte": "cdxgen, issu du projet CycloneDX, génère des SBOM pour de nombreux écosystèmes, des images de conteneur et des inventaires cryptographiques ; son dépôt s’affiche désormais sous l’organisation cdxgen.",
+    "impact_avere": "Les chaînes qui utilisent un binaire autonome ou une image de conteneur entre 13.6.0 et 13.10.1 doivent passer au moins en 13.11.0.",
+    "impact_potentiel": "Des SBOM produits avec l’ancien outil de trace sous Linux pourraient contenir des requêtes d’autres processus et devraient être relus avant diffusion.",
+    "a_verifier": [
+     "Quelle version de cdxgen nos pipelines utilisent-ils ?",
+     "Nos noms de paquets internes peuvent-ils être réservés sur un registre public ?"
+    ],
+    "papier": "La confusion de dépendances consiste à publier sur un registre public un paquet qui porte le nom d’un paquet interne. La nouvelle option --internal-registry-only ne laisse les gestionnaires de paquets joindre que le miroir de l’entreprise. {{3|L’option --egress-report recense les connexions sortantes de l’analyse.}}\n\nL’inventaire cryptographique s’enrichit des paramètres TLS, utiles pour préparer la cryptographie post-quantique. {{2|Sous Linux, l’ancien outil de trace pouvait enregistrer les requêtes HTTPS d’autres processus de la même machine : les SBOM qu’il a produits sont à relire avant diffusion.}}\n\nLa 13.11.0 corrigeait quatre avis, dont une exécution de code par un projet Python non fiable. Les chaînes qui utilisent un binaire autonome ou une image de conteneur entre 13.6.0 et 13.10.1 doivent passer au moins en 13.11.0. {{3|La version de spécification par défaut reste CycloneDX 1.7.}}"
+   },
+   {
+    "titre": "OSV-Scanner 2.8 : un seul format CycloneDX, des sorties reproductibles",
+    "statut": "Version 2.8.0 publiée le 17 décembre 2026, 2.8.1 le 22 décembre ; formats cyclonedx-1-4 à cyclonedx-1-7 dépréciés",
+    "fonctions": "Ingénierie logicielle, PSIRT, intégration continue",
+    "reseau": "Déconnecté (air-gapped) : fonctionnement complet sans Internet — après le téléchargement initial, la base OSV locale peut être téléchargée à la main et placée dans le répertoire désigné par OSV_SCANNER_LOCAL_DB_CACHE_DIRECTORY.",
+    "licence": "Open source : Apache-2.0.",
+    "essentiel": "OSV-Scanner 2.8.0 ajoute le format de sortie cyclonedx-1, fondé sur la bibliothèque osv-scalibr et produisant actuellement du CycloneDX 1.7, et déprécie les formats cyclonedx-1-4, cyclonedx-1-5, cyclonedx-1-6 et cyclonedx-1-7. Les sorties SPDX et CycloneDX deviennent reproductibles. En mode --offline, l’analyse d’appels Go et Rust est désactivée pour qu’aucune requête réseau ne parte. La 2.8.1 corrige un plantage au démarrage sur les Mac à puce Apple M5 et, hors ligne, normalise les versions MSBuild pour éviter des faux positifs NuGet.",
+    "contexte": "OSV-Scanner, de Google, compare les dépendances d’un projet à la base de vulnérabilités OSV.",
+    "impact_avere": "Les scripts qui appellent un format CycloneDX versionné doivent passer à cyclonedx-1 avant la suppression des anciens formats.",
+    "impact_potentiel": "Le format cyclonedx-1 pourrait changer de version de CycloneDX au fil des mises à jour ; une chaîne qui attend une version précise devrait la contrôler.",
+    "a_verifier": [
+     "Nos pipelines appellent-ils un format cyclonedx-1-x ?",
+     "Nos analyses hors ligne utilisent-elles --offline ?"
+    ],
+    "papier": "Les formats cyclonedx-1-4 à cyclonedx-1-7 sont dépréciés au profit du nouveau format, fondé sur la bibliothèque osv-scalibr. {{3|Les rapports HTML n’appellent plus de polices ni de feuilles de style externes.}}\n\nLe mode --offline désactive désormais l’analyse d’appels Go et Rust, pour qu’aucune requête réseau ne parte. {{2|Le scanner compare les dépendances d’un projet à la base OSV, qui peut être téléchargée à la main et placée dans un répertoire local : il fonctionne alors sans Internet.}}\n\nLes scripts qui appellent un format versionné doivent passer à cyclonedx-1 avant la suppression des anciens formats. {{1|Ce format pourrait changer de version de CycloneDX au fil des mises à jour : une chaîne qui attend une version précise devrait la contrôler.}}"
+   },
+   {
+    "titre": "Grype et Syft : des vulnérabilités qui pouvaient être masquées",
+    "statut": "Syft 1.58.0 publiée le 16 décembre 2026 ; Grype 0.124.0 publiée le 17 décembre 2026",
+    "fonctions": "Ingénierie logicielle, PSIRT, intégration continue",
+    "reseau": "Non documenté dans les sources consultées : Grype cherche une mise à jour de sa base en ligne au lancement ; la documentation officielle lue ne décrit pas de mode déconnecté.",
+    "licence": "Open source : Apache-2.0 pour les deux outils ; la base de vulnérabilités est fournie sans frais, sous des conditions non précisées dans la page lue.",
+    "essentiel": "Grype 0.124.0 corrige un défaut : avec l’option --scope all-layers, des vulnérabilités actives pouvaient être considérées à tort comme corrigées par la distribution lors des changements de version des paquets Debian. Elle prend aussi en compte l’architecture des paquets. Syft 1.58.0, le générateur de SBOM du même éditeur, produit de nouveau un paquet pour les images de noyau Linux arm64. Les deux versions corrigent trois vulnérabilités de leurs propres dépendances, dont une de sévérité haute.",
+    "contexte": "Syft inventorie les composants d’une image ou d’un système de fichiers ; Grype compare cet inventaire aux bases de vulnérabilités. Au lancement, Grype vérifie la présence d’une base locale et en cherche une mise à jour en ligne.",
+    "impact_avere": "Les analyses Grype menées avec --scope all-layers avant la 0.124.0 sont à refaire pour les images à base Debian.",
+    "impact_potentiel": "Des SBOM de micrologiciels arm64 produits avec une version antérieure de Syft pourraient omettre le noyau.",
+    "a_verifier": [
+     "Nos analyses utilisent-elles --scope all-layers ?",
+     "Nos SBOM de cartes arm64 listent-ils le noyau Linux ?"
+    ],
+    "papier": "Avec l’option --scope all-layers, des vulnérabilités actives pouvaient être considérées à tort comme corrigées par la distribution lors des changements de version des paquets Debian. Grype prend aussi désormais en compte l’architecture des paquets.\n\nSyft inventorie les composants d’une image ou d’un système de fichiers ; Grype compare cet inventaire aux bases de vulnérabilités. {{2|Les deux versions corrigent trois vulnérabilités de leurs propres dépendances, dont une de sévérité haute.}}\n\nLes analyses menées avec cette option avant la 0.124.0 sont à refaire pour les images à base Debian. {{1|Des SBOM de micrologiciels arm64 produits avec une version antérieure de Syft pourraient omettre le noyau.}}"
+   },
+   {
+    "titre": "Dependency-Track : faille de connexion corrigée, fin de la branche 4",
+    "statut": "Versions 5.2.3 et 4.14.8 publiées le 9 décembre 2026 ; fin de vie de la branche 4 déclarée le 10 décembre 2026",
+    "fonctions": "PSIRT, ingénierie logicielle, sécurité des outils",
+    "reseau": "Déconnecté (air-gapped) : fonctionnement partiel — selon le guide d’exploitation hors ligne, encore en cours de rédaction, chaque intégration qui joint un service public doit être remplacée, par exemple par un miroir interne des données OSV et NVD.",
+    "licence": "Open source : Apache-2.0.",
+    "essentiel": "Les deux versions corrigent une faille de sévérité haute (CVSS 8,1, sans identifiant CVE) : la connexion OpenID Connect accepte des jetons d’accès émis pour d’autres clients. Elle touche les versions 5.0.0 à 5.2.2 et toutes les versions antérieures à 4.14.8. Le 10 décembre, le projet a modifié son README : la version 4 a atteint sa fin de vie en décembre 2026 et ne reçoit plus de mises à jour, correctifs de sécurité compris.",
+    "contexte": "Dependency-Track, projet de l’OWASP, importe les SBOM des produits et suit en continu les vulnérabilités de leurs composants. La version 4.14.8 du 9 décembre est la dernière de la branche 4.",
+    "impact_avere": "Une instance en branche 4 doit passer en 5.2.3, ou au moins en 4.14.8 si l’OIDC est utilisé, avant une migration vers la branche 5.",
+    "impact_potentiel": "Une faille découverte plus tard dans la branche 4 ne serait plus corrigée ; une instance non migrée deviendrait elle-même un composant vulnérable de l’outillage.",
+    "a_verifier": [
+     "Notre instance utilise-t-elle la connexion OIDC ?",
+     "Quand migrons-nous vers la branche 5 ?"
+    ]
+   },
+   {
+    "titre": "Trivy 0.77.0 : l’analyse des certificats et des clés",
+    "statut": "Version publiée le 1er décembre 2026 ; analyse cryptographique expérimentale",
+    "fonctions": "Ingénierie logicielle, PSIRT",
+    "reseau": "Déconnecté (air-gapped) : fonctionnement complet sans Internet — les bases de vulnérabilités se téléchargent et s’importent manuellement.",
+    "licence": "Open source : Apache-2.0.",
+    "essentiel": "Trivy 0.77.0 ajoute des contrôles expérimentaux des certificats et des clés faibles et lit les magasins de clés PKCS#12 et JKS.",
+    "contexte": "Trivy, d’Aqua Security, analyse les vulnérabilités, les configurations et les secrets des images, dépôts et systèmes de fichiers.",
+    "impact_avere": "Les équipes qui inventorient la cryptographie de leurs produits disposent d’un contrôle de plus, à valider avant tout usage en production.",
+    "impact_potentiel": "Des contrôles expérimentaux pourraient évoluer d’une version à l’autre.",
+    "a_verifier": [
+     "Nos produits embarquent-ils des magasins de clés PKCS#12 ou JKS ?",
+     "Qui valide les contrôles expérimentaux avant usage ?"
+    ]
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "Sécurité de la chaîne d’approvisionnement"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "Une porte dérobée est découverte dans un utilitaire de Debian ; la pile Bluetooth NimBLE permet un appairage sans code ; wolfSSL corrige des contournements d’authentification sans CVE ; le registre Ansible Galaxy est fermé après un incident."
+   }
+  ]
+ },
+ {
+  "k": "ul",
+  "items": [
+   [
+    {
+     "t": "anacron : selon un message du 24 décembre 2026 de Google sur oss-security, les versions 2.3-46 à 2.3-53 de cet utilitaire de planification de Debian contiennent une porte dérobée, introduite sous couvert d’un correctif, qui permet d’==exécuter une charge en root== ("
+    },
+    {
+     "t": "oss-security",
+     "href": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "Debian",
+     "href": "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Apache NimBLE et Mynewt : le 21 décembre 2026, la fondation Apache a publié des failles de cette pile Bluetooth Low Energy embarquée, dont une qui permet à un appareil malveillant de ==s’appairer sans connaître le code== et d’écraser la liaison d’un appareil de confiance ("
+    },
+    {
+     "t": "oss-security, NimBLE",
+     "href": "https://www.openwall.com/lists/oss-security/2026/12/22/11"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "oss-security, Mynewt",
+     "href": "https://www.openwall.com/lists/oss-security/2026/12/22/2"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "wolfSSL",
+     "href": "https://github.com/wolfSSL/wolfssl",
+     "type": "projet"
+    },
+    {
+     "t": " 5.9.6 : selon un message publié le 24 décembre 2026 sur oss-security, cette version achève la correction de trois contournements de l’authentification par certificat client, notés 9,1 sur 10 par l’auteur du message, que l’éditeur ne déclarera pas sous un identifiant CVE ("
+    },
+    {
+     "t": "oss-security",
+     "href": "https://www.openwall.com/lists/oss-security/2026/12/25/3"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Ansible Galaxy : depuis le 26 décembre 2026, le registre communautaire de collections Ansible est hors ligne ; la communauté fait état d’un incident de sécurité et a renouvelé les identifiants et invalidé toutes les sessions ("
+    },
+    {
+     "t": "forum Ansible",
+     "href": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Noyau Linux, « Dirty Wrap » : depuis le 16 décembre 2026, un exploit public de cette faille du module TLS donne les droits root à un utilisateur local ("
+    },
+    {
+     "t": "oss-security",
+     "href": "https://www.openwall.com/lists/oss-security/2026/12/16/3"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "NVD",
+     "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "CODESYS Control",
+     "href": "https://www.codesys.com/",
+     "type": "projet"
+    },
+    {
+     "t": " : la version 4.24.0.0, qui doit corriger pour Linux la faille d’exécution de code à distance, était annoncée pour décembre ; l’avis reste inchangé ("
+    },
+    {
+     "t": "CERT@VDE",
+     "href": "https://certvde.com/en/advisories/VDE-2026-169"
+    },
+    {
+     "t": ")."
+    }
+   ]
+  ],
+  "attrs": [
+   {
+    "date": "2026-12-24",
+    "rappel": false,
+    "themes": [
+     "chaine"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "rappel": false,
+    "themes": [
+     "chaine"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "rappel": false,
+    "themes": [
+     "chaine",
+     "sca"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "rappel": false,
+    "themes": [
+     "chaine"
+    ],
+    "fiabilite": "B",
+    "cote": [
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "rappel": true,
+    "themes": [
+     "chaine"
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "rappel": true,
+    "themes": [
+     "chaine"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "anacron : une porte dérobée dans un paquet Debian",
+    "statut": "Porte dérobée signalée à Debian le 23 décembre 2026 et rendue publique le 24 décembre ; CVE-2026-159651",
+    "fonctions": "PSIRT, ingénierie logicielle, intégration continue",
+    "essentiel": "Lors d’un audit des paquets Debian, Google a découvert une porte dérobée dans anacron, versions 2.3-46 à 2.3-53. Elle a été introduite par une modification présentée comme le correctif d’un bogue signalé par l’auteur même de la modification : le code ajoute une vérification d’empreinte des fichiers d’anacron, mais y cache une porte dérobée. Si un fichier de 4 Ko dont l’empreinte SHA-256 correspond à une valeur cachée est déposé dans /tmp, anacron exécute en root une commande tirée de ce fichier et masque cette tâche dans ses journaux. Le contenu de la charge attendue est inconnu. Debian suit la faille sous la référence CVE-2026-159651.",
+    "contexte": "anacron exécute des tâches planifiées sur les systèmes qui ne fonctionnent pas en continu. Le message fait remonter la modification à décembre 2025 ; Google a prévenu l’équipe de sécurité de Debian le 23 décembre 2026.",
+    "impact_avere": "Un produit dont l’image système embarque anacron dans l’une des versions touchées doit être identifié et mis à jour.",
+    "impact_potentiel": "Une porte dérobée introduite par un contributeur pourrait passer inaperçue pendant un an dans d’autres paquets, ce que l’analyse de vulnérabilités connues ne détecte pas.",
+    "a_verifier": [
+     "Nos images Debian embarquent-elles anacron ?",
+     "Nos SBOM permettent-ils de retrouver une version de paquet Debian précise ?"
+    ],
+    "papier": "La modification se présentait comme le correctif d’un bogue signalé par son propre auteur : elle ajoute une vérification d’empreinte des fichiers d’anacron et y cache la porte dérobée. Il suffit qu’un fichier de 4 Ko, d’empreinte attendue, soit déposé dans /tmp pour qu’une commande s’exécute en root, tâche masquée dans les journaux.\n\n{{3|anacron exécute les tâches planifiées des systèmes qui ne fonctionnent pas en continu.}} {{2|La faute remonte à décembre 2025, selon le message ; Google a prévenu l’équipe de sécurité de Debian la veille de la publication.}} {{3|Le contenu de la charge attendue reste inconnu.}}\n\nUn produit dont l’image système embarque une version touchée doit être identifié et mis à jour. {{1|Une porte dérobée introduite par un contributeur pourrait rester longtemps inaperçue dans d’autres paquets : l’analyse des vulnérabilités connues ne la détecte pas.}}"
+   },
+   {
+    "titre": "NimBLE : un appairage Bluetooth possible sans code",
+    "statut": "Avis de la fondation Apache publiés le 21 décembre 2026 ; correctifs dans NimBLE 1.11.0 et Mynewt 1.16.0",
+    "fonctions": "PSIRT, ingénierie logicielle embarquée, achats",
+    "essentiel": "La faille CVE-2026-125417, de sévérité « Important », touche NimBLE jusqu’à la version 1.10.0. Lors d’un appairage « legacy » par code ou par données hors bande, l’hôte acceptait la valeur de confirmation du pair avant d’envoyer la sienne : un pair malveillant pouvait finir l’appairage sans connaître le code, avec une liaison marquée authentifiée. Il pouvait aussi écraser la liaison d’un autre appareil de confiance, et faire croire à l’application qu’un lien était chiffré alors qu’il ne l’était pas. L’appairage « legacy » est activé par défaut. Mynewt, le système d’exploitation temps réel associé, corrige une faille de validation d’entrée dans son sous-système de gestion des équipements.",
+    "contexte": "NimBLE est la pile Bluetooth Low Energy du système Apache Mynewt ; elle est aussi reprise par d’autres plateformes de microcontrôleurs.",
+    "impact_avere": "Un équipement qui embarque NimBLE jusqu’à la version 1.10.0 doit recevoir la 1.11.0.",
+    "impact_potentiel": "Un appairage frauduleux pourrait donner à un tiers l’accès à un équipement présenté comme sécurisé.",
+    "a_verifier": [
+     "Nos équipements ou ceux de nos fournisseurs utilisent-ils NimBLE ?",
+     "L’appairage « legacy » est-il désactivé dans nos produits ?"
+    ],
+    "papier": "Lors d’un appairage « legacy » par code ou par données hors bande, l’hôte acceptait la valeur de confirmation du pair avant d’envoyer la sienne. La liaison obtenue était marquée authentifiée, alors que l’attaquant en connaissait les clés. Ce mode d’appairage est activé par défaut.\n\n{{2|Un pair malveillant pouvait aussi faire croire à l’application qu’un lien était chiffré alors qu’il ne l’était pas.}} {{3|Mynewt, le système temps réel associé, corrige une faille de validation d’entrée dans son sous-système de gestion des équipements, qui peut provoquer une corruption de mémoire.}}\n\nUn équipement qui embarque NimBLE jusqu’à la version 1.10.0 doit recevoir la 1.11.0. {{1|Un appairage frauduleux pourrait donner à un tiers l’accès à un équipement présenté comme sécurisé.}}"
+   },
+   {
+    "titre": "wolfSSL : des failles corrigées sans CVE",
+    "statut": "Failles corrigées dans wolfSSL 5.9.4 et 5.9.6 ; message publié sur oss-security le 24 décembre 2026 ; aucun identifiant CVE",
+    "fonctions": "PSIRT, ingénierie logicielle embarquée, qualité (FIPS)",
+    "essentiel": "Selon le message, trois contournements de l’authentification par certificat client, chacun noté 9,1 au CVSS par l’auteur, touchent wolfSSL de la version 3.11.0 à la 5.9.4 selon les cas ; ils sont corrigés en 5.9.4 et 5.9.6. Une écriture d’un octet hors limites dans le déchiffrement RSA et un vecteur d’initialisation AES-GCM remplacé par des zéros sont aussi corrigés. L’auteur indique que deux défauts pourraient exister dans des modules wolfCrypt validés FIPS 140-3. Il cite la position de l’éditeur : « *{en}We do not retroactively issue CVEs once fixes are public* ».",
+    "contexte": "wolfSSL est une bibliothèque TLS et cryptographique très utilisée dans les systèmes embarqués, notamment pour sa version validée FIPS.",
+    "impact_avere": "Les outils d’analyse de composition qui s’appuient sur les identifiants CVE ne signaleront pas ces failles : la mise à jour en 5.9.6 doit être décidée à partir des notes de version.",
+    "impact_potentiel": "Un module wolfCrypt validé FIPS pourrait présenter un écart avec sa politique de sécurité, à tester avec le fournisseur.",
+    "a_verifier": [
+     "Nos produits embarquent-ils wolfSSL avant la 5.9.6 ?",
+     "Notre veille suit-elle les notes de version, pas seulement les CVE ?"
+    ],
+    "papier": "Les trois contournements de l’authentification par certificat client touchent wolfSSL de la version 3.11.0 à la 5.9.4 selon les cas. Un certificat d’autorité envoyé par un client pouvait par exemple rester accepté après l’échec de sa vérification.\n\n{{2|Le message relève aussi une écriture d’un octet hors limites dans le déchiffrement RSA et un vecteur d’initialisation AES-GCM remplacé par des zéros, tous deux corrigés.}} {{2|Selon l’auteur, deux défauts pourraient exister dans des modules wolfCrypt validés FIPS 140-3.}}\n\nLes outils d’analyse de composition qui s’appuient sur les CVE ne signaleront pas ces failles : la mise à jour doit être décidée à partir des notes de version. {{1|Un module validé FIPS pourrait présenter un écart avec sa politique de sécurité, à tester avec le fournisseur.}}"
+   },
+   {
+    "titre": "Ansible Galaxy : le registre fermé après un incident",
+    "statut": "Site hors ligne depuis le 26 décembre 2026 ; enquête en cours, sans date de réouverture au 27 décembre",
+    "fonctions": "Ingénierie logicielle, intégration continue, exploitation",
+    "essentiel": "Le 28 décembre 2026, les responsables de la communauté Ansible ont indiqué avoir connaissance d’un incident de sécurité touchant Ansible Galaxy, le registre communautaire de collections. Les mesures de confinement comprennent la mise hors ligne du site, le renouvellement des identifiants et l’invalidation de toutes les sessions Galaxy. Le site restera hors ligne pendant l’enquête ; le 27 décembre, aucune date de retour n’était annoncée. L’annonce officielle ne dit pas si des collections ont été modifiées.",
+    "contexte": "Les collections Galaxy servent à automatiser la configuration de systèmes, y compris pour préparer des images ou des bancs d’intégration.",
+    "impact_avere": "Les chaînes qui installent des collections depuis Galaxy sont interrompues jusqu’à la réouverture du registre.",
+    "impact_potentiel": "Si l’enquête établissait qu’une collection a été modifiée, les environnements qui l’ont installée devraient être vérifiés.",
+    "a_verifier": [
+     "Nos chaînes de build installent-elles des collections Galaxy ?",
+     "Les versions utilisées sont-elles épinglées et conservées en interne ?"
+    ],
+    "papier": "Les mesures de confinement comprennent la mise hors ligne du site, le renouvellement des identifiants et l’invalidation de toutes les sessions. Le site restera hors ligne pendant l’enquête ; le 27 décembre, aucune date de retour n’était annoncée.\n\n{{3|Les collections Galaxy servent à automatiser la configuration de systèmes, y compris pour préparer des images ou des bancs d’intégration.}} {{2|L’annonce officielle ne dit pas si des collections ont été modifiées.}}\n\nLes chaînes qui installent des collections depuis Galaxy sont interrompues jusqu’à la réouverture. {{1|Si l’enquête établissait une modification, les environnements concernés devraient être vérifiés.}}"
+   },
+   {
+    "titre": "Dirty Wrap : les droits root par le module TLS du noyau Linux",
+    "statut": "Faille CVE-2026-145930, divulguée le 16 décembre 2026 ; corrigée dans les noyaux stables 6.1.195, 6.6.165, 6.12.122, 6.18.68 et 7.3.9 ; exploit public",
+    "fonctions": "PSIRT, ingénierie logicielle (BSP, noyau), soutien et maintien en condition opérationnelle",
+    "essentiel": "La faille du module kTLS permet à tout utilisateur non privilégié d’obtenir les droits root en écrasant le cache de pages d’un fichier qu’il peut seulement lire. Introduite dans la version 4.20, en décembre 2018, elle est corrigée dans les noyaux stables 6.1.195, 6.6.165, 6.12.122, 6.18.68 et 7.3.9. Les noyaux de distribution peuvent être touchés hors de cette plage : RHEL 8.10, au noyau 4.18, a reçu le code vulnérable par rétroportage, et l’exploit y fonctionne. L’exploit est déterministe à partir de la version 6.5. Le message propose d’empêcher le chargement du module tls en attendant le correctif.",
+    "contexte": "kTLS déporte dans le noyau le chiffrement des connexions TLS. Le noyau Linux est au cœur de nombreux équipements embarqués, souvent figés sur une version longue durée.",
+    "impact_avere": "Les produits dont le noyau active le module TLS doivent recevoir le correctif, ou ==le module doit être désactivé==, d’autant que l’exploit est public.",
+    "impact_potentiel": "Un accès local, même limité, à un équipement vulnérable pourrait suffire à en prendre le contrôle complet.",
+    "a_verifier": [
+     "L’option CONFIG_TLS est-elle activée dans nos noyaux ?",
+     "Nos noyaux de fournisseurs ont-ils reçu le code vulnérable par rétroportage ?",
+     "Le contournement est-il applicable sur nos équipements livrés ?"
+    ]
+   },
+   {
+    "titre": "CODESYS Control : le correctif pour Linux toujours attendu",
+    "statut": "Avis VDE-2026-169 du 30 novembre 2026, sans mise à jour ; version 4.24.0.0 prévue en décembre 2026 pour les variantes Linux",
+    "fonctions": "PSIRT, ingénierie logicielle (automates), achats",
+    "essentiel": "L’avis VDE-2026-169 du CERT@VDE, dont la dernière mise à jour date du 30 novembre 2026, recommande toujours de passer à la version 4.24.0.0, dont la publication est prévue en décembre 2026, pour les variantes Linux de CODESYS Control.",
+    "contexte": "La faille permet une exécution de code à distance sans authentification ; les variantes Windows sont corrigées en 3.5.22.50.",
+    "impact_avere": "Les produits qui embarquent CODESYS Control pour Linux restent sans correctif et doivent appliquer les mesures d’atténuation de l’avis.",
+    "impact_potentiel": "Un retard du correctif pourrait prolonger l’exposition des automates livrés.",
+    "a_verifier": [
+     "Nos automates embarquent-ils une variante Linux de CODESYS Control ?",
+     "Les mesures d’atténuation sont-elles appliquées ?"
+    ]
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "Commerce international : exportations et sanctions"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "Le Congrès américain adopte une réforme qui alourdit les sanctions du contrôle des exportations ; le Royaume-Uni prolonge la pause de son service de classement ; l’UE inscrit 19 entités, dont 17 de pays tiers, dans son 22e paquet."
+   }
+  ]
+ },
+ {
+  "k": "ul",
+  "items": [
+   [
+    {
+     "t": "Royaume-Uni, classement : selon l’avis aux exportateurs 2026/29 du 22 décembre 2026, le service qui indique si un bien, un logiciel ou une technologie figure sur la liste de contrôle reste suspendu ; un point sur son avenir est promis au plus tard le 1er avril 2027 ("
+    },
+    {
+     "t": "ECJU, avis 2026/29",
+     "href": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "États-Unis, Export Controls Modernization Act : adopté par le Sénat le 20 décembre 2026 puis par la Chambre le 21 décembre, par 331 voix contre 0, ce texte porte l’amende civile maximale à ==1,2 million de dollars ou quatre fois la valeur== de l’opération ("
+    },
+    {
+     "t": "Chambre des représentants, vote",
+     "href": "https://clerk.house.gov/evs/2026/roll382"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "Greenberg Traurig",
+     "href": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Russie, 22e paquet : le 17 décembre 2026, le Conseil de l’UE a adopté le règlement (UE) 2026/2846, qui ajoute 19 entités, établies notamment en Inde, aux Émirats arabes unis, en Serbie, en Turquie et en Thaïlande, à la liste des restrictions d’exportation de biens à double usage et de technologie ("
+    },
+    {
+     "t": "EUR-Lex",
+     "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2846"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Entity List : 47 entités, dont Novagate Cloud à Paris, sont inscrites depuis le 18 décembre 2026 ; les envois en cours doivent être achevés le 19 janvier 2027 ("
+    },
+    {
+     "t": "Federal Register",
+     "href": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Règle des affiliés du BIS : sa suspension court jusqu’au 10 janvier 2027 ; aucune nouvelle prolongation n’a été publiée au 28 décembre ("
+    },
+    {
+     "t": "Federal Register",
+     "href": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "govinfo",
+     "href": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "CMMC : la suspension de la phase 2, décidée le 13 juillet 2026, reste sans date de reprise ; NIST SP 800-171 et DFARS 252.204-7012 restent applicables ("
+    },
+    {
+     "t": "Serabrynn",
+     "href": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "Wolf Theiss",
+     "href": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Chine, robots à pattes : depuis le 29 décembre 2026, l’exportation de certains robots à pattes et de logiciels spécialement conçus pour les robots à pattes exige une licence ("
+    },
+    {
+     "t": "ministère du Commerce",
+     "href": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+    },
+    {
+     "t": ")."
+    }
+   ]
+  ],
+  "attrs": [
+   {
+    "date": "2026-12-22",
+    "rappel": false,
+    "themes": [
+     "export-ue"
+    ],
+    "fiabilite": "A",
+    "cote": [
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "rappel": false,
+    "themes": [
+     "export-us"
+    ],
+    "fiabilite": "A",
+    "cote": [
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "rappel": false,
+    "themes": [
+     "sanctions"
+    ],
+    "fiabilite": "A",
+    "cote": [
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "rappel": true,
+    "themes": [
+     "export-us",
+     "sanctions"
+    ]
+   },
+   {
+    "date": "2026-11-09",
+    "rappel": true,
+    "themes": [
+     "export-us"
+    ]
+   },
+   {
+    "date": "2026-07-13",
+    "rappel": true,
+    "themes": [
+     "cmmc"
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "rappel": true,
+    "themes": [
+     "export-ue"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "Royaume-Uni : le service de classement CLC reste suspendu",
+    "statut": "Avis aux exportateurs 2026/29 du 22 décembre 2026, qui remplace l’avis 2026/22 ; nouvelles demandes suspendues sans date de reprise",
+    "fonctions": "Contrôle des exportations, ingénierie produit",
+    "essentiel": "L’Export Control Joint Unit (ECJU) maintient la suspension de son service de classement (*{en}Control List Classification*, CLC), pour réserver ses ressources au traitement des demandes de licence et réduire les délais de décision. Elle prévoit d’achever l’examen des demandes déjà déposées d’ici la fin de mars 2027 et publiera un point sur l’avenir du service au plus tard le 1er avril 2027. Elle prépare un nouveau service pour aider les exportateurs à déterminer si leurs biens, logiciels ou technologies sont contrôlés. En attendant, les exportateurs restent responsables de ce classement.",
+    "contexte": "La pause a été ouverte par l’avis 2026/22 du 12 octobre 2026. Le service permettait d’obtenir un avis consultatif sur le contrôle d’un article avant une demande de licence.",
+    "impact_avere": "Les exportations depuis le Royaume-Uni, filiales comprises, reposent sur un classement fait par l’exportateur lui-même, à documenter.",
+    "impact_potentiel": "En cas de doute, une demande de licence déposée par précaution pourrait allonger les délais de livraison.",
+    "a_verifier": [
+     "Nos filiales britanniques ont-elles des demandes CLC en attente ?",
+     "Notre méthode de classement interne est-elle documentée ?"
+    ],
+    "papier": "Selon l’Export Control Joint Unit, la pause doit réserver ses ressources au traitement des demandes de licence et réduire les délais de décision. Les demandes de classement déjà déposées seront examinées d’ici la fin de mars 2027.\n\n{{2|L’autorité prépare un nouveau service pour aider les exportateurs à déterminer si leurs biens, logiciels ou technologies sont contrôlés.}} {{3|La pause avait été ouverte par l’avis 2026/22 du 12 octobre ; le service donnait un avis consultatif sur le contrôle d’un article avant une demande de licence.}}\n\nLes exportations depuis le Royaume-Uni, filiales comprises, reposent sur un classement fait par l’exportateur, qui reste responsable et doit le documenter. {{1|Une demande de licence déposée par précaution pourrait allonger les délais de livraison.}}"
+   },
+   {
+    "titre": "États-Unis : une réforme du contrôle des exportations adoptée par le Congrès",
+    "statut": "S. 6088 adopté par le Congrès les 20 et 21 décembre 2026 ; en attente de signature présidentielle au 23 décembre selon Greenberg Traurig",
+    "fonctions": "Contrôle des exportations, juridique, conformité commerciale",
+    "essentiel": "Selon Greenberg Traurig, le texte, qui modifie l’*{en}Export Control Reform Act* de 2018, vise d’abord les puces d’IA, mais touche tous les exportateurs. L’amende civile maximale passerait de 300 000 dollars à 1,2 million de dollars ou quatre fois la valeur de l’opération, le plus élevé des deux, pour les infractions commises après la promulgation. Le délai de prescription serait de dix ans à compter de l’infraction. Le BIS devrait statuer sur les demandes de licence en 90 jours ; au moins 30 agents du contrôle des exportations seraient postés à l’étranger. Le BIS devrait aussi soumettre à licence l’accès à distance, par Internet ou par un service cloud, à certaines puces.",
+    "contexte": "La Chambre a adopté le texte selon la procédure de suspension des règles, qui exige une majorité des deux tiers. Le cabinet indique qu’il n’était pas encore signé au 23 décembre.",
+    "impact_avere": "Les dossiers d’exportation d’articles soumis à l’EAR, logiciels compris, doivent être conservés en vue d’un délai de prescription de dix ans si le texte est promulgué.",
+    "impact_potentiel": "Un risque de sanction multiplié pourrait conduire les clients et fournisseurs américains à durcir leurs clauses de conformité export.",
+    "a_verifier": [
+     "Notre durée de conservation des dossiers export couvre-t-elle dix ans ?",
+     "Nos composants américains soumis à l’EAR sont-ils recensés ?"
+    ],
+    "papier": "Le texte modifie l’*{en}Export Control Reform Act* de 2018. Selon Greenberg Traurig, il vise d’abord les puces d’IA mais touche tous les exportateurs : l’amende maximale, aujourd’hui de 300 000 dollars, s’appliquerait aux infractions commises après la promulgation, et le délai de prescription serait de dix ans à compter de l’infraction.\n\n{{2|Le BIS devrait statuer sur les demandes de licence en 90 jours, et au moins 30 agents du contrôle des exportations seraient postés à l’étranger.}} {{3|Le BIS devrait aussi soumettre à licence l’accès à distance, par Internet ou par un service cloud, à certaines puces.}} Le cabinet indique que le texte n’était pas encore signé au 23 décembre.\n\nSi la loi est promulguée, les dossiers d’exportation d’articles soumis à l’EAR, logiciels compris, devront être conservés en conséquence. {{1|Les clients et fournisseurs américains pourraient durcir leurs clauses de conformité export.}}"
+   },
+   {
+    "titre": "22e paquet de sanctions : 19 entités ajoutées, dont 17 de pays tiers",
+    "statut": "Règlement (UE) 2026/2846 du Conseil du 17 décembre 2026, modifiant le règlement (UE) n° 833/2014 ; en vigueur le lendemain de sa publication",
+    "fonctions": "Contrôle des exportations, achats, ventes, filtrage des tiers",
+    "essentiel": "Le règlement (UE) 2026/2846 ajoute à l’annexe IV du règlement n° 833/2014 les entrées 988 à 1006, soit 19 entités, établies notamment en Thaïlande, en Turquie, aux Émirats arabes unis, en Serbie, en Inde et en Russie. Les entités de l’annexe IV font l’objet de restrictions renforcées pour les biens à double usage et les biens et technologies avancés. L’annexe VII s’enrichit de capteurs de pression.",
+    "contexte": "Selon le cabinet Mayer Brown, les sanctions sectorielles contre la Russie sont désormais valables jusqu’au 19 décembre 2029, sous réserve d’un réexamen annuel.",
+    "impact_avere": "Les listes de filtrage des clients et distributeurs en Inde, aux Émirats, en Serbie, en Turquie et en Thaïlande doivent intégrer les 19 nouvelles entités.",
+    "impact_potentiel": "Un distributeur de pays tiers inscrit pourrait bloquer des livraisons en cours de produits à double usage.",
+    "a_verifier": [
+     "Nos distributeurs de pays tiers figurent-ils à l’annexe IV ?",
+     "Nos clauses contractuelles interdisent-elles la réexportation vers la Russie ?"
+    ],
+    "papier": "Les nouvelles entrées de l’annexe IV, numérotées 988 à 1006, visent aussi des entreprises russes. Les entités de cette annexe font l’objet de restrictions renforcées pour les biens à double usage et les technologies avancées.\n\nL’annexe VII, qui énumère d’autres biens interdits d’exportation vers la Russie, s’enrichit de capteurs de pression. {{2|Selon le cabinet Mayer Brown, les sanctions sectorielles sont désormais valables jusqu’au 19 décembre 2029, sous réserve d’un réexamen annuel.}}\n\nLes listes de filtrage des distributeurs et clients dans ces pays doivent être mises à jour. {{1|Un distributeur inscrit pourrait bloquer des livraisons en cours de produits à double usage.}}"
+   },
+   {
+    "titre": "Entity List : 47 entités inscrites, dont une en France",
+    "statut": "Règle du BIS applicable depuis le 18 décembre 2026, publiée au Federal Register le 22 décembre ; clause transitoire jusqu’au 19 janvier 2027",
+    "fonctions": "Contrôle des exportations, achats, ventes, filtrage des tiers",
+    "essentiel": "La règle inscrit 47 entités au Brésil, en Chine, en France, en Indonésie, au Japon, en Malaisie, au Pakistan, à Singapour, en Corée du Sud, à Taïwan, en Thaïlande et aux Émirats arabes unis. L’entité française, Novagate Cloud (Paris), est visée pour tous les articles soumis à l’EAR, avec une présomption de refus. Les inscriptions visent notamment le détournement de produits de calcul avancé vers des utilisations ou des utilisateurs préoccupants ; pour une partie des entités, la règle du produit direct étranger s’applique. Les envois déjà en route sont autorisés s’ils s’achèvent au plus tard le 19 janvier 2027.",
+    "contexte": "Le BIS avait déjà inscrit sept entités par une règle publiée le 25 novembre 2026. Les produits étrangers qui intègrent plus que la part *{la}de minimis* de contenu américain restent soumis à l’EAR.",
+    "impact_avere": "Les listes de filtrage des clients, fournisseurs et sous-traitants doivent intégrer les 47 entités, ==y compris pour des prestations de cloud==.",
+    "impact_potentiel": "Un produit français contenant des logiciels ou composants américains pourrait exiger une licence pour être livré à l’une de ces entités.",
+    "a_verifier": [
+     "Nos outils de filtrage ont-ils intégré la règle du 18 décembre ?",
+     "Avons-nous des relations avec l’une des entités inscrites ?"
+    ]
+   },
+   {
+    "titre": "Règle des affiliés : suspension jusqu’au 10 janvier 2027",
+    "statut": "Suspension prolongée jusqu’au 10 janvier 2027 par la règle publiée le 9 novembre 2026",
+    "fonctions": "Contrôle des exportations, filtrage des tiers",
+    "essentiel": "La règle publiée le 9 novembre 2026 prolonge jusqu’au 10 janvier 2027 la suspension de l’extension des contrôles aux filiales détenues à 50 % ou plus par des entités inscrites.",
+    "contexte": "Cette règle, publiée fin septembre 2025, étendrait les restrictions des listes du BIS aux filiales des entités inscrites.",
+    "impact_avere": "Le filtrage des tiers reste, jusqu’au 10 janvier, limité aux entités nommément inscrites.",
+    "impact_potentiel": "Sans nouvelle prolongation, le filtrage devrait intégrer l’actionnariat des clients dès le 11 janvier 2027.",
+    "a_verifier": [
+     "Nos outils de filtrage savent-ils traiter les filiales détenues à 50 % ?",
+     "Avons-nous recensé l’actionnariat de nos clients sensibles ?"
+    ]
+   },
+   {
+    "titre": "CMMC : la phase 2 toujours suspendue",
+    "statut": "Phase 2 suspendue depuis le 13 juillet 2026, sans date de reprise publiée",
+    "fonctions": "Juridique, sécurité des systèmes, programmes américains",
+    "essentiel": "La phase 2 de la certification CMMC, qui devait imposer des évaluations par tiers, est suspendue depuis le 13 juillet 2026. Les exigences de NIST SP 800-171 et de la clause DFARS 252.204-7012 restent applicables aux contrats du département de la Défense.",
+    "contexte": "Le CMMC vérifie la protection des informations non classifiées contrôlées chez les fournisseurs du département de la Défense des États-Unis.",
+    "impact_avere": "Les fournisseurs européens de la base industrielle américaine restent tenus par NIST SP 800-171.",
+    "impact_potentiel": "Une reprise de la phase 2 pourrait imposer des évaluations par tiers à bref délai.",
+    "a_verifier": [
+     "Notre auto-évaluation NIST SP 800-171 est-elle à jour ?",
+     "Nos contrats américains comportent-ils la clause DFARS ?"
+    ]
+   },
+   {
+    "titre": "Chine : le contrôle des robots à pattes en vigueur",
+    "statut": "Annonce n° 63 de 2026 du ministère du Commerce et des douanes ; en vigueur le 29 décembre 2026",
+    "fonctions": "Contrôle des exportations, achats",
+    "essentiel": "À compter du 29 décembre 2026, l’exportation depuis la Chine de certains robots à pattes, de leurs articulations intégrées et de logiciels spécialement conçus pour ces robots demande une licence. Les logiciels visés comprennent des systèmes d’exploitation de robots, des systèmes de simulation virtuelle, des plateformes collaboratives cloud-périphérie-terminal et des systèmes de collecte de données et d’entraînement de modèles.",
+    "contexte": "La Chine étend ses contrôles à l’exportation aux technologies qu’elle juge stratégiques.",
+    "impact_avere": "Un achat en Chine de ces robots ou logiciels demande au fournisseur une licence d’exportation chinoise.",
+    "impact_potentiel": "Les délais de livraison de ces composants pourraient s’allonger.",
+    "a_verifier": [
+     "Achetons-nous des robots ou logiciels de robotique chinois ?",
+     "Nos fournisseurs ont-ils anticipé la licence ?"
+    ]
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "France et UE : NIS2, responsabilité, défense"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "Les autorités françaises constatent que le délai entre un correctif et son exploitation tombe à quelques heures ; la Commission finance cinq premiers projets d’acquisition conjointe au titre d’EDIP."
+   }
+  ]
+ },
+ {
+  "k": "ul",
+  "items": [
+   [
+    {
+     "t": "IA offensive : selon une note du 21 décembre 2026 du centre de coordination des crises cyber (C4), des tentatives d’exploitation d’une faille ont été observées treize heures et demie après la publication de son correctif ; l’ENISA relève le 18 décembre que l’IA produit des exploits à partir des correctifs ("
+    },
+    {
+     "t": "CERT-FR",
+     "href": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "ENISA",
+     "href": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "EDIP, acquisition conjointe : le 21 décembre 2026, la Commission a attribué 61,2 millions d’euros à cinq premiers projets, présentés par 16 États membres et la Norvège, pour l’achat en commun de systèmes de lutte anti-drones et de munitions ("
+    },
+    {
+     "t": "Commission, DG DEFIS",
+     "href": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Responsabilité du fait des produits : la France n’a pas transposé la directive (UE) 2024/2853 à l’échéance du 9 décembre 2026 ("
+    },
+    {
+     "t": "Sénat, projet de loi",
+     "href": "https://www.senat.fr/dossier-legislatif/pjl26-192.html"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "EUR-Lex",
+     "href": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "SAFE : les dix États bénéficiaires de la répartition indicative du 17 décembre 2026 remettront leurs plans d’ici le 15 février 2027 ("
+    },
+    {
+     "t": "Commission, SAFE",
+     "href": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "Commission, FED",
+     "href": "https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en"
+    },
+    {
+     "t": ")."
+    }
+   ]
+  ],
+  "attrs": [
+   {
+    "date": "2026-12-21",
+    "rappel": false,
+    "themes": [
+     "chaine",
+     "cra"
+    ],
+    "fiabilite": "A",
+    "cote": [
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "rappel": false,
+    "themes": [
+     "financement"
+    ],
+    "fiabilite": "A",
+    "cote": [
+     2,
+     1,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "rappel": true,
+    "themes": [
+     "pld"
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "rappel": true,
+    "themes": [
+     "financement"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "IA offensive : des exploits dès le lendemain du correctif",
+    "statut": "Note CERTFR-2026-CTI-011 du 21 décembre 2026 ; déclaration commune de l’ENISA, du réseau des CSIRT et d’Europol du 18 décembre 2026",
+    "fonctions": "PSIRT, ingénierie produit, sécurité des systèmes",
+    "essentiel": "La note du C4 sur les environnements agentiques offensifs indique que, pour une vulnérabilité dont le correctif a été publié le 8 décembre 2026 à 19 h, des tentatives ont été observées dès 8 h 30 le 9 décembre. Elle estime que tout système vulnérable exposé sur Internet peut ainsi être rapidement compromis, et recommande d’accélérer la réaction face aux vulnérabilités critiques et de réduire la surface d’attaque, en retirant ou en sécurisant toute exposition non indispensable, équipements industriels et interfaces d’administration compris. L’ENISA, le réseau des CSIRT et Europol relèvent que l’IA sert à découvrir des vulnérabilités à grande échelle et à produire des exploits à partir des correctifs publiés.",
+    "contexte": "Le C4 rassemble l’ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI. L’ENISA a ouvert à la consultation un projet d’avis technique sur la défense contre les menaces fondées sur l’IA.",
+    "impact_avere": "Les délais de correction des produits livrés doivent tenir compte d’exploits disponibles en quelques heures.",
+    "impact_potentiel": "Des produits livrés avec des interfaces exposées par défaut pourraient être compromis avant même la diffusion du correctif aux clients.",
+    "a_verifier": [
+     "Nos produits exposent-ils par défaut une interface d’administration ?",
+     "Notre délai de diffusion d’un correctif critique est-il mesuré ?"
+    ],
+    "papier": "Pour une vulnérabilité corrigée le 8 décembre à 19 h, les tentatives ont commencé dès 8 h 30 le lendemain. Selon la note, tout système vulnérable exposé sur Internet peut ainsi être rapidement compromis.\n\nLe C4, qui rassemble l’ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI, recommande d’accélérer la réaction aux vulnérabilités critiques et de réduire la surface d’attaque, en retirant ou en sécurisant toute exposition non indispensable, équipements industriels et interfaces d’administration compris. {{3|L’ENISA a ouvert à la consultation un projet d’avis technique sur la défense contre les menaces fondées sur l’IA.}}\n\nLes délais de correction des produits livrés doivent tenir compte d’exploits disponibles en quelques heures. {{2|Une configuration sûre par défaut, sans interface d’administration exposée, réduit l’écart entre correctif et déploiement.}} {{1|Un produit livré avec une interface ouverte pourrait être compromis avant que le correctif n’atteigne le client.}}"
+   },
+   {
+    "titre": "EDIP : 61,2 millions d’euros pour des achats en commun",
+    "statut": "Décision d’attribution annoncée le 21 décembre 2026 ; premier financement de l’action d’acquisition conjointe d’EDIP",
+    "fonctions": "Direction commerciale, programmes, achats",
+    "essentiel": "La Commission européenne attribue 61,2 millions d’euros aux cinq premiers projets de l’action d’acquisition conjointe du programme européen pour l’industrie de la défense (EDIP). Les propositions retenues ont été présentées par 16 États membres et la Norvège. L’appel visait l’acquisition commune de systèmes de lutte anti-drones et de munitions, missiles et autres armes explosives.",
+    "contexte": "Il s’agit du premier financement de l’action d’acquisition conjointe d’EDIP, le programme européen pour l’industrie de la défense.",
+    "impact_avere": "Les industriels fournisseurs de ces catégories peuvent identifier les acquisitions communes financées auprès des États participants.",
+    "impact_potentiel": "Des achats groupés pourraient harmoniser les exigences contractuelles, y compris de cybersécurité et de documentation logicielle, entre plusieurs États clients.",
+    "a_verifier": [
+     "Nos produits relèvent-ils des catégories financées ?",
+     "Les États acheteurs ont-ils fixé des exigences communes de documentation logicielle ?"
+    ],
+    "papier": "Les propositions retenues ont été présentées par 16 États membres et la Norvège. L’appel visait l’acquisition commune de systèmes de lutte anti-drones et de munitions, missiles et autres armes explosives.\n\n{{3|Il s’agit du premier financement de l’action d’acquisition conjointe d’EDIP, le programme européen pour l’industrie de la défense.}}\n\nLes fournisseurs de ces catégories peuvent identifier les acquisitions financées auprès des États participants. {{1|Des achats groupés pourraient harmoniser les exigences de cybersécurité et de documentation logicielle entre plusieurs États clients.}}"
+   },
+   {
+    "titre": "Responsabilité du fait des produits : l’échéance manquée par la France",
+    "statut": "Date limite de transposition le 9 décembre 2026 ; projet de loi n° 192 déposé au Sénat le 25 novembre 2026, non examiné au 29 décembre ; ordonnance à prendre dans les neuf mois suivant la promulgation",
+    "fonctions": "Juridique, qualité, ingénierie produit, assurance",
+    "essentiel": "L’article 25 du projet de loi n° 192 habilite le Gouvernement à transposer la directive (UE) 2024/2853 par ordonnance, dans les neuf mois suivant la promulgation de la loi. Le dossier du Sénat n’affiche, au 29 décembre, que le dépôt du 25 novembre, en procédure accélérée. Sur EUR-Lex, la France n’a notifié aucune mesure ; dix États en ont notifié au moins une, dont l’Allemagne, l’Italie, les Pays-Bas, la Suède et le Danemark, qui a publié sa loi le 8 décembre. EUR-Lex avertit que cette base est en cours de mise à jour.",
+    "contexte": "La directive étend la responsabilité du fait des produits défectueux aux logiciels.",
+    "impact_avere": "Un fabricant qui vend en Allemagne, au Danemark, en Suède ou dans un autre État ayant transposé relève ==déjà des règles nationales nouvelles== pour ses produits mis sur le marché depuis le 9 décembre.",
+    "impact_potentiel": "En France, le sort des produits mis sur le marché entre le 9 décembre 2026 et l’entrée en vigueur de l’ordonnance pourrait rester incertain.",
+    "a_verifier": [
+     "Dans quels États mettons-nous des produits sur le marché depuis le 9 décembre ?",
+     "Nos contrats prévoient-ils un recours contre les fournisseurs de logiciels ?"
+    ]
+   },
+   {
+    "titre": "SAFE et FED : allocations et programme 2027",
+    "statut": "Allocation indicative SAFE annoncée le 17 décembre 2026 ; plans nationaux attendus d’ici le 15 février 2027 ; programme de travail 2027 du FED adopté le 16 décembre 2026",
+    "fonctions": "Direction des programmes, financement, qualité et certification",
+    "essentiel": "Dix États membres ont exprimé un intérêt pour près de 12,7 milliards d’euros d’aide financière au titre de SAFE ; ils peuvent préparer leurs plans nationaux d’investissement, à présenter d’ici le 15 février 2027. Le programme de travail 2027 du Fonds européen de la défense applique l’omnibus de préparation à la défense du 21 octobre 2026 : critères d’attribution plus souples, bonus pour les PME porté de 5 % à 10 %, et taux de financement des essais, de la qualification et de la certification jusqu’à 100 % des coûts éligibles. Un second appel EDIP d’achats en commun, doté de 150 millions d’euros, reste ouvert jusqu’au 16 février 2027.",
+    "contexte": "SAFE est l’instrument de prêts de l’UE pour l’industrie de défense ; le FED finance la recherche et le développement de défense ; EDIP soutient l’industrie européenne de défense.",
+    "impact_avere": "Les projets FED de 2027 peuvent inclure les coûts de qualification et de certification, logicielle comprise, à hauteur des taux annoncés.",
+    "impact_potentiel": "Des plans SAFE nationaux pourraient orienter des achats vers des produits européens, avec leurs exigences de conformité.",
+    "a_verifier": [
+     "Nos projets FED prévoient-ils des coûts de certification logicielle ?",
+     "Nos clients européens préparent-ils des achats au titre de SAFE ?"
+    ]
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "Licences open source et logiciels embarqués"
+   }
+  ]
+ },
+ {
+  "k": "p",
+  "i": [
+   {
+    "t": "Qt réserve ses documents de conformité au CRA aux titulaires d’une licence commerciale ; Meta publie un modèle ouvert sous Apache-2.0, sans dire si sa politique d’usage, qui interdit les applications militaires, vise les poids téléchargés."
+   }
+  ]
+ },
+ {
+  "k": "ul",
+  "items": [
+   [
+    {
+     "t": "Qt",
+     "href": "https://www.qt.io/development/qt-framework/qt-licensing",
+     "type": "projet"
+    },
+    {
+     "t": " 6.12 LTS : selon un billet de The Qt Company du 21 décembre 2026, les documents de conformité au CRA de cette version sont ==réservés aux licences commerciales== et ne s’appliquent pas à Qt utilisé sous licence open source ("
+    },
+    {
+     "t": "The Qt Company",
+     "href": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+     "type": "editeur"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Muse Glimmer",
+     "href": "https://dev.meta.ai/models/muse-glimmer/",
+     "type": "projet"
+    },
+    {
+     "t": " 1.5 : publié le 18 décembre 2026, ce modèle ouvert de Meta est diffusé sous Apache-2.0 ; la politique d’usage de Meta, mise à jour le 16 décembre, cite parmi les usages interdits les applications militaires, sans dire si elle vise les poids téléchargés ("
+    },
+    {
+     "t": "Meta",
+     "href": "https://research.meta.ai/blog/muse-glimmer-1-5",
+     "type": "editeur"
+    },
+    {
+     "t": ", "
+    },
+    {
+     "t": "politique d’usage",
+     "href": "https://dev.meta.ai/legal/acceptable-use-policy",
+     "type": "editeur"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "Access Advance : la remise de l’accord multi-codecs (MCBA), jusqu’à 50 %, est réservée aux signatures d’ici le 31 décembre 2026 ("
+    },
+    {
+     "t": "Access Advance",
+     "href": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/"
+    },
+    {
+     "t": ")."
+    }
+   ],
+   [
+    {
+     "t": "SFC contre Vizio : le procès de l’action fondée sur la GPL contre le fabricant de téléviseurs est fixé du 16 au 24 février 2027 ("
+    },
+    {
+     "t": "SFC",
+     "href": "https://sfconservancy.org/copyleft-compliance/vizio.html"
+    },
+    {
+     "t": ")."
+    }
+   ]
+  ],
+  "attrs": [
+   {
+    "date": "2026-12-21",
+    "rappel": false,
+    "themes": [
+     "licences"
+    ],
+    "fiabilite": "C",
+    "cote": [
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "rappel": false,
+    "themes": [
+     "licences"
+    ],
+    "fiabilite": "C",
+    "cote": [
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "date": "2026-11-11",
+    "rappel": true,
+    "themes": [
+     "licences"
+    ]
+   },
+   {
+    "date": "2026-11-24",
+    "rappel": true,
+    "themes": [
+     "licences"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "Qt 6.12 LTS : des documents CRA pour les seules licences commerciales",
+    "statut": "Documents mis à disposition le 21 décembre 2026 dans le portail clients de The Qt Company ; obligations principales du CRA applicables le 11 décembre 2027",
+    "fonctions": "Juridique (licences), ingénierie logicielle, qualité et certification, achats",
+    "essentiel": "The Qt Company met à disposition, dans son portail clients, un document qui donne les informations et instructions à l’utilisateur exigées par l’annexe II du CRA pour Qt 6.12, ainsi qu’un aperçu du rapport de conformité complet. Ces documents sont fournis à tous les titulaires d’une licence commerciale de Qt 6.12, qui peuvent s’en servir comme élément de preuve de leur diligence. Ils ne s’appliquent ni à Qt 6.12 utilisé sous licence open source, ni aux versions antérieures à 6.12.0. L’éditeur dit les publier avant l’application des obligations principales du CRA, le 11 décembre 2027.",
+    "contexte": "Qt, bibliothèque d’interfaces graphiques très présente dans les équipements, est diffusé sous licence commerciale ou sous LGPL et GPL.",
+    "impact_avere": "Un fabricant qui intègre Qt sous LGPL doit établir lui-même la documentation de conformité au CRA de ce composant.",
+    "impact_potentiel": "Le choix entre licence commerciale et LGPL pourrait désormais peser sur le coût de la conformité au CRA, et pousser à migrer vers Qt 6.12.",
+    "a_verifier": [
+     "Sous quelle licence nos produits intègrent-ils Qt ?",
+     "Quelles versions de Qt seront encore sur le marché en décembre 2027 ?"
+    ],
+    "papier": "Le document donne, pour Qt 6.12, les informations et instructions à l’utilisateur exigées par l’annexe II du CRA, ainsi qu’un aperçu du rapport de conformité complet. Les titulaires d’une licence commerciale peuvent s’en servir comme élément de preuve de leur diligence.\n\nLes versions antérieures à Qt 6.12.0 ne sont pas couvertes. {{3|Qt, bibliothèque d’interfaces graphiques très présente dans les équipements, est diffusé sous licence commerciale ou sous LGPL et GPL.}}\n\nUn fabricant qui intègre Qt sous LGPL doit établir lui-même la documentation de conformité de ce composant. {{1|Le choix de la licence pourrait désormais peser sur le coût de la conformité au CRA, et pousser à migrer vers Qt 6.12.}}"
+   },
+   {
+    "titre": "Muse Glimmer 1.5 : Apache-2.0, et une politique d’usage à éclaircir",
+    "statut": "Modèle publié le 18 décembre 2026 sous Apache-2.0 ; politique d’usage de Meta mise à jour le 16 décembre 2026",
+    "fonctions": "Juridique (licences), ingénierie (IA), contrôle des exportations",
+    "essentiel": "Meta publie sous Apache-2.0 Muse Glimmer 1.5, un modèle de langage multimodal dense de 30 milliards de paramètres, qui accepte images et vidéos, disponible sur sa plateforme et sur Hugging Face, en pleine précision et en variantes quantifiées. La politique d’usage de Meta couvre ses « services », dont les « *{en}Meta Materials* » définis dans les conditions de son API ; elle cite parmi les usages interdits les applications militaires, de guerre, nucléaires et d’espionnage, l’usage lié à des matériels ou activités soumis à l’ITAR et l’usage contraire aux contrôles des exportations. Les pages lues ne disent pas si cette politique s’ajoute à la licence Apache-2.0 des poids téléchargés.",
+    "contexte": "Mistral a, le 17 décembre, soumis ses modèles Mistral 5 à une licence MIT modifiée.",
+    "impact_avere": "La licence Apache-2.0 impose, à la redistribution du modèle, de joindre le texte de la licence et les avis, dont un éventuel fichier NOTICE.",
+    "impact_potentiel": "Si la politique d’usage s’appliquait aux poids téléchargés, l’intégration du modèle dans un produit de défense pourrait être exclue.",
+    "a_verifier": [
+     "Avons-nous lu les conditions jointes aux poids que nous utilisons ?",
+     "Nos SBOM distinguent-ils la licence du modèle et ses conditions d’usage ?"
+    ],
+    "papier": "Le modèle compte 30 milliards de paramètres et accepte images et vidéos ; il est disponible sur la plateforme de Meta et sur Hugging Face, en pleine précision et en variantes quantifiées.\n\nLa politique d’usage couvre les « services » de Meta, dont les « *{en}Meta Materials* » définis dans les conditions de son API. {{2|Elle interdit aussi l’usage lié à des matériels ou activités soumis à l’ITAR, ou contraire aux contrôles des exportations.}} Les pages lues ne disent pas si elle s’ajoute à la licence des poids téléchargés.\n\nLa licence Apache-2.0 impose, à la redistribution, de joindre son texte et les avis. {{1|Si la politique d’usage s’appliquait aux poids, l’intégration dans un produit de défense pourrait être exclue.}}"
+   },
+   {
+    "titre": "Access Advance : la remise multi-codecs jusqu’au 31 décembre",
+    "statut": "Communiqué du 11 novembre 2026 ; taux actuels garantis pour une signature au plus tard le 31 décembre 2026",
+    "fonctions": "Juridique (propriété intellectuelle), achats",
+    "essentiel": "Les licenciés qui rejoignent les pools HEVC Advance et VVC Advance et signent le MCBA au plus tard le 31 décembre 2026 conservent la remise effective actuelle, jusqu’à 50 % ; elle passera à 40 % au premier semestre 2027, puis à 25 %.",
+    "contexte": "Le MCBA est l’accord d’Access Advance qui accorde une remise aux licenciés des deux pools ; les licenciés qui l’ont déjà signé ne sont pas concernés.",
+    "impact_avere": "Un fabricant de produits HEVC et VVC non encore signataire doit décider avant le 31 décembre.",
+    "impact_potentiel": "Signer après cette date pourrait renchérir les redevances.",
+    "a_verifier": [
+     "Nos produits embarquent-ils HEVC et VVC ?",
+     "Sommes-nous déjà signataires du MCBA ?"
+    ]
+   },
+   {
+    "titre": "SFC contre Vizio : le procès en février",
+    "statut": "Contentieux en cours ; procès prévu du 16 au 24 février 2027 selon la page du dossier mise à jour le 24 novembre 2026",
+    "fonctions": "Juridique (licences), ingénierie logicielle",
+    "essentiel": "Selon la page du dossier de la Software Freedom Conservancy, mise à jour le 24 novembre 2026, le procès contre Vizio est fixé du 16 au 24 février 2027.",
+    "contexte": "La SFC soutient qu’un acheteur d’un téléviseur peut, en tant que tiers bénéficiaire de la GPL, exiger le code source correspondant des logiciels embarqués.",
+    "impact_avere": "Les fabricants d’équipements embarqués doivent pouvoir fournir le code source correspondant des composants sous GPL qu’ils distribuent.",
+    "impact_potentiel": "Une décision favorable à la SFC pourrait ouvrir aux acheteurs une action directe en exécution de la GPL.",
+    "a_verifier": [
+     "Pouvons-nous fournir le code source correspondant de chaque produit livré ?",
+     "Notre offre écrite de code source est-elle à jour ?"
+    ]
+   }
+  ]
+ },
+ {
+  "k": "h2",
+  "i": [
+   {
+    "t": "Agenda : dates à surveiller"
+   }
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    [
+     {
+      "t": "Date"
+     }
+    ],
+    [
+     {
+      "t": "Échéance"
+     }
+    ],
+    [
+     {
+      "t": "Thème"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "31 décembre 2026"
+     }
+    ],
+    [
+     {
+      "t": "Access Advance : dernier jour pour signer le MCBA aux taux actuels"
+     }
+    ],
+    [
+     {
+      "t": "Licences"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "10 janvier 2027"
+     }
+    ],
+    [
+     {
+      "t": "Fin de la suspension de la règle des affiliés du BIS, sauf nouvelle prolongation"
+     }
+    ],
+    [
+     {
+      "t": "Export États-Unis"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "Janvier 2027"
+     }
+    ],
+    [
+     {
+      "t": "Publication attendue de la norme EN 40000-1-3 sur le traitement des vulnérabilités"
+     }
+    ],
+    [
+     {
+      "t": "CRA"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "26 janvier 2027"
+     }
+    ],
+    [
+     {
+      "t": "OpenSSL : versions correctives de trois failles de faible sévérité"
+     }
+    ],
+    [
+     {
+      "t": "Supply chain"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "31 janvier 2027"
+     }
+    ],
+    [
+     {
+      "t": "Royaume-Uni : rapports annuels 2026 des licences générales à déposer sur SPIRE"
+     }
+    ],
+    [
+     {
+      "t": "Export Royaume-Uni"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "16 au 24 février 2027"
+     }
+    ],
+    [
+     {
+      "t": "Procès de la SFC contre Vizio sur la GPL"
+     }
+    ],
+    [
+     {
+      "t": "Licences"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "1 avril 2027"
+     }
+    ],
+    [
+     {
+      "t": "Royaume-Uni : point sur l’avenir du service de classement CLC"
+     }
+    ],
+    [
+     {
+      "t": "Export Royaume-Uni"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "t": "11 décembre 2027"
+     }
+    ],
+    [
+     {
+      "t": "Application complète du CRA"
+     }
+    ],
+    [
+     {
+      "t": "CRA"
+     }
+    ]
+   ]
+  ],
+  "attrs": [
+   {
+    "themes": [
+     "licences"
+    ]
+   },
+   {
+    "themes": [
+     "export-us"
+    ]
+   },
+   {
+    "themes": [
+     "cra"
+    ]
+   },
+   {
+    "themes": [
+     "chaine"
+    ]
+   },
+   {
+    "themes": [
+     "export-ue"
+    ]
+   },
+   {
+    "themes": [
+     "licences"
+    ]
+   },
+   {
+    "themes": [
+     "export-ue"
+    ]
+   },
+   {
+    "themes": [
+     "cra"
+    ]
+   }
+  ],
+  "sum": [
+   {
+    "titre": "Access Advance : la fin des taux actuels du MCBA",
+    "statut": "Échéance du 31 décembre 2026 fixée par le communiqué du 11 novembre 2026",
+    "fonctions": "Juridique (propriété intellectuelle), achats",
+    "essentiel": "Les licenciés des pools HEVC Advance et VVC Advance qui signent le MCBA au plus tard le 31 décembre 2026 conservent une remise effective allant jusqu’à 50 %. Elle sera de 40 % pour une signature entre le 1er janvier et le 30 juin 2027, puis de 25 %. Les plafonds de redevances ne changent pas.",
+    "contexte": "Le MCBA lie les deux pools de brevets vidéo d’Access Advance.",
+    "impact_avere": "Les fabricants de produits HEVC et VVC non signataires doivent arbitrer avant la fin de l’année.",
+    "impact_potentiel": "Une signature tardive pourrait augmenter le coût par appareil.",
+    "a_verifier": [
+     "Avons-nous chiffré l’écart de redevance ?",
+     "Qui signe pour le groupe ?"
+    ]
+   },
+   {
+    "titre": "Règle des affiliés : l’échéance du 10 janvier",
+    "statut": "Suspension prolongée jusqu’au 10 janvier 2027 par la règle du 9 novembre 2026",
+    "fonctions": "Contrôle des exportations, filtrage des tiers",
+    "essentiel": "Sauf nouvelle prolongation, la règle du BIS qui étend les restrictions des listes aux filiales détenues à 50 % ou plus par des entités inscrites s’appliquera à l’issue de sa suspension, le 10 janvier 2027.",
+    "contexte": "La règle, publiée en septembre 2025, a été suspendue à plusieurs reprises.",
+    "impact_avere": "Le filtrage des tiers doit être prêt à intégrer l’actionnariat des clients.",
+    "impact_potentiel": "Une nouvelle prolongation pourrait être publiée au dernier moment.",
+    "a_verifier": [
+     "Nos outils de filtrage sont-ils prêts ?",
+     "Qui surveille le Federal Register début janvier ?"
+    ]
+   },
+   {
+    "titre": "EN 40000-1-3 : la publication attendue en janvier",
+    "statut": "Publication annoncée pour janvier 2027 par le CEN-CENELEC",
+    "fonctions": "PSIRT, qualité",
+    "essentiel": "Le CEN-CENELEC annonce la publication en janvier du projet final FprEN 40000-1-3, qui traitera les obligations de la partie II de l’annexe I du CRA sur le traitement des vulnérabilités, et dont la citation au Journal officiel est envisagée.",
+    "contexte": "EN 40000-1-1 et EN 40000-1-2 ont paru en novembre 2026.",
+    "impact_avere": "Les PSIRT peuvent préparer la comparaison de leur processus avec la norme.",
+    "impact_potentiel": "La citation au Journal officiel pourrait suivre de quelques mois la publication.",
+    "a_verifier": [
+     "Qui achètera la norme dès sa parution ?",
+     "Notre processus a-t-il déjà été comparé au projet ?"
+    ]
+   },
+   {
+    "titre": "OpenSSL : les correctifs du 26 janvier",
+    "statut": "Failles annoncées le 22 décembre 2026 ; versions correctives prévues le 26 janvier 2027",
+    "fonctions": "PSIRT, ingénierie logicielle",
+    "essentiel": "Le projet OpenSSL a publié le 22 décembre 2026 les correctifs de trois failles de faible sévérité, dont un épuisement de mémoire qui ne touche que les points de terminaison DTLS. Les versions qui contiendront ces correctifs sont prévues pour le 26 janvier 2027.",
+    "contexte": "Le projet regroupe les correctifs des failles de faible sévérité dans ses versions programmées.",
+    "impact_avere": "Les produits qui embarquent OpenSSL peuvent planifier la mise à jour.",
+    "impact_potentiel": "Les produits qui utilisent DTLS pourraient devoir avancer cette mise à jour.",
+    "a_verifier": [
+     "Nos produits utilisent-ils DTLS ?",
+     "Quelle branche d’OpenSSL embarquons-nous ?"
+    ]
+   },
+   {
+    "titre": "Royaume-Uni : les rapports annuels des OGEL",
+    "statut": "Échéance du 31 janvier 2027 rappelée par l’avis aux exportateurs 2026/28",
+    "fonctions": "Contrôle des exportations, filiales britanniques",
+    "essentiel": "L’avis aux exportateurs 2026/28 rappelle que les rapports annuels des licences générales concernées restent dus pour 2026, à déposer sur SPIRE au plus tard le 31 janvier 2027.",
+    "contexte": "Les 43 OGEL ont été republiées le 18 décembre 2026 dans un format standardisé.",
+    "impact_avere": "Les filiales britanniques qui ont exporté sous OGEL en 2026 doivent déposer leur rapport.",
+    "impact_potentiel": "Un rapport manquant pourrait être relevé lors d’un contrôle de conformité.",
+    "a_verifier": [
+     "Quelles OGEL avons-nous utilisées en 2026 ?",
+     "Qui dépose les rapports sur SPIRE ?"
+    ]
+   },
+   {
+    "titre": "SFC contre Vizio : les dates du procès",
+    "statut": "Procès prévu du 16 au 24 février 2027",
+    "fonctions": "Juridique (licences)",
+    "essentiel": "La page du dossier de la Software Freedom Conservancy fixe le procès contre Vizio du 16 au 24 février 2027.",
+    "contexte": "L’association plaide que l’acheteur d’un produit est tiers bénéficiaire de la GPL.",
+    "impact_avere": "Les fabricants doivent être en mesure de fournir le code source correspondant des logiciels sous GPL qu’ils distribuent.",
+    "impact_potentiel": "Une décision favorable pourrait multiplier les demandes de code source.",
+    "a_verifier": [
+     "Nos offres de code source sont-elles à jour ?",
+     "Qui répond aux demandes de code source ?"
+    ]
+   },
+   {
+    "titre": "Royaume-Uni : l’avenir du service CLC",
+    "statut": "Échéance fixée par l’avis aux exportateurs 2026/29 du 22 décembre 2026",
+    "fonctions": "Contrôle des exportations",
+    "essentiel": "L’Export Control Joint Unit publiera au plus tard le 1er avril 2027 un point sur l’avenir de son service de classement, suspendu depuis octobre 2026, après avoir traité d’ici la fin de mars les demandes déjà déposées.",
+    "contexte": "Les exportateurs classent eux-mêmes leurs biens, logiciels et technologies pendant la pause.",
+    "impact_avere": "Les classements faits pendant la pause restent sous la responsabilité de l’exportateur.",
+    "impact_potentiel": "Un nouveau service pourrait remplacer le dispositif actuel.",
+    "a_verifier": [
+     "Qui suivra l’annonce de l’ECJU ?",
+     "Nos classements internes seront-ils à revoir ?"
+    ]
+   },
+   {
+    "titre": "CRA : l’application complète",
+    "statut": "Application le 11 décembre 2027",
+    "fonctions": "Ingénierie produit, qualité, juridique",
+    "essentiel": "Le 11 décembre 2027, les principales obligations du CRA s’appliqueront, dont les exigences essentielles de cybersécurité, la documentation technique et le marquage CE ; les produits soumis à un tiers devront avoir été évalués par un organisme notifié.",
+    "contexte": "Les obligations de déclaration s’appliquent depuis le 11 septembre 2026.",
+    "impact_avere": "Les produits mis sur le marché à partir de cette date doivent être conformes.",
+    "impact_potentiel": "Une pénurie d’organismes notifiés pourrait retarder des mises sur le marché.",
+    "a_verifier": [
+     "Notre feuille de route CRA est-elle à jour ?",
+     "Nos produits importants sont-ils identifiés ?"
+    ]
+   }
+  ],
+  "detail": [
+   "La remise effective, jusqu’à 50 %, passera à 40 % au premier semestre 2027.",
+   "Les restrictions viseraient alors les filiales détenues à 50 % ou plus par des entités inscrites.",
+   "Seule norme européenne qui traitera les obligations de traitement des vulnérabilités du CRA ; citation au Journal officiel envisagée.",
+   "Un épuisement de mémoire ne touche que les points de terminaison DTLS.",
+   "Les rapports annuels des OGEL concernées restent dus pour 2026, malgré la republication des licences.",
+   "Action d’une association qui revendique, pour l’acheteur d’un téléviseur, le code source des logiciels sous GPL.",
+   "Un nouveau service d’aide au classement est en préparation.",
+   "Exigences essentielles, documentation technique et marquage CE pour tous les produits comportant des éléments numériques."
+  ]
+ }
+]

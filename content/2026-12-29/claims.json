@@ -1,0 +1,3435 @@
+[
+ {
+  "affirmation": "Chapô : la loi Résilience est promulguée",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "loi promulguée loi relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité (n° 2026-1234 du 23 décembre 2026)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô : la loi confie à l'ANSSI le contrôle des organismes notifiés du CRA (art. 29, 7°, articles 39, 41, 47 et 49)",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "7° Aux articles 39, 41, 47 et 49 du règlement (UE) 2024/2847 du Parlement européen et du Conseil du 23 octobre 2024",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "« contrôle des organismes notifiés » : formulation résumée ; la loi habilite les agents de l'ANSSI à rechercher et constater les manquements à ces articles, qui portent sur les organismes notifiés.",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô : porte dérobée découverte dans un utilitaire de Debian (anacron)",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "During an audit of Debian packages, we discovered a backdoor in anacron",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô : le Congrès américain adopte une réforme du contrôle des exportations (vote final de la Chambre)",
+  "url": "https://clerk.house.gov/evs/2026/roll382",
+  "extrait": "question: on motion to suspend the rules and pass bill title: export controls modernization act",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Vérifié pour le chapô seulement (puce hors périmètre, bloc 17).",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô : Qt réserve ses documents CRA aux licences commerciales",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "it can be used by any holder of a commercial license as a basis for evidence of due diligence for qt 6.12",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Vérifié pour le chapô seulement (puce hors périmètre, bloc 23).",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô À la une : loi publiée au JO du 24 décembre",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "parue au jo n° 300 du 24 décembre 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô À la une : la loi transpose NIS2",
+  "url": "https://www.senat.fr/leg/exposes-des-motifs/pjl24-033-expose.html",
+  "extrait": "Le titre II, « Cybersécurité », a principalement pour objet de transposer la directive (UE) 2022/2555 (dite directive NIS2)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Exposé des motifs du projet de loi.",
+  "ref": ""
+ },
+ {
+  "affirmation": "Loi n° 2026-1234 du 23 décembre 2026, publiée au JO le lendemain (JO n° 300 du 24 décembre)",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "loi n° 2026-1234 du 23 décembre 2026 parue au jo n°300 du 24 décembre 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Habilitation des agents de l'ANSSI à constater les manquements (article 29)",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "Les agents et les personnels spécialement désignés et assermentés de l'autorité nationale de sécurité des systèmes d'information et des services de l'Etat désignés par elle sont habilités à rechercher et à constater les manquements",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Articles du CRA visés : 39, 41, 47 et 49",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "7° Aux articles 39, 41, 47 et 49 du règlement (UE) 2024/2847",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Article 39 du CRA : exigences applicables aux organismes notifiés",
+  "url": "https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Article_39.html",
+  "extrait": "Article 39 - Requirements relating to notified bodies",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Article 41 du CRA : sous-traitance et filiales des organismes notifiés",
+  "url": "https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Article_41.html",
+  "extrait": "Article 41 - Subsidiaries of and subcontracting by notified bodies",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Article 47 du CRA : obligations opérationnelles des organismes notifiés",
+  "url": "https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Article_47.html",
+  "extrait": "Article 47 - Operational obligations of notified bodies",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Article 49 du CRA : obligation d'information des organismes notifiés",
+  "url": "https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Article_49.html",
+  "extrait": "Article 49 - Information obligation on notified bodies",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Adoptée définitivement par le Sénat le 15 décembre 2026",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "texte n° 45 (2026-2027) adopté définitivement par le sénat le 15 décembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Promulguée le 23 décembre (promulgation)",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+  "extrait": "loi - promulgation 23 décembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Titre II transpose NIS2",
+  "url": "https://www.senat.fr/leg/exposes-des-motifs/pjl24-033-expose.html",
+  "extrait": "a principalement pour objet de transposer la directive (UE) 2022/2555 (dite directive NIS2)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Secteur de la fabrication de certains biens, équipements et produits parmi les secteurs critiques",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "5° De la fabrication de certains biens, équipements et produits",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Sous-secteurs et types d'entités fixés par décret en Conseil d'État (papier)",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "III. - Un décret en Conseil d'Etat précise les modalités d'application du présent article. Il détermine les sous-secteurs et les types d'entités relevant des secteurs mentionnés aux I et II.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Amende jusqu'à dix millions d'euros ou 2 % du CA annuel mondial (entités essentielles)",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "ne peut excéder dix millions d'euros ou 2 % du chiffre d'affaires annuel mondial, hors taxes, de l'exercice précédent de l'entreprise à laquelle la personne concernée appartient",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Montant pour entités importantes : sept millions ou 1,4 %",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "ne peut excéder sept millions d'euros ou 1,4 % du chiffre d'affaires annuel mondial total, hors taxes, de l'exercice précédent de l'entreprise à laquelle la personne concernée appartient",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Titre Ier en vigueur à une date fixée par décret en Conseil d'État, au plus tard un an après la promulgation",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "Le présent titre entre en vigueur à une date fixée par décret en Conseil d'Etat, et au plus tard un an après la promulgation de la présente loi.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Titre Ier : activités d'importance vitale",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "Titre IER : RÉSILIENCE DES ACTIVITÉS D'IMPORTANCE VITALE",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Le Premier ministre peut désigner un autre organisme que l'ANSSI pour certaines entités du domaine de la défense",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "Le Premier ministre peut désigner un organisme autre que l'autorité nationale de sécurité des systèmes d'information mentionnée au premier alinéa du présent article pour exercer à l'égard de certaines entités, en raison de leur activité dans le domaine de la défense",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Enregistrement des entités selon des modalités fixées par décret",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "les informations à transmettre, leurs modalités de communication et les délais dans lesquels les modifications doivent être transmises sont définis par un décret en Conseil d'Etat",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "La loi parle d'informations communiquées à l'ANSSI qui établit la liste des entités (art. 14) ; « s'enregistrer » est une formulation résumée acceptable.",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "Application complète du CRA en 2027 (papier)",
+  "url": "https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Article_71.html",
+  "extrait": "This Regulation shall apply from 11 December 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, loi Résilience : la loi n° "
+ },
+ {
+  "affirmation": "FAQ de la Commission du 11 décembre 2026",
+  "url": "https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act",
+  "extrait": "publication 11 december 2026 the commission has published a supporting document to facilitate the implementation of the cyber resilience act",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "L'absence d'organisme notifié ne dispense pas de l'évaluation par un tiers",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "The absence of a notified body with the required scope or capacity does not create an exemption from that requirement",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext.",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "FAQ appelée à être mise à jour",
+  "url": "https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act",
+  "extrait": "the commission services intend to regularly update this faq document",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "FAQ sans valeur juridique contraignante",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "The expressed views are not authoritative and cannot prejudge any future actions the European Commission may take",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext.",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Pas de repli sur le contrôle interne au seul motif du manque de capacité",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "the CRA does not provide a fallback to internal control solely because notified-body capacity is unavailable",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext.",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Seuls les organismes établis selon le droit national d'un État membre peuvent devenir organismes notifiés",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "Only CABs established under the national law of EU Member States are eligible to become a CRA notified body",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext.",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Aucune procédure accélérée",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "There are no fast-track procedures established in the CRA",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext.",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Analyse d'écart de l'ENISA : organismes notifiés RED, organismes de certification EUCC, ITSEF",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "ENISA has carried out a gap analysis to identify the difference in terms of requirements between the CRA notified bodies and the following entities",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext. La liste (RED, organismes de certification EUCC, ITSEF) suit immédiatement.",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Article 35 : s'efforcer de disposer au 11 décembre 2026 d'un nombre suffisant d'organismes notifiés",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "Article 35(2) of the CRA requires Member States to ‘strive to ensure, by 11 December 2026 that there is a sufficient number of notified bodies in the Union",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext. La page de copie de l'article 35 est jugée trop courte par le contrôle (« page vide »).",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Fiche de mise en œuvre mise à jour le 14 décembre, jalon du 11 décembre 2026 sans bilan",
+  "url": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
+  "extrait": "11 december 2026 notification of sufficient conformity assessment bodies across member states",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "La date de mise à jour figure en pied de page : « last update 14 december 2026 ».",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Fiche mise à jour le 14 décembre",
+  "url": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
+  "extrait": "last update 14 december 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Produits importants de classe II : procédure avec organisme notifié (impact)",
+  "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+  "extrait": "For important products Class II listed in Annex III, conformity must be demonstrated through",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le document est un PDF servi sans type PDF : le contrôle automatique lit des octets compressés et déclarera l’extrait absent ; extrait copié de pdftotext.",
+  "ref": "CRA, organismes notifiés : selon une FAQ"
+ },
+ {
+  "affirmation": "Application complète du CRA le 11 décembre 2027",
+  "url": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
+  "extrait": "11 december 2027 full application of the cyber resilience act",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Application complète du CRA : exigences "
+ },
+ {
+  "affirmation": "Application complète du CRA le 11 décembre 2027",
+  "url": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
+  "extrait": "11 december 2027 full application of the cyber resilience act",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "La fiche citée ne mentionne que l'« application complète » ; elle ne cite ni les exigences essentielles, ni la documentation technique, ni le marquage CE. Corriger : « le CRA s'applique pleinement le 11 décembre 2027 » ou citer l'article 71 du règlement / la page cra-summary (« its main provisions will start applying from 11 december 2027 »). Texte corrigé après vérification.",
+  "ref": "Application complète du CRA : exigences "
+ },
+ {
+  "affirmation": "Synthèse : la fiche situe au 11 décembre 2027 l’application complète du CRA",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+  "extrait": "its main provisions will start applying from 11 december 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "La fiche de mise en œuvre (IMPL) ne dit que « full application » et ne cite ni exigences essentielles ni marquage CE ; la page « summary » de la Commission parle des « main provisions ». Reformuler : « La Commission situe au 11 décembre 2027 l'application complète du CRA » sans attribuer à la fiche la mention des exigences essentielles et du marquage CE. Texte corrigé après vérification.",
+  "ref": "Application complète du CRA : exigences "
+ },
+ {
+  "affirmation": "Obligations de déclaration depuis le 11 septembre 2026 ; organismes notifiés depuis le 11 juin 2026",
+  "url": "https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Article_71.html",
+  "extrait": "However, Article 14 shall apply from 11 September 2026 and Chapter IV (Articles 35 to 51) shall apply from 11 June 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Application complète du CRA : exigences "
+ },
+ {
+  "affirmation": "Normes harmonisées encore en préparation (impact potentiel)",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation",
+  "extrait": "on 10 november 2026, the standardisation request was amended to extend the deadline for the delivery of all vertical standards and some horizontal standards by 3 months",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Application complète du CRA : exigences "
+ },
+ {
+  "affirmation": "Chapô SBOM : Ecma normalise PURL et VERS, sans CycloneDX 2.0",
+  "url": "https://ecma-international.org/news/ecma-international-approves-new-standards-13/",
+  "extrait": "ecma-427 2nd edition – package-url (purl) specification ecma-435 1st edition – vibroacoustic disturbance measurement with the hdd surrogate ecma-436 1st edition – version range specifier (vers) specification",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô SBOM : SLSA abandonne ses outils de provenance pour GitHub Actions",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "the slsa project is deprecating slsa-github-generator and slsa-verifier",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Assemblée générale d'Ecma réunie le 8 décembre 2026 (132e, à Genève)",
+  "url": "https://ecma-international.org/news/ecma-international-approves-new-standards-13/",
+  "extrait": "the 132nd general assembly held in geneva on 8 december 2026 approved the following documents",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "PURL (ECMA-427 2e éd.) et VERS (ECMA-436 1re éd.) approuvés ; CycloneDX absent de la liste",
+  "url": "https://ecma-international.org/news/ecma-international-approves-new-standards-13/",
+  "extrait": "ecma-427 2nd edition – package-url (purl) specification",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "ECMA-424 (CycloneDX) n'apparaît pas dans la liste des documents approuvés.",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "ECMA-436 1re édition : VERS",
+  "url": "https://ecma-international.org/news/ecma-international-approves-new-standards-13/",
+  "extrait": "ecma-436 1st edition – version range specifier (vers) specification",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "ECMA-424 reste CycloneDX 1.7 (2e édition, décembre 2025)",
+  "url": "https://ecma-international.org/publications-and-standards/standards/ecma-424/",
+  "extrait": "ecma-424 cyclonedx bill of materials specification 2nd edition, december 2025 this standard defines the cyclonedx v1.7 bill of materials specification",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "PURL identifie les paquets dans les SBOM et les bases de vulnérabilités",
+  "url": "https://ecma-international.org/publications-and-standards/standards/ecma-427/",
+  "extrait": "identifying software packages in software bills of materials, vulnerability databases, vulnerability advisories",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Papier : « nomenclatures, bases de vulnérabilités, outils d'analyse » ; la page cite SBOM, bases de vulnérabilités, avis, divulgations, rapports d'exploitabilité et gestion des dépendances, pas les « outils d'analyse ». Remplacer « outils d'analyse » par « avis de vulnérabilité ».",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "PURL à l'étude à l'ISO/IEC (DIS 27056)",
+  "url": "https://ecma-international.org/publications-and-standards/standards/ecma-427/",
+  "extrait": "iso/iec number dis 27056",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "ECMA-436 ne couvre que les versions linéaires, qui ne forment pas d'arbre",
+  "url": "https://ecma-international.org/publications-and-standards/standards/ecma-436/",
+  "extrait": "this edition of ecma-436 supports linear versioning where the software versions do not branch to form a tree of versions",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "CycloneDX annonçait le 5 août 2026 une 2.0 à l'automne et une ratification Ecma en décembre",
+  "url": "https://cyclonedx.org/news/",
+  "extrait": "05 august 2026 threat models, risk, controls, system blueprints, and materials provenance become exchangeable data in cyclonedx 2.0. release is expected in fall 2026, with ecma ratification in december",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Mise à jour, CycloneDX 2.0 : réunie le 8"
+ },
+ {
+  "affirmation": "Billet de l'OpenSSF du 9 décembre 2026",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "by openssf december 9, 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SLSA : selon un billet de l’OpenSSF du 9"
+ },
+ {
+  "affirmation": "Le projet abandonne (déprécie) slsa-github-generator et slsa-verifier",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "The SLSA project is deprecating slsa-github-generator and slsa-verifier",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SLSA : selon un billet de l’OpenSSF du 9"
+ },
+ {
+  "affirmation": "La provenance déjà produite reste valide ; les workflows fonctionnent jusqu'au retrait d'une brique par GitHub",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "nothing breaks today. provenance generated by the old tools stays valid and the reusable workflows keep running until github retires something under them",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SLSA : selon un billet de l’OpenSSF du 9"
+ },
+ {
+  "affirmation": "Le nouveau vérificateur lit tout ce que l'ancien générateur a produit",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "switch to the new verifier . it reads everything the old generator ever produced",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SLSA : selon un billet de l’OpenSSF du 9"
+ },
+ {
+  "affirmation": "Mention « no longer actively maintained » depuis août 2026",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "both repositories have carried a \"no longer actively maintained\" notice since august 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SLSA : selon un billet de l’OpenSSF du 9"
+ },
+ {
+  "affirmation": "Le nouvel attesteur lit les artefacts depuis des binaires, artefacts de workflow, fichiers de version et SBOM",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "the attester generates build provenance and vsas, signs with sigstore or keys, and in github actions can watch a workflow run and attest the artifacts it produced. artifacts can be read as subjects from binaries, workflow artifacts, release assets and sboms",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Inexact : c'est l'attesteur (outil de production d'attestations), non le vérificateur, qui lit les artefacts depuis des binaires, artefacts de workflow, fichiers de version et SBOM. Papier : remplacer « Le nouveau vérificateur lit les artefacts… » par « Le nouvel attesteur lit les artefacts… » ; synthèse : rattacher la phrase à l'attesteur. Texte corrigé après vérification.",
+  "ref": "SLSA : selon un billet de l’OpenSSF du 9"
+ },
+ {
+  "affirmation": "slsa-github-generator produisait des attestations de provenance dans GitHub Actions",
+  "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+  "extrait": "slsa-github-generator started in 2022 as the reference way to get slsa build level 3 provenance on github actions",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "SLSA : selon un billet de l’OpenSSF du 9"
+ },
+ {
+  "affirmation": "FprEN 40000-1-3 publié en janvier, citation au JOUE envisagée",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/",
+  "extrait": "fpren 40000-1-3 will be published in january and is foreseen for citation in the official journal of the european union",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Propos de Ben Kokx, animateur du groupe de rédaction, dans un entretien publié par le CEN-CENELEC le 16 décembre 2026.",
+  "ref": "EN 40000-1-3 : selon le CEN-CENELEC, ce "
+ },
+ {
+  "affirmation": "Seule norme européenne sur la partie II de l'annexe I (traitement des vulnérabilités)",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/",
+  "extrait": "it is the only european standard that will address the cra, annex i, part ii obligations about vulnerability handling",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "EN 40000-1-3 : selon le CEN-CENELEC, ce "
+ },
+ {
+  "affirmation": "Contenu de la partie II de l'annexe I (identification des composants, correction…)",
+  "url": "https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Annex_1.html",
+  "extrait": "identify and document vulnerabilities and components contained in the product",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "EN 40000-1-3 : selon le CEN-CENELEC, ce "
+ },
+ {
+  "affirmation": "EN 40000-1-1 (terminologie) et EN 40000-1-2 (principes de cybersécurité et gestion des risques) parues en novembre 2026",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/",
+  "extrait": "with the publication of two new european standards: en 40000-1-1 on cybersecurity terminology and en 40000-1-2 on cybersecurity principles, product risk management and lifecycle activities",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Date confirmée (annonce du 19 novembre 2026), mais EN 40000-1-2 porte sur les « principes de cybersécurité, la gestion des risques produit et les activités du cycle de vie », non sur des « principes de cyber-résilience ». Corriger en « EN 40000-1-2 (principes de cybersécurité et gestion des risques) ». Texte corrigé après vérification.",
+  "ref": "EN 40000-1-3 : selon le CEN-CENELEC, ce "
+ },
+ {
+  "affirmation": "Le 10 novembre, la Commission a repoussé de trois mois le délai des normes verticales et de certaines horizontales",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation",
+  "extrait": "on 10 november 2026, the standardisation request was amended to extend the deadline for the delivery of all vertical standards and some horizontal standards by 3 months",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "EN 40000-1-3 : selon le CEN-CENELEC, ce "
+ },
+ {
+  "affirmation": "Présomption de conformité possible une fois citée au JO",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/",
+  "extrait": "we have high expectations that the european commission will grant it to provide a presumption of conformity",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "EN 40000-1-3 : selon le CEN-CENELEC, ce "
+ },
+ {
+  "affirmation": "Impact : la citation au Journal officiel est envisagée, sans être acquise",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/",
+  "extrait": "fpren 40000-1-3 will be published in january and is foreseen for citation in the official journal of the european union",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "La source ne dit pas que le projet final servira de référence aux évaluations ; affirmation non sourcée présentée comme avérée. Reformuler : « …au projet final, que la Commission pourrait retenir comme référence ». Texte corrigé après vérification.",
+  "ref": "EN 40000-1-3 : selon le CEN-CENELEC, ce "
+ },
+ {
+  "affirmation": "Depuis le 3 décembre 2026, l'ENISA est racine de premier niveau, aux côtés de la CISA et de MITRE",
+  "url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+  "extrait": "press release 3 dec 2026 the european union agency for cybersecurity (enisa) joins cisa and mitre as top-level root (tl-root) in the common vulnerabilities and exposures (cve) program",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : depuis le 3 décem"
+ },
+ {
+  "affirmation": "Cyberwatch, 16e CNA française, sous la racine ENISA (annonce du 8 décembre)",
+  "url": "https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/news.json",
+  "extrait": "cyberwatch is the 16th cna from france.\" }, { \"contentnewstype\": \"paragraph\", \"content\": \"cyberwatch's root is the enisa top-level root",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : depuis le 3 décem"
+ },
+ {
+  "affirmation": "Cyberwatch devenu CNA le 8 décembre 2026",
+  "url": "https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/news.json",
+  "extrait": "\"title\": \"cyberwatch added as cve numbering authority (cna)\", \"urlkeywords\": \"cyberwatch added as cna\", \"date\": \"2026-12-08\"",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : depuis le 3 décem"
+ },
+ {
+  "affirmation": "Politique ADP publiée le 15 décembre",
+  "url": "https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/news.json",
+  "extrait": "\"title\": \"cve program introduces new adp policy and application form\", \"urlkeywords\": \"adp policy and application form\", \"date\": \"2026-12-15\"",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : depuis le 3 décem"
+ },
+ {
+  "affirmation": "Les CNA attribuent les identifiants CVE aux failles de leur périmètre",
+  "url": "https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/news.json",
+  "extrait": "cnas are organizations from around the world that are authorized to assign cve identifiers (cve ids) and publish cve records for vulnerabilities affecting products within their distinct, agreed-upon scope",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "ENISA, programme CVE : depuis le 3 décem"
+ },
+ {
+  "affirmation": "Chapô Outils : cdxgen protège les noms de paquets internes",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "You can now tell cdxgen which names are yours, with --internal-package-prefix",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô Outils : OSV-Scanner unifie sa sortie CycloneDX",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/CHANGELOG.md",
+  "extrait": "Add the `cyclonedx-1` output format (backed by `osv-scalibr`, currently CycloneDX 1.7)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô Outils : Grype corrige un défaut qui masquait des vulnérabilités",
+  "url": "https://github.com/anchore/grype/releases/tag/v0.124.0",
+  "extrait": "--scope all-layers silently suppresses active runtime CVEs as distro-fixed across dpkg version transitions",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": ""
+ },
+ {
+  "affirmation": "cdxgen 13.12.0 publiée le 24 décembre 2026",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "released this 24 Dec",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. L'année n'est pas affichée dans le bloc de version.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "Protection des noms internes contre la confusion de dépendances",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "four new audit rules point out projects that are open to dependency confusion",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "--internal-registry-only limite les gestionnaires de paquets au miroir interne",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "--internal-registry-only lets package managers reach that mirror and nothing else",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "13.11.0 du 20 décembre, quatre avis de sécurité corrigés",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.11.0",
+  "extrait": "Four advisories are fixed in this release",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Date affichée : « released this 20 Dec ». La puce cite la page de liste des versions ; l'extrait a été lu sur la page de la version 13.11.0.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "--egress-report recense les connexions sortantes",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "--egress-report lists the hosts that were contacted",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "CBOM enrichi des paramètres TLS, utile pour la cryptographie post-quantique",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "If you are preparing for post-quantum cryptography, the CBOM finds far more of what your code and servers use",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Les notes parlent des serveurs n'offrant que l'échange de clés classique ou d'anciennes versions de TLS ; « paramètres TLS » est un résumé large.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "Sous Linux, l'ancien outil de trace pouvait enregistrer les requêtes HTTPS d'autres processus",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "On Linux, earlier versions could record HTTPS requests made by other processes on the same machine",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "Version de spécification par défaut : CycloneDX 1.7",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.12.0",
+  "extrait": "The default spec version stays 1.7",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "13.11.0 : exécution de code par un projet Python non fiable",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.11.0",
+  "extrait": "affected operators who scan untrusted Python projects in secure mode with --install-deps",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "13.11.0 : binaires et images 13.6.0 à 13.10.1 embarquent un Node.js vulnérable",
+  "url": "https://github.com/CycloneDX/cdxgen/releases/tag/v13.11.0",
+  "extrait": "the standalone binaries and container images from 13.6.0 to 13.10.1 bundle an affected runtime",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "Réseau : analyse sur un système de fichiers reconstitué localement",
+  "url": "https://raw.githubusercontent.com/cdxgen/cdxgen/master/README.md",
+  "extrait": "For offline or staged scans, point cdxgen at a locally reconstructed root filesystem directory",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "Réseau : résolution des licences par les registres publics",
+  "url": "https://raw.githubusercontent.com/cdxgen/cdxgen/master/README.md",
+  "extrait": "cdxgen can automatically query public registries such as maven, npm, or nuget to resolve the package licenses",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "Licence Apache-2.0 (cdxgen)",
+  "url": "https://raw.githubusercontent.com/cdxgen/cdxgen/master/README.md",
+  "extrait": "Permission to modify and redistribute is granted under the terms of the Apache 2.0 license",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "Dépôt sous l'organisation cdxgen",
+  "url": "https://github.com/cdxgen/cdxgen",
+  "extrait": "cdxgen/cdxgen",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. La page de version CycloneDX/cdxgen s'affiche sous cdxgen/cdxgen (fil d'Ariane).",
+  "ref": "cdxgen 13.12.0 : publiée le 24 décembre "
+ },
+ {
+  "affirmation": "OSV-Scanner 2.8.0 publiée le 17 décembre, 2.8.1 le 22 décembre",
+  "url": "https://github.com/google/osv-scanner/releases",
+  "extrait": "17 Dec",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Dates lues : v2.8.1 « 22 Dec », v2.8.0 « 17 Dec » (sans année).",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "Format cyclonedx-1 (CycloneDX 1.7) ; formats versionnés dépréciés",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/CHANGELOG.md",
+  "extrait": "Add the `cyclonedx-1` output format (backed by `osv-scalibr`, currently CycloneDX 1.7) and deprecate `cyclonedx-1-4`, `cyclonedx-1-5`, `cyclonedx-1-6`, and `cyclonedx-1-7`",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "Sorties SPDX et CycloneDX reproductibles",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/CHANGELOG.md",
+  "extrait": "Make SPDX and CycloneDX outputs reproducible",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "--offline désactive l'analyse d'appels Go et Rust",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/CHANGELOG.md",
+  "extrait": "Disable Go and Rust call analysis when running in `--offline` mode so offline scans do not attempt network requests",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "2.8.1 : plantage au démarrage sur Mac Apple M5",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/CHANGELOG.md",
+  "extrait": "Fix startup `SIGSEGV` crash on Apple M5 series Macs",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "2.8.1 : normalisation MSBuild hors ligne, faux positifs NuGet",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/CHANGELOG.md",
+  "extrait": "versions and skip versionless packages in offline matching to avoid NuGet false positives",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "Rapports HTML sans polices ni feuilles de style externes",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/CHANGELOG.md",
+  "extrait": "Inline Material icons and remove unused external fonts and stylesheets in HTML reports",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "Réseau : base OSV téléchargeable à la main, répertoire OSV_SCANNER_LOCAL_DB_CACHE_DIRECTORY",
+  "url": "https://google.github.io/osv-scanner/usage/offline-mode/",
+  "extrait": "the location of which is determined through the use of the osv_scanner_local_db_cache_directory environment variable",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "Réseau : téléchargement manuel de la base",
+  "url": "https://google.github.io/osv-scanner/usage/offline-mode/",
+  "extrait": "the database can be downloaded manually or by using the --download-offline-databases flag",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "Licence Apache-2.0 (OSV-Scanner)",
+  "url": "https://raw.githubusercontent.com/google/osv-scanner/main/LICENSE",
+  "extrait": "Apache License",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "OSV-Scanner 2.8.0 et 2.8.1 : publiée le "
+ },
+ {
+  "affirmation": "Grype 0.124.0 publiée le 17 décembre",
+  "url": "https://github.com/anchore/grype/releases/tag/v0.124.0",
+  "extrait": "17 Dec",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Puce : « Grype 0.124.0 et Syft 1.58.0 : publiées les 16 et 17 décembre » suggère Grype le 16 ; c'est l'inverse (Syft le 16, Grype le 17). Statut de la synthèse correct. Proposer « publiées les 17 et 16 décembre » ou « Syft le 16, Grype le 17 ».",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Syft 1.58.0 publiée le 16 décembre",
+  "url": "https://github.com/anchore/syft/releases/tag/v1.58.0",
+  "extrait": "16 Dec",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Défaut --scope all-layers masquant des vulnérabilités actives (paquets Debian)",
+  "url": "https://github.com/anchore/grype/releases/tag/v0.124.0",
+  "extrait": "--scope all-layers silently suppresses active runtime CVEs as distro-fixed across dpkg version transitions",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Syft : repérage des noyaux arm64",
+  "url": "https://github.com/anchore/syft/releases/tag/v1.58.0",
+  "extrait": "linux-kernel-cataloger emits no package for arm64 kernel images",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Grype prend en compte l'architecture des paquets",
+  "url": "https://github.com/anchore/grype/releases/tag/v0.124.0",
+  "extrait": "first-class architecture awareness",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Trois vulnérabilités de dépendances corrigées, dont une haute (Grype)",
+  "url": "https://github.com/anchore/grype/releases/tag/v0.124.0",
+  "extrait": "3 vulnerabilities remediated",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Liste : GHSA-8r27-mm5g-38ww (High), deux « Unknown ».",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Trois vulnérabilités de dépendances corrigées, dont une haute (Syft)",
+  "url": "https://github.com/anchore/syft/releases/tag/v1.58.0",
+  "extrait": "3 vulnerabilities remediated",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Au lancement, Grype vérifie la base locale et cherche une mise à jour en ligne",
+  "url": "https://oss.anchore.com/docs/guides/vulnerability/database/",
+  "extrait": "when grype is launched, it checks for an existing vulnerability database, and looks for an updated one online",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Base de vulnérabilités fournie sans frais",
+  "url": "https://oss.anchore.com/docs/guides/vulnerability/database/",
+  "extrait": "anchore collates vulnerability data from common feeds, and publishes that data online, at no cost to users",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Licence Apache-2.0 (Grype)",
+  "url": "https://raw.githubusercontent.com/anchore/grype/main/README.md",
+  "extrait": "is released under the Apache-2.0 License",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Licence Apache-2.0 (Syft)",
+  "url": "https://raw.githubusercontent.com/anchore/syft/main/README.md",
+  "extrait": "Apache-2.0",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Grype 0.124.0 et Syft 1.58.0 : publiées "
+ },
+ {
+  "affirmation": "Branche 4 en fin de vie, sans mises à jour ni correctifs de sécurité",
+  "url": "https://raw.githubusercontent.com/DependencyTrack/dependency-track/main/README.md",
+  "extrait": "v4 reached end-of-life in December 2026, and no longer receives updates, including security fixes",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Fin de vie déclarée le 10 décembre 2026 (modification du README)",
+  "url": "https://github.com/DependencyTrack/dependency-track/commit/e8c3d8c648e40a6003685f96b07b6728bef0d706",
+  "extrait": "Officially declare v4 EOL",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Commit e8c3d8c du 10 décembre 2026 (git log).",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Faille OpenID Connect corrigée en 5.2.3 (et 4.14.8)",
+  "url": "https://github.com/DependencyTrack/dependency-track/security/advisories/GHSA-58v4-33qg-wxj8",
+  "extrait": "OpenID Connect login accepts access tokens issued to other clients",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Sévérité haute, CVSS 8,1, sans CVE",
+  "url": "https://github.com/DependencyTrack/dependency-track/security/advisories/GHSA-58v4-33qg-wxj8",
+  "extrait": "No known CVE",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Sévérité High, score 8.1 lus sur la page.",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Versions 5.0.0 à 5.2.2 et antérieures à 4.14.8 touchées ; avis publié le 9 décembre",
+  "url": "https://github.com/DependencyTrack/dependency-track/security/advisories/GHSA-58v4-33qg-wxj8",
+  "extrait": "5.2.3",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Plages lues : apiserver >= 5.0.0, < 5.2.3 ; dependency-track < 4.14.8.",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "4.14.8 publiée le 9 décembre, corrige une faille haute de l'OIDC",
+  "url": "https://github.com/DependencyTrack/dependency-track/releases/tag/4.14.8",
+  "extrait": "This release fixes a high severity vulnerability in the OIDC integration",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Date affichée « 09 Dec » ; 5.2.3 étiquetée le 9 décembre 2026 (git). « Dernière de la branche 4 » : déduction (fin de vie, aucune étiquette 4.x postérieure), non écrite sur la page.",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Projet de l'OWASP",
+  "url": "https://raw.githubusercontent.com/DependencyTrack/dependency-track/main/README.md",
+  "extrait": "OWASP Dependency-Track",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Licence Apache-2.0 (Dependency-Track)",
+  "url": "https://raw.githubusercontent.com/DependencyTrack/dependency-track/main/LICENSE.txt",
+  "extrait": "Apache License",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Réseau : guide hors ligne en cours de rédaction ; chaque intégration publique à remplacer",
+  "url": "https://dependencytrack.github.io/docs/next/guides/administration/running-air-gapped/",
+  "extrait": "every integration that normally reaches a public endpoint needs an alternative",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Réseau : guide incomplet (work in progress) ; miroirs internes NVD/OSV",
+  "url": "https://dependencytrack.github.io/docs/next/guides/administration/running-air-gapped/",
+  "extrait": "this guide is a work in progress",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Dependency-Track : depuis le 10 décembre"
+ },
+ {
+  "affirmation": "Trivy 0.77.0 annoncée le 1er décembre 2026",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "Trivy v0.77.0 is now available",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur. Date affichée : 1er décembre 2026.",
+  "ref": "Trivy 0.77.0 : depuis le 1er décembre 20"
+ },
+ {
+  "affirmation": "Contrôle expérimental des certificats et clés faibles",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "Cryptographic asset scanning is still experimental",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Trivy 0.77.0 : depuis le 1er décembre 20"
+ },
+ {
+  "affirmation": "Lecture des magasins PKCS#12 et JKS",
+  "url": "https://github.com/aquasecurity/trivy/discussions/11808",
+  "extrait": "Trivy now reads certificates and private keys from PKCS#12 and JKS keystores",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page GitHub illisible depuis la session (403 du proxy) ; texte lu via WebFetch, à relire par le contrôle côté serveur.",
+  "ref": "Trivy 0.77.0 : depuis le 1er décembre 20"
+ },
+ {
+  "affirmation": "Réseau : bases téléchargées et importées manuellement (air-gapped)",
+  "url": "https://trivy.dev/latest/docs/advanced/self-hosting/",
+  "extrait": "these are the trivy db files, copy them over to the air-gapped environment",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Trivy 0.77.0 : depuis le 1er décembre 20"
+ },
+ {
+  "affirmation": "Licence Apache-2.0 (Trivy)",
+  "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/README.md",
+  "extrait": "license: apache-2.0",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Trivy 0.77.0 : depuis le 1er décembre 20"
+ },
+ {
+  "affirmation": "Chapô : NimBLE permet un appairage sans code",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô : wolfSSL corrige des contournements d'authentification sans CVE",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "client certificate authentication bypasses and out-of-bounds writes fixed without CVE",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Chapô : Ansible Galaxy fermé après un incident",
+  "url": "https://forum.ansible.com/raw/47041",
+  "extrait": "the ansible community leadership is aware of a security incident related to ansible community galaxy",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": ""
+ },
+ {
+  "affirmation": "Message de Google sur oss-security (archivé au 24 décembre 2026)",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "Charlie Schaezlein on behalf of Google Security",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "En-tête : « Wed, 23 Dec 2026 23:59:00 -0800 » (24 décembre en UTC), archivé au 24/12.",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Versions 2.3-46 à 2.3-53 contiennent une porte dérobée (audit des paquets Debian)",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Charge exécutée en root",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Introduite sous couvert d'un correctif d'un bogue signalé par l'auteur même",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "a bug reported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Fichier de 4 Ko dans /tmp",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4KB",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Tâche masquée dans les journaux",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "A change elsewhere in main.c hides this job when printing log messages",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Commande tirée du fichier exécutée en root",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "a \"mailer command\" is created using the contents of this tmp file as the command",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Contenu de la charge inconnu",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "The specific payload is unknown",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Référence CVE-2026-159651 suivie par Debian ; correctif 2.3-53.1",
+  "url": "https://security-tracker.debian.org/tracker/CVE-2026-159651",
+  "extrait": "anacron 2.3-46 through 2.3-53",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le suivi Debian indique aussi « 2.3-53.1 is a fixed version ».",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Porte dérobée depuis décembre 2025",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "backdoor in upstream anacron since Dec 2025",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Debian prévenue le 23 décembre 2026",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "We shared this information with security@...ian.org on December 23, 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "anacron : tâches planifiées des systèmes qui ne fonctionnent pas en continu",
+  "url": "https://manpages.debian.org/unstable/anacron/anacron.8.en.html",
+  "extrait": "it does not assume that the machine is running continuously",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "anacron : selon un message du 24 décembr"
+ },
+ {
+  "affirmation": "Failles publiées par la fondation Apache le 21 décembre 2026",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "Date: Mon, 21 Dec 2026 20:34:26 +0000",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Les messages oss-security de l'ASF (NimBLE et Mynewt) sont datés du lundi 21 décembre 2026 (20 h 30 et 20 h 34 UTC), seulement archivés au 22 ; le site Mynewt annonce les versions correctives le 21 décembre. Corriger « le 22 décembre » en « le 21 décembre » (puce, statut et attrs date 2026-12-22 → 2026-12-21). Texte corrigé après vérification.",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Versions correctives publiées le 21 décembre (site Mynewt)",
+  "url": "https://mynewt.apache.org/",
+  "extrait": "apache mynewt 1.16.0, apache nimble 1.11.0 released (december 21, 2026)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Appairage sans connaître le code, liaison marquée authentifiée",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "resulting in a bond flagged as authenticated (MITM protected) with keys known to the attacker",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Écrasement de la liaison d'un appareil de confiance",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "overwrite the stored bond of another, trusted device",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "CVE-2026-125417, sévérité Important, NimBLE jusqu'à 1.10.0",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "CVE-2026-125417: Apache NimBLE: Authentication bypass and bond",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "« Severity: important » ; « Apache NimBLE through 1.10.0 ».",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "L'hôte acceptait la confirmation du pair avant d'envoyer la sienne (appairage legacy par code ou OOB)",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "When initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Lien présenté comme chiffré alors qu'il ne l'était pas",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "A peer could also make the application treat a link as encrypted while it was not",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Appairage legacy activé par défaut",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "Legacy pairing is enabled by default",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Correctif : NimBLE 1.11.0",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "Users are recommended to upgrade to version 1.11.0, which fixes the issue",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Mynewt : validation d'entrée dans la gestion des équipements, corruption de mémoire ; correctif 1.16.0",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/2",
+  "extrait": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le message cite « memory corruption » et « upgrade to version 1.16.0 ».",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Mynewt corrigé en 1.16.0",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/2",
+  "extrait": "Users are recommended to upgrade to version 1.16.0, which fixes the issue",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "NimBLE est la pile BLE du projet Mynewt",
+  "url": "https://raw.githubusercontent.com/apache/mynewt-nimble/master/README.md",
+  "extrait": "It is part of [Apache Mynewt project](https://github.com/apache/mynewt-core)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "NimBLE reprise par d'autres plateformes",
+  "url": "https://raw.githubusercontent.com/apache/mynewt-nimble/master/README.md",
+  "extrait": "Several other projects provide support for using NimBLE either by [NPL port]",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Mynewt, système d'exploitation temps réel",
+  "url": "https://raw.githubusercontent.com/apache/mynewt-core/master/README.md",
+  "extrait": "Apache Mynewt is an open-source operating system for tiny embedded devices",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le README décrit aussi le noyau comme « the core of the RTOS ».",
+  "ref": "Apache NimBLE et Mynewt : le 22 décembre"
+ },
+ {
+  "affirmation": "Message publié sur oss-security le 24 décembre 2026",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "Date: Thu, 24 Dec 2026 21:47:42 -0800",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Daté du 24 décembre (heure du Pacifique), archivé au 25 décembre (UTC). Acceptable.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "La 5.9.6 achève la correction de trois contournements (deux corrigés dès la 5.9.4)",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "Everything described in 1.1 and 1.2 is fixed in v5.9.6",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Imprécis : seul le contournement (A) est corrigé en 5.9.6 ; (B) et (C) le sont dès la 5.9.4 (« Fixed in: v5.9.4 »). La synthèse le dit correctement. Proposer : « cette version achève la correction de trois contournements… (deux corrigés dès la 5.9.4) ». Texte corrigé après vérification.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "Notés 9,1 sur 10 par l’auteur du message",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "CVSS 3.1 scores are the ones I proposed to wolfSSL",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Les trois scores de 9,1 sont ceux que l'auteur du message a proposés à wolfSSL, pas des scores officiels. Préciser « notés 9,1 sur 10 par l'auteur du signalement » (puce et synthèse). Texte corrigé après vérification.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "L'éditeur ne déclarera pas de CVE",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "\"We do not retroactively issue CVEs once fixes are public.\" (#23141)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "Versions touchées de 3.11.0 à 5.9.4 selon les cas ; corrigées en 5.9.4 et 5.9.6",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "Affected: v3.11.0 to v5.9.2",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "(A) v4.2.0 à v5.9.4, corrigé en 5.9.6 ; (B) v3.11.0 à v5.9.2 et (C) v5.2.0 à v5.9.2, corrigés en 5.9.4.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "Certificat d'autorité envoyé par un client accepté après échec de vérification",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "A CA certificate sent by a client stays trusted",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "Écriture d'un octet hors limites dans le déchiffrement RSA",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "wc_RsaPrivateDecrypt() writes one byte past the output buffer",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "IV AES-GCM remplacé par des zéros, corrigé",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "AES-GCM: module-generated IV is replaced by zeros",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "Deux défauts possibles dans des modules wolfCrypt validés FIPS 140-3",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "Possible FIPS 140-3 non-conformance in validated wolfCrypt modules",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "wolfSSL, bibliothèque TLS pour l'embarqué, version validée FIPS",
+  "url": "https://raw.githubusercontent.com/wolfSSL/wolfssl/master/README.md",
+  "extrait": "targeted for embedded, RTOS, and resource-constrained environments",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "wolfSSL 5.9.6 : selon un message publié "
+ },
+ {
+  "affirmation": "Galaxy hors ligne depuis le 26 décembre 2026",
+  "url": "https://forum.ansible.com/posts/142639/revisions/2.json",
+  "extrait": "is currently down for maintenance. updates will be made to this post.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Révision 2 du message, créée le 26 décembre 2026 à 16 h 27 UTC.",
+  "ref": "Ansible Galaxy : depuis le 26 décembre 2"
+ },
+ {
+  "affirmation": "Incident de sécurité ; identifiants renouvelés, sessions invalidées",
+  "url": "https://forum.ansible.com/raw/47041",
+  "extrait": "containment measures (including taking the site offline, credential rotation and invalidation of all galaxy sessions)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Ansible Galaxy : depuis le 26 décembre 2"
+ },
+ {
+  "affirmation": "Synthèse : le 28 décembre, les responsables ont indiqué avoir connaissance d’un incident de sécurité",
+  "url": "https://forum.ansible.com/posts/142639/revisions/3.json",
+  "extrait": "\"created_at\":\"2026-12-28T14:20:04.435Z\"",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le message du 26 décembre annonçait seulement une maintenance ; la mention de l'incident de sécurité et des mesures de confinement a été ajoutée le 28 décembre à 14 h 20 UTC (révision 3, « Updated 14:20 UTC 2026-12-28 »). Corriger : « Le 28 décembre 2026, les responsables… ». La puce (« depuis le 26 décembre… hors ligne ; la communauté fait état d'un incident ») reste exacte. Texte corrigé après vérification.",
+  "ref": "Ansible Galaxy : depuis le 26 décembre 2"
+ },
+ {
+  "affirmation": "Le site restera hors ligne pendant l'enquête",
+  "url": "https://forum.ansible.com/raw/47041",
+  "extrait": "the site will remain offline during the investigation",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Ansible Galaxy : depuis le 26 décembre 2"
+ },
+ {
+  "affirmation": "Le 27 décembre, aucune date de retour",
+  "url": "https://forum.ansible.com/raw/47041",
+  "extrait": "this is still been worked on, no eta yet",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Ansible Galaxy : depuis le 26 décembre 2"
+ },
+ {
+  "affirmation": "Galaxy, registre communautaire de collections",
+  "url": "https://forum.ansible.com/raw/47041",
+  "extrait": "ansible community galaxy, a free community site for ansible automations",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Ansible Galaxy : depuis le 26 décembre 2"
+ },
+ {
+  "affirmation": "Exploit public, faille du module TLS, root pour utilisateur local, divulguée le 16 décembre",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+  "extrait": "allows any unprivileged user to escalate privileges to root by overwriting the page cache of any file they can only read",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, « Dirty Wrap » : depuis le "
+ },
+ {
+  "affirmation": "Exploit disponible publiquement",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+  "extrait": "The exploit is available here",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, « Dirty Wrap » : depuis le "
+ },
+ {
+  "affirmation": "Introduite en 4.20 (décembre 2018)",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+  "extrait": "Introduced in v4.20 (2018-12-23)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, « Dirty Wrap » : depuis le "
+ },
+ {
+  "affirmation": "Noyaux stables corrigés",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+  "extrait": "The fix is available in stable releases 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, « Dirty Wrap » : depuis le "
+ },
+ {
+  "affirmation": "RHEL 8.10 (noyau 4.18) touché par rétroportage",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+  "extrait": "RHEL 8.10, for example, ships a 4.18 kernel that has the vulnerable code backported, and the exploit works on it",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, « Dirty Wrap » : depuis le "
+ },
+ {
+  "affirmation": "Exploit déterministe à partir de 6.5",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+  "extrait": "The exploit is deterministic on mainline v6.5 and later",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, « Dirty Wrap » : depuis le "
+ },
+ {
+  "affirmation": "Contournement : empêcher le chargement du module tls",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+  "extrait": "Until a fixed kernel is installed, prevent the vulnerable module from loading",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "Noyau Linux, « Dirty Wrap » : depuis le "
+ },
+ {
+  "affirmation": "Avis VDE-2026-169 inchangé depuis le 30 novembre 2026",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "vde-2026-169 last update 11/30/2026 11:00 published at 11/30/2026 11:00",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : la version 4.24.0.0, q"
+ },
+ {
+  "affirmation": "Version 4.24.0.0 prévue en décembre 2026 pour les variantes Linux",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "update the following products to version 4.24.0.0. the release of this version is planned in december 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : la version 4.24.0.0, q"
+ },
+ {
+  "affirmation": "Exécution de code à distance sans authentification",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "allow an unauthenticated remote attacker to execute arbitrary code by sending specially crafted online service requests",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : la version 4.24.0.0, q"
+ },
+ {
+  "affirmation": "Variantes Windows corrigées en 3.5.22.50",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "update the following products to version 3.5.22.50. * codesys control rte (sl) * codesys control rte (for beckhoff cx) sl * codesys control win (sl)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : la version 4.24.0.0, q"
+ },
+ {
+  "affirmation": "Mesures d'atténuation de l'avis",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169",
+  "extrait": "restrict network access to the codesys online protocol services using firewalls and network segmentation",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "",
+  "ref": "CODESYS Control : la version 4.24.0.0, q"
+ },
+ {
+  "affirmation": "Chapô : le Congrès américain adopte une réforme qui alourdit les sanctions du contrôle des exportations",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "raise the maximum civil penalty under ECRA from $300,000 (adjusted for inflation to $374,474 in 2026) to $1.2 million or four times the transaction value, whichever is greater",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Le Congrès américain adopte une réforme "
+ },
+ {
+  "affirmation": "Chapô : le Royaume-Uni prolonge la pause de son service de classement",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "the Export Control Joint Unit (ECJU) is continuing the temporary pause on accepting new CLC requests",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Le Congrès américain adopte une réforme "
+ },
+ {
+  "affirmation": "Chapô : l’UE inscrit 19 entités dans son 22e paquet",
+  "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/eu-adopts-22nd-russia-sanctions-package-and-related-belarus-sanctions",
+  "extrait": "The Council has also added 19 entities established in Russia and third countries to Annex IV",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Inexact : les 19 entités sont établies en Russie ET dans des pays tiers (entrées 1005 et 1006 en Russie ; 17 en pays tiers selon Mayer Brown). Corriger : « 19 entités, dont 17 de pays tiers » ou « 19 entités, en Russie et dans des pays tiers ». Texte corrigé après vérification.",
+  "ref": "Le Congrès américain adopte une réforme "
+ },
+ {
+  "affirmation": "Chapô / synthèse : 17 seulement des 19 entités sont établies dans des pays tiers",
+  "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/eu-adopts-22nd-package-against-russia-and-parallel-sanctions-on-belarus",
+  "extrait": "including 17 in India, Serbia, Thailand, Türkiye, and the United Arab Emirates",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Confirme que le titre de synthèse « 19 entités de pays tiers ajoutées » et le chapô sont inexacts (Mayer Brown compte 22 entités en incluant le régime Bélarus ; le règlement 2026/2846 seul en ajoute 19 à l’annexe IV : entrées 988 à 1006).",
+  "ref": "Le Congrès américain adopte une réforme "
+ },
+ {
+  "affirmation": "Adopté par le Sénat le 20 décembre 2026 puis par la Chambre le 21 décembre",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "The Senate passed the Act on Dec. 20, 2026, and the House unanimously passed the Act on Dec. 21, 2026.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Vote de la Chambre : 331 voix contre 0",
+  "url": "https://clerk.house.gov/evs/2026/roll382",
+  "extrait": "---- YEAS 331 ---",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Feuille de vote : 331 oui, aucune voix contre (colonne Nays vide), 101 non-votants.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Amende civile maximale portée à 1,2 million de dollars ou quatre fois la valeur de l’opération (de 300 000 dollars, le plus élevé des deux)",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "raise the maximum civil penalty under ECRA from $300,000 (adjusted for inflation to $374,474 in 2026) to $1.2 million or four times the transaction value, whichever is greater",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Statut : S. 6088 adopté par le Congrès",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "S. 6088 passed the Senate on Dec. 20, 2026, and the Act passed the House unanimously on Dec. 21, 2026.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "En attente de signature présidentielle au 23 décembre selon Greenberg Traurig",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "The Act now goes to the president for signature (as of the date of this alert, the president has not yet signed it into law).",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Alerte datée « December 23, 2026 ».",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Le texte modifie l’Export Control Reform Act de 2018",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "The Export Controls Modernization Act of 2026 (the Act) amends the Export Control Reform Act of 2018 (ECRA)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Vise d’abord les puces d’IA mais touche tous les exportateurs",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "While the Act focuses on the AI and semiconductor industries, it would also change the ECRA’s statute of limitations and maximum penalties.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Nouvelles amendes applicables aux infractions commises après la promulgation",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "The higher penalties would apply to violations committed on or after enactment.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "« on or after enactment » : à partir de la promulgation (nuance mineure).",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Délai de prescription de dix ans à compter de l’infraction",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "the Act would set a 10-year statute of limitations, running from the date of a violation",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Le BIS devrait statuer sur les demandes de licence en 90 jours",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "BIS should decide license applications within 90 days.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Au moins 30 agents du contrôle des exportations postés à l’étranger",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "station at least 30 export control officers at U.S. diplomatic and consular posts abroad",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Le BIS devrait soumettre à licence l’accès à distance, par Internet ou par un service cloud, à certaines puces",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "requiring a license for remote access (for example, through the internet or a cloud service) to covered or restricted chips by persons located or headquartered in a country of concern",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Confirmé ; la licence vise l’accès par des personnes situées ou dont le siège est dans un pays préoccupant (précision omise).",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Adopté par la Chambre selon la procédure de suspension des règles (majorité des deux tiers)",
+  "url": "https://clerk.house.gov/evs/2026/roll382",
+  "extrait": "S 6088 2/3 YEA-AND-NAY 21-Dec-2026 4:33 PM QUESTION: On Motion to Suspend the Rules and Pass",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Les dossiers d’exportation devraient être conservés en vue d’un délai de prescription de dix ans",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "Exporters should consider revisiting their recordkeeping (including how long records are retained)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Recommandation du cabinet ; l’« impact avéré » est conditionnel à la promulgation (formulé comme tel).",
+  "ref": "États-Unis, Export Controls Modernizatio"
+ },
+ {
+  "affirmation": "Avis aux exportateurs 2026/29 du 22 décembre 2026",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "Notice to Exporters 2026/29: temporary pause of the Control List Classification (CLC) service Updated 22 December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Le service de classement reste suspendu",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "the Export Control Joint Unit (ECJU) is continuing the temporary pause on accepting new CLC requests",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Un point sur son avenir est promis au plus tard le 1er avril 2027",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "ECJU will publish a further update on the future of the CLC service by 1 April 2027",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "L’avis 2026/29 remplace l’avis 2026/22 du 12 octobre 2026",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "This notice replaces Notice to Exporters 2026/22, dated 12 October 2026, which has been withdrawn from publication.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Pause destinée à réserver les ressources aux demandes de licence et à réduire les délais de décision",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "To ensure resources are prioritised on processing export licence applications and to reduce delays in decisions",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Examen des demandes déjà déposées achevé d’ici la fin de mars 2027",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "ECJU expects to complete the assessment of all outstanding CLC requests by the end of March 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Nouveau service en préparation pour aider à déterminer si biens, logiciels ou technologies sont contrôlés",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "a new service designed to help exporters determine whether their goods, software or technology are subject to strategic export controls",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Les exportateurs restent responsables du classement",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "exporters remain responsible for determining whether their goods, software or technology are controlled",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Le service donnait un « avis officiel » sur le contrôle d’un article avant une demande de licence",
+  "url": "https://www.gov.uk/guidance/beginners-guide-to-export-controls",
+  "extrait": "You should note that these are both advisory services only and not licensing.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Confirmé quant au fond, mais le service n’était que consultatif (« advisory services only ») : préférer « un avis consultatif » à « un avis officiel ».",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "En cas de doute, dépôt d’une demande de licence",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "they should submit an export licence application through LITE or SPIRE",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Royaume-Uni, classement : selon l’avis a"
+ },
+ {
+  "affirmation": "Le 17 décembre 2026, le Conseil de l’UE a adopté le 22e paquet",
+  "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/eu-adopts-22nd-russia-sanctions-package-and-related-belarus-sanctions",
+  "extrait": "On December 17, 2026, the Council of the European Union (the “Council”) adopted its 22nd package of sanctions against Russia",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "Règlement (UE) 2026/2846 du 17 décembre 2026 modifiant le règlement (UE) n° 833/2014",
+  "url": "https://www.squirepattonboggs.com/insights/publications/further-eu-sanctions-against-russia/",
+  "extrait": "Council Regulation (EU) 2026/2846 of 17 December 2026 amending Regulation (EU) No 833/2014",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "19 entités ajoutées, établies notamment en Inde, aux EAU, en Serbie, en Turquie et en Thaïlande",
+  "url": "https://www.squirepattonboggs.com/insights/publications/further-eu-sanctions-against-russia/",
+  "extrait": "The export-control measures add 19 companies in Russia, Turkey, Serbia, the United Arab Emirates, India and Thailand to Annex IV to Regulation 833/2014",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Confirmé (« notamment » couvre les deux entités russes).",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "Titre : 19 entités ajoutées, dont 17 de pays tiers",
+  "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/eu-adopts-22nd-package-against-russia-and-parallel-sanctions-on-belarus",
+  "extrait": "17 in India, Serbia, Thailand, Türkiye, and the United Arab Emirates",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Inexact : deux des 19 entités (entrées 1005 et 1006) sont russes. Proposer « 19 entités ajoutées, dont 17 de pays tiers ». Texte corrigé après vérification.",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "Entrées 988 à 1006 de l’annexe IV (dont des entités russes)",
+  "url": "https://www.boe.es/doue/2026/2846/L00001-00073.pdf",
+  "extrait": "Public Joint Stock Company “Magnitogorsk Metallurgicheskiy",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "JO (version ES, PDF reproduit par le BOE) : entrées 988 (P.K.T. Mungmee, Thaïlande) à 1006 (Aspectriym, Moscou) ; 1005 Magnitogorsk (Russie). PDF : non lisible par check_claims ; EUR-Lex illisible (défi anti-robot).",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "Les entités de l’annexe IV font l’objet de restrictions renforcées pour les biens à double usage et les technologies avancées",
+  "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/eu-adopts-22nd-package-against-russia-and-parallel-sanctions-on-belarus",
+  "extrait": "enhanced export-related restrictions on dual-use and advanced technology items (Article 2b and Annex IV of Regulation 833/2014",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "L’annexe VII s’enrichit de capteurs de pression",
+  "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/eu-adopts-22nd-russia-sanctions-package-and-related-belarus-sanctions",
+  "extrait": "Annex VII (Article 2a, advanced-technology items) has been expanded to cover additional goods, including capacitors and pressure sensors used in unmanned aerial vehicles (UAVs)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "Selon Mayer Brown, sanctions sectorielles valables jusqu’au 19 décembre 2029, réexamen annuel",
+  "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/eu-adopts-22nd-package-against-russia-and-parallel-sanctions-on-belarus",
+  "extrait": "sectoral sanctions against Russia are now valid until December 19, 2029, subject to review at least every 12 months.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "Règlement en vigueur le lendemain de sa publication",
+  "url": "https://www.squirepattonboggs.com/insights/publications/further-eu-sanctions-against-russia/",
+  "extrait": "The acts appeared in the Official Journal on the day of their adoption. Most measures apply from 18 December 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Russie, 22e paquet : le 17 décembre 2026"
+ },
+ {
+  "affirmation": "47 entités inscrites",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "by adding 47 entities to the Entity List",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Dont Novagate Cloud à Paris",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "Honor[eacute], 75001, Paris, France",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Inscriptions applicables depuis le 18 décembre 2026",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "This rule is effective December 18, 2026.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Les envois en cours doivent être achevés le 19 janvier 2027",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "provided the export, reexport, or transfer (in-country) is completed no later than January 19, 2027.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Règle publiée au Federal Register le 22 décembre",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "December 22, 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Inexact : la règle a été déposée le 18 décembre et publiée au Federal Register le 22 décembre (Vol. 91, n° 244). Corriger : « publiée au Federal Register le 22 décembre ». Texte corrigé après vérification.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Pays des 47 entités (Brésil, Chine, France, Indonésie, Japon, Malaisie, Pakistan, Singapour, Corée du Sud, Taïwan, Thaïlande, EAU)",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Novagate Cloud (France) visée pour tous les articles soumis à l’EAR avec présomption de refus",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "These entities are added with a license requirement for all items subject to the EAR and licenses will be reviewed under a presumption of denial.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Détournement de produits de calcul avancé vers des utilisations ou utilisateurs préoccupants",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "the diversion of advanced computing commodities to end uses or end users of concern",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Règle du produit direct étranger applicable à une partie des entités",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "are therefore being added with a footnote 4 designation",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Le BIS avait inscrit sept entités par une règle publiée le 25 novembre 2026",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+  "extrait": "by adding 7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Publiée le 25 novembre 2026 (applicable dès le 23 novembre).",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Les produits étrangers dépassant la part de minimis de contenu américain restent soumis à l’EAR",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "from current de minimis thresholds of 25% or 10%",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Principe général de l’EAR (§ 734.4), rappelé par Greenberg Traurig ; eCFR inaccessible (anti-robot).",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Y compris pour des prestations de cloud",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+  "extrait": "including the provision of a significant volume of compute to remote end users of concern",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Entity List : 47 entités, dont Novagate "
+ },
+ {
+  "affirmation": "Suspension jusqu’au 10 janvier 2027 (règle publiée le 9 novembre 2026)",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "This final rule extends the suspension through January 10, 2027.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Règle des affiliés du BIS : sa suspensio"
+ },
+ {
+  "affirmation": "Règle publiée le 9 novembre 2026",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "Federal Register Volume 91, Number 215 (Monday, November 9, 2026)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Règle des affiliés du BIS : sa suspensio"
+ },
+ {
+  "affirmation": "Filiales détenues à 50 % ou plus par des entités inscrites",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2025-09-30/html/2025-19001.htm",
+  "extrait": "at least 50 percent owned by one or more entities on the Entity List",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Règle des affiliés du BIS : sa suspensio"
+ },
+ {
+  "affirmation": "Règle publiée fin septembre 2025",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "published at 90 FR 47201, on September 30, 2025",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "La même page indique aussi par erreur « September 20, 2025 » dans le contexte ; la date de 90 FR 47201 est le 30 septembre 2025.",
+  "ref": "Règle des affiliés du BIS : sa suspensio"
+ },
+ {
+  "affirmation": "Aucune nouvelle prolongation publiée au 28 décembre",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "are further stayed until January 10, 2027",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Vérifié par l’API govinfo : aucun document du BIS sur la règle des affiliés dans les Federal Register des 21, 22, 23 et 28 décembre (pas d’édition indexée les 24 et 26).",
+  "ref": "Règle des affiliés du BIS : sa suspensio"
+ },
+ {
+  "affirmation": "Suspension de la phase 2 décidée le 13 juillet 2026",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "On 13 July 2026 the US Department of War (DoW) announced the immediate suspension of Phase II",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Annoncée le 13 juillet ; le mémorandum est daté du 10 juillet 2026 selon Wolf Theiss (le 13 selon Serabrynn).",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "NIST SP 800-171 et DFARS 252.204-7012 restent applicables",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "DFARS 252.204-7012 continues to apply as the baseline contractual obligation to safeguard covered defence information and NIST SP 800-171 Rev. 2 remains the applicable control framework",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "La phase 2 devait imposer des évaluations par tiers",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "Phase II would have made assessment by a certified third-party assessment organisation (C3PAO) a condition of award",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Sans date de reprise publiée",
+  "url": "https://serabrynn.com/resources/cmmc-phase-2-suspension-class-deviation-revision-3/",
+  "extrait": "No. CMMC is suspended at Phase 2, not repealed.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Aucune date de reprise dans les pages lues (affirmation négative).",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Le CMMC porte sur les informations non classifiées contrôlées",
+  "url": "https://www.wolftheiss.com/insights/cmmc-phase-ii-suspended-what-changes-and-what-does-not-for-european-suppliers-to-the-us-defence-industrial-base/",
+  "extrait": "for most contracts involving Controlled Unclassified Information (CUI)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "CMMC : la suspension de la phase 2, déci"
+ },
+ {
+  "affirmation": "Contrôle en vigueur depuis le 29 décembre 2026",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "本公告自2026年12月29日起正式实施",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Chine, robots à pattes : depuis le 29 dé"
+ },
+ {
+  "affirmation": "Annonce n° 63 de 2026 du ministère du Commerce et des douanes",
+  "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+  "extrait": "商务部 海关总署公告2026年第63号",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Chine, robots à pattes : depuis le 29 dé"
+ },
+ {
+  "affirmation": "Articulations intégrées visées",
+  "url": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+  "extrait": "专门设计用于2B905.a项所管制物项的“一体化关节”",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Chine, robots à pattes : depuis le 29 dé"
+ },
+ {
+  "affirmation": "Logiciels visés : systèmes d’exploitation de robots, simulation virtuelle, plateformes cloud-périphérie-terminal, collecte de données et entraînement de modèles",
+  "url": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+  "extrait": "2D905.专门设计用于所有类型的腿式机器人的以下软件：   a.机器人操作系统；   b.虚拟仿真系统；   c.云-边-端协同平台；   d.数据采集与模型训练系统。",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Confirmé ; nuance : les logiciels visés sont ceux conçus pour TOUS les types de robots à pattes (« 所有类型 »), pas seulement pour les robots contrôlés (puce : « conçus pour eux »).",
+  "ref": "Chine, robots à pattes : depuis le 29 dé"
+ },
+ {
+  "affirmation": "L’exportation exige une licence",
+  "url": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+  "extrait": "向国务院商务主管部门申请许可",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Chine, robots à pattes : depuis le 29 dé"
+ },
+ {
+  "affirmation": "Chapô : le délai entre un correctif et son exploitation tombe à quelques heures",
+  "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+  "extrait": "Par ailleurs, le délai entre publication de correctif et tentatives d’exploitation des",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "La note constate le délai de « quelques heures » mais l’introduit par « Par ailleurs », sans l’attribuer explicitement à l’IA ; l’attribution à l’IA vient de l’ENISA (exploits générés à partir des correctifs). Proposer : « constatent que le délai entre un correctif et son exploitation tombe à quelques heures ». Source PDF. Texte corrigé après vérification.",
+  "ref": "Les autorités françaises constatent que "
+ },
+ {
+  "affirmation": "Chapô : la Commission finance cinq premiers projets d’acquisition conjointe au titre d’EDIP",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "The European Commission allocates €61.2 million to support the first five projects under the Common Procurement Action (CPA) pillar of the European Defence Industry Programme (EDIP).",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Les autorités françaises constatent que "
+ },
+ {
+  "affirmation": "Note du C4 du 21 décembre 2026 (CERTFR-2026-CTI-011)",
+  "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "extrait": "Date de la première version 21 décembre 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Tentatives d’exploitation observées treize heures et demie après la publication du correctif",
+  "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+  "extrait": "été publié le 8 décembre 2026 à 19h, des tentatives ont été observées par le C4 dès",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "19 h le 8 → 8 h 30 le 9 décembre = 13 h 30 (calcul). Source PDF : illisible pour check_claims, aucune page HTML ne reprend ces heures.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "L’ENISA relève le 18 décembre que l’IA produit des exploits à partir des correctifs",
+  "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+  "extrait": "News Item 18 Dec 2026 ENISA, the EU CSIRTs Network and Europol note the continued evolution",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "L’IA sert à découvrir des vulnérabilités à grande échelle et à produire des exploits à partir des correctifs",
+  "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+  "extrait": "AI has been used for vulnerability discovery at scale, but also for generating working exploits from published patches.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Note du C4 sur les environnements agentiques offensifs",
+  "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "extrait": "Menace associée aux environnements agentiques offensifs et recommandations",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Correctif publié le 8 décembre 2026 à 19 h, tentatives dès 8 h 30 le 9 décembre",
+  "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+  "extrait": "8h30 le 9 décembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Source PDF (illisible pour check_claims).",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Tout système vulnérable exposé sur Internet peut être rapidement compromis",
+  "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "extrait": "Tout système vulnérable exposé sur Internet peut ainsi être rapidement compromis par des acteurs malveillants.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Recommandation : accélérer la réaction face aux vulnérabilités critiques",
+  "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+  "extrait": "Accélérer la réaction face aux vulnérabilités critiques",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Source PDF.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Réduire la surface d’attaque, équipements industriels et interfaces d’administration compris",
+  "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+  "extrait": "toute exposition sur Internet non indispensable (équipements industriels,",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Source PDF.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Le C4 rassemble l’ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI",
+  "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "extrait": "Le C4 rassemble l’ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Déclaration commune ENISA, réseau des CSIRT, Europol du 18 décembre 2026",
+  "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+  "extrait": "ENISA, the EU CSIRTs Network and Europol note the continued evolution of the cybersecurity threat landscape",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "L’ENISA a ouvert à la consultation un projet d’avis technique sur la défense contre les menaces fondées sur l’IA",
+  "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+  "extrait": "ENISA has published a draft technical advisory on how to defend against AI powered threats, which is currently under public consultation.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce"
+ },
+ {
+  "affirmation": "Le 21 décembre 2026, 61,2 millions d’euros à cinq premiers projets",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "The European Commission allocates €61.2 million to support the first five projects under the Common Procurement Action (CPA) pillar",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "EDIP, acquisition conjointe : le 21 déce"
+ },
+ {
+  "affirmation": "Date : 21 décembre 2026",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "News article 21 December 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "EDIP, acquisition conjointe : le 21 déce"
+ },
+ {
+  "affirmation": "Projets présentés par 16 États membres et la Norvège",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "5 proposals submitted by a total of 16 Member States and Norway, and one international organisation (OCCAR)",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Confirmé ; la source mentionne aussi l’OCCAR.",
+  "ref": "EDIP, acquisition conjointe : le 21 déce"
+ },
+ {
+  "affirmation": "Achat en commun de systèmes anti-drones et de munitions, missiles et autres armes explosives",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "The call targeted the common procurement of counter-drone systems, and ammunition, missiles and other explosive weapons.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "EDIP, acquisition conjointe : le 21 déce"
+ },
+ {
+  "affirmation": "Premier financement de l’action d’acquisition conjointe d’EDIP",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "The first call for proposals under EDIP CPA closed on 13 October 2026.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "EDIP, acquisition conjointe : le 21 déce"
+ },
+ {
+  "affirmation": "EDIP soutient aussi le renforcement des capacités de production",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "it also supports the adaptation, modernisation and development of the European defence industrial base",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Formulation voisine dans la source (adaptation et développement de la base industrielle).",
+  "ref": "EDIP, acquisition conjointe : le 21 déce"
+ },
+ {
+  "affirmation": "Premier financement de l’action d’acquisition conjointe d’EDIP",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "The European Commission allocates €61.2 million to support the first five projects",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Le lien de complémentarité avec SAFE n’apparaît dans aucune des pages lues (EDIP, SAFE) ; la source rattache EDIP CPA à EDIRPA. À sourcer ou à retirer (contexte et papier {{3|…}}). Texte corrigé après vérification.",
+  "ref": "EDIP, acquisition conjointe : le 21 déce"
+ },
+ {
+  "affirmation": "Échéance de transposition du 9 décembre 2026",
+  "url": "https://www.senat.fr/leg/etudes-impact/pjl26-192-ei/pjl26-192-ei.html",
+  "extrait": "doit être transposée au plus tard le 9 décembre 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "La France n’a pas transposé à l’échéance (seul le dépôt du projet de loi)",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Procédure accélérée engagée par le Gouvernement le 25 novembre 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Le dossier ne montre que le dépôt du 25 novembre (première lecture non engagée).",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "Article 25 : habilitation à transposer par ordonnance dans les neuf mois suivant la promulgation",
+  "url": "https://www.senat.fr/leg/pjl26-192.html",
+  "extrait": "le Gouvernement est habilité à prendre par voie d’ordonnance, dans un délai de neuf mois à compter de la promulgation de la présente loi",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "Projet de loi n° 192 déposé au Sénat le 25 novembre 2026",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Texte n° 192 (2026-2027) de M. Roland LESCURE, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, déposé au Sénat le 25 novembre 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "Dossier du Sénat : seul le dépôt du projet de loi n° 192 affiché au 29 décembre",
+  "url": "https://www.senat.fr/dossier-legislatif/pjl26-192.html",
+  "extrait": "Dépôt au Sénat",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "La page indique désormais une mise à jour au 28 décembre 2026 (toujours sans examen). Actualiser : « mis à jour le 28 décembre, n’affiche que le dépôt ». Texte corrigé après vérification.",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "Sur EUR-Lex, la France n’a notifié aucune mesure",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+  "extrait": "France transposition deadline(s): 0 number of measures: 0",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Page EUR-Lex lue une fois par le moteur de contrôle (accès ensuite bloqué par un défi anti-robot, lecture intermittente).",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "Le Danemark a publié sa loi le 8 décembre",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+  "extrait": "official publication: lovtidende a ; number: 1202 ; publication date: 2026-12-08",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Mesure danoise publiée au Lovtidende A n° 1202 le 8 décembre 2026. Le décompte « dix États » n’a pas pu être recompté intégralement (accès intermittent) ; Allemagne, Italie, Pays-Bas, Suède, Croatie, Danemark vus avec au moins une mesure.",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "EUR-Lex avertit que cette base est en cours de mise à jour",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+  "extrait": "the national transposition measures are being updated. during this period, search results from this collection may be unreliable.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "La directive étend la responsabilité du fait des produits défectueux aux logiciels",
+  "url": "https://buse.de/en/blog-en/commercial-en/what-will-change-with-the-new-eu-product-liability-directive-eu-2024-2853/",
+  "extrait": "software, including AI systems, as “products” within the meaning of the directive",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Responsabilité du fait des produits : la"
+ },
+ {
+  "affirmation": "Répartition indicative SAFE du 17 décembre 2026 ; dix États",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+  "extrait": "In total, ten Member States expressed interest in a total of almost €12.7 billion in financial assistance",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Plans à remettre d’ici le 15 février 2027",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+  "extrait": "to be presented by 15 February 2027",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Allocation adoptée le 17 décembre",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+  "extrait": "On 17 December, the European Commission adopted the tentative allocation under the second call",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Programme de travail 2027 du FED adopté le 16 décembre 2026",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en",
+  "extrait": "News article 16 December 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Omnibus du 21 octobre 2026 ; bonus PME de 5 % à 10 % ; essais, qualification, certification jusqu’à 100 %",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en",
+  "extrait": "an increased SME funding bonus from 5% to 10%, and increased funding rates for testing, qualification and certification up to 100% of eligible costs",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Omnibus de préparation à la défense du 21 octobre 2026, critères d’attribution plus souples",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en",
+  "extrait": "In line with the Defence Readiness Omnibus adopted on 21 October 2026, which has amended the EDF Regulation , this work programme introduces several new features, such as flexible award criteria",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Second appel EDIP de 150 millions d’euros ouvert jusqu’au 16 février 2027",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
+  "extrait": "A second EDIP CPA call for proposals, with a dedicated budget of €150 million, remains open until 16 February 2027.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "SAFE est l’instrument de prêts de l’UE (pour l’industrie de défense)",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+  "extrait": "SAFE provides long-term, low-cost loans to help Member States procure urgently needed defence equipment.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Prêts aux États membres (et non à l’industrie) : nuance de formulation.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Le FED finance la recherche et le développement de défense",
+  "url": "https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en",
+  "extrait": "dedicating one billion euros to supporting collaborative defence research and development (R&D) projects",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SAFE : les dix États bénéficiaires de la"
+ },
+ {
+  "affirmation": "Chapô : Qt réserve ses documents CRA aux titulaires d’une licence commerciale",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "we provide a document as a new download in the Customer Portal for all holders of a commercial license for Qt 6.12",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt réserve ses documents de conformité a"
+ },
+ {
+  "affirmation": "Chapô : la politique d’usage de Meta « exclut » les applications militaires",
+  "url": "https://dev.meta.ai/legal/acceptable-use-policy",
+  "extrait": "Military, warfare, nuclear industries or applications, espionage",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Confirmé sous réserve : la politique est celle de la Meta Model API et son application aux poids téléchargés n’est pas établie (ce que dit la puce).",
+  "ref": "Qt réserve ses documents de conformité a"
+ },
+ {
+  "affirmation": "Billet de The Qt Company du 21 décembre 2026",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "Published On Dec 21, 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Documents réservés aux licences commerciales, ne s’appliquent pas à Qt sous licence open source",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "do not apply to Qt 6.12 used under the open-source license and do not cover any Qt version before Qt 6.12.0",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Document dans le portail clients pour tous les titulaires d’une licence commerciale de Qt 6.12",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "we provide a document as a new download in the Customer Portal for all holders of a commercial license for Qt 6.12",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Informations et instructions à l’utilisateur exigées par l’annexe II du CRA",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "The CRA requires manufacturers to provide information and instructions to users on specific topics, as set out in Annex II",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Aperçu du rapport de conformité complet",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "This PDF file also provides a preview of the full “CRA Conformity Report” for Qt 6.12 LTS.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Utilisable comme élément de preuve de diligence",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "It can be used by any holder of a commercial license as a basis for evidence of due diligence for Qt 6.12.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Obligations principales du CRA applicables le 11 décembre 2027",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "We make this report available before the main CRA obligations apply on 11 December 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Qt diffusé sous licence commerciale ou sous LGPL et GPL",
+  "url": "https://www.qt.io/development/qt-framework/qt-licensing",
+  "extrait": "Use Qt under the LGPL or GPL license",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt "
+ },
+ {
+  "affirmation": "Publié le 18 décembre 2026",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "extrait": "December 18, 2026 · 4 minute read Today, we’re introducing Muse Glimmer 1.5",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Diffusé sous Apache-2.0",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "extrait": "We’re releasing Muse Glimmer 1.5 under Apache 2.0.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Politique d’usage mise à jour le 16 décembre",
+  "url": "https://dev.meta.ai/legal/acceptable-use-policy",
+  "extrait": "Last Updated: December 16, 2026",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "La politique d’usage range les applications militaires parmi les usages interdits",
+  "url": "https://dev.meta.ai/legal/acceptable-use-policy",
+  "extrait": "Prohibited Uses. We want everyone to use the Services safely and responsibly.",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "La politique range ces usages parmi les « Prohibited Uses » (usages interdits), non « restreints ». Corriger : « parmi les usages interdits ». Texte corrigé après vérification.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Modèle de langage multimodal dense de 30 milliards de paramètres",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "extrait": "a 30-billion-parameter dense multimodal language model",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Accepte images et vidéos",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "extrait": "accepting image and video inputs",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Disponible sur la plateforme de Meta et sur Hugging Face, pleine précision et variantes quantifiées",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "extrait": "Muse Glimmer 1.5 is available now on dev.meta.ai and Hugging Face in full precision, plus two quantized variants",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "La politique couvre les « services », dont les « Meta Materials » définis dans les conditions de l’API",
+  "url": "https://dev.meta.ai/legal/acceptable-use-policy",
+  "extrait": "references to the “Services” include such “Meta Materials”",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Usages restreints : applications militaires, de guerre, nucléaires et d’espionnage",
+  "url": "https://dev.meta.ai/legal/acceptable-use-policy",
+  "extrait": "Military, warfare, nuclear industries or applications, espionage",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Usage lié à des matériels ou activités soumis à l’ITAR",
+  "url": "https://dev.meta.ai/legal/acceptable-use-policy",
+  "extrait": "use for materials or activities that are subject to the International Traffic in Arms Regulations (ITAR)",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Inexact : la politique vise l’usage pour des matériels ou activités « soumis à » l’ITAR (pas seulement contraires), et l’usage qui violerait les contrôles des exportations. Corriger (essentiel et papier {{2|…}}) : « l’usage lié à des matériels ou activités soumis à l’ITAR, ou contraire aux contrôles des exportations ». Texte corrigé après vérification.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Llama diffusé sous licence communautaire propre",
+  "url": "https://www.llama.com/llama3/license/",
+  "extrait": "Meta Llama 3 is licensed under the Meta Llama 3 Community License",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Mistral a, le 17 décembre, soumis Mistral 5 à une licence MIT modifiée",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "extrait": "Both models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license).",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Billet daté du 17 décembre 2026 ; modèles en « preview ».",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Apache-2.0 : joindre le texte de la licence et les avis, dont un éventuel NOTICE",
+  "url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "extrait": "You must give any other recipients of the Work or Derivative Works a copy of this License",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Muse Glimmer 1.5 : publié le 18 décembre"
+ },
+ {
+  "affirmation": "Remise jusqu’à 50 % réservée aux signatures d’ici le 31 décembre 2026",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "execute the MCBA on or before December 31, 2026, will secure the current MCBA rates, resulting in an effective discount of up to 50%",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Communiqué du 11 novembre 2026",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "BOSTON – November 11, 2026 – Access Advance LLC today announced",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "40 % au premier semestre 2027",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "Up to 40% for Licensees that join both pools and execute the MCBA from January 1, 2027, through June 30, 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Puis 25 %",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "Up to 25% for Licensees that join both pools and execute the MCBA on or after July 1, 2027",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Les licenciés ayant déjà signé ne sont pas concernés",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "Current Licensees who have already signed an MCBA are not affected by this change and will keep their existing rates.",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Access Advance : la remise de l’accord m"
+ },
+ {
+  "affirmation": "Procès fixé du 16 au 24 février 2027",
+  "url": "https://sfconservancy.org/copyleft-compliance/vizio.html",
+  "extrait": "Trial Date: February 16-24, 2027",
+  "ou": "article",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SFC contre Vizio : le procès de l’action"
+ },
+ {
+  "affirmation": "Page du dossier mise à jour le 24 novembre 2026",
+  "url": "https://sfconservancy.org/copyleft-compliance/vizio.html",
+  "extrait": "Last Update: November 24, 2026",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SFC contre Vizio : le procès de l’action"
+ },
+ {
+  "affirmation": "La SFC agit en tant que tiers bénéficiaire de la GPL",
+  "url": "https://sfconservancy.org/copyleft-compliance/vizio.html",
+  "extrait": "The lawsuit is filed as a third-party beneficiary of GPLv2",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SFC contre Vizio : le procès de l’action"
+ },
+ {
+  "affirmation": "Contentieux en cours",
+  "url": "https://sfconservancy.org/copyleft-compliance/vizio.html",
+  "extrait": "Status: Ongoing",
+  "ou": "synthese",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "SFC contre Vizio : le procès de l’action"
+ },
+ {
+  "affirmation": "31 décembre 2026 : dernier jour pour signer le MCBA aux taux actuels ; passage à 40 % au premier semestre 2027",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "Up to 50% for Licensees that join both pools and execute the MCBA on or before December 31, 2026",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "31 décembre 2026 Access Advance : dernie"
+ },
+ {
+  "affirmation": "Les plafonds de redevances ne changent pas",
+  "url": "https://accessadvance.com/2026/11/11/access-advance-announces-new-effective-discount-rates-for-its-multi-codec-bridging-agreement-starting-on-january-1-2027/",
+  "extrait": "The royalty caps under the MCBA are not changing.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "31 décembre 2026 Access Advance : dernie"
+ },
+ {
+  "affirmation": "10 janvier 2027 : fin de la suspension de la règle des affiliés, sauf prolongation",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "This final rule extends the suspension through January 10, 2027.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Filiales détenues à 50 % ou plus",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2025-09-30/html/2025-19001.htm",
+  "extrait": "at least 50 percent owned by one or more entities on the Entity List",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "10 janvier 2027 Fin de la suspension de "
+ },
+ {
+  "affirmation": "Publication attendue en janvier 2027 de FprEN 40000-1-3, citation au JO envisagée",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/",
+  "extrait": "FprEN 40000-1-3 will be published in January and is foreseen for citation in the Official Journal of the European Union.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Entretien publié le 16 décembre 2026 (« POSTED: 2026-12-16 »).",
+  "ref": "Janvier 2027 Publication attendue de la "
+ },
+ {
+  "affirmation": "Seule norme européenne qui traitera les obligations de traitement des vulnérabilités (annexe I, partie II)",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/",
+  "extrait": "it is the only European standard that will address the CRA, Annex I, Part II obligations about vulnerability handling",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Janvier 2027 Publication attendue de la "
+ },
+ {
+  "affirmation": "EN 40000-1-1 et EN 40000-1-2 parues en novembre 2026",
+  "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/",
+  "extrait": "POSTED: 2026-11-19 CRA Milestone Unlocked: First European standards supporting CRA are now available!",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Janvier 2027 Publication attendue de la "
+ },
+ {
+  "affirmation": "Versions correctives prévues le 26 janvier 2027",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/22",
+  "extrait": "Releases containing these fixes are scheduled for 26th January 2027.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "26 janvier 2027 OpenSSL : versions corre"
+ },
+ {
+  "affirmation": "Trois failles de faible sévérité publiées le 22 décembre 2026",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/22",
+  "extrait": "OpenSSL Security Advisory [22nd December 2026]",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "26 janvier 2027 OpenSSL : versions corre"
+ },
+ {
+  "affirmation": "Un épuisement de mémoire ne touche que les points de terminaison DTLS",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/22",
+  "extrait": "Only DTLS endpoints reach this code.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "26 janvier 2027 OpenSSL : versions corre"
+ },
+ {
+  "affirmation": "Le projet regroupe les correctifs de faible sévérité dans ses versions programmées",
+  "url": "https://openssl-library.org/policies/general/security-policy/",
+  "extrait": "The fix will be released in the next scheduled patch",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "26 janvier 2027 OpenSSL : versions corre"
+ },
+ {
+  "affirmation": "31 janvier 2027 : rapports annuels 2026 des OGEL à déposer sur SPIRE",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202628-updates-to-43-open-general-export-licences-ogels/nte-202628-updates-to-43-open-general-export-licenses-ogels",
+  "extrait": "Open Licence Returns for applicable OGELs should still be provided for 2026, with returns due through SPIRE by 31st January 2027.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "31 janvier 2027 Royaume-Uni : rapports a"
+ },
+ {
+  "affirmation": "Les 43 OGEL republiées le 18 décembre 2026 dans un format standardisé",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202628-updates-to-43-open-general-export-licences-ogels/nte-202628-updates-to-43-open-general-export-licenses-ogels",
+  "extrait": "On 18 December 2026, the Export Control Joint Unit (ECJU) republished 43 open general export licences (OGELs) in an updated, standardised, plain-English format.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "31 janvier 2027 Royaume-Uni : rapports a"
+ },
+ {
+  "affirmation": "16 au 24 février 2027 : procès SFC contre Vizio",
+  "url": "https://sfconservancy.org/copyleft-compliance/vizio.html",
+  "extrait": "Trial Date: February 16-24, 2027",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "16 au 24 février 2027 Procès de la SFC c"
+ },
+ {
+  "affirmation": "L’association revendique, pour l’acheteur, le code source des logiciels sous GPL",
+  "url": "https://sfconservancy.org/copyleft-compliance/vizio.html",
+  "extrait": "have a legal right to ask for, and receive, the source code for those devices",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "16 au 24 février 2027 Procès de la SFC c"
+ },
+ {
+  "affirmation": "1er avril 2027 : point sur l’avenir du service CLC",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "ECJU will publish a further update on the future of the CLC service by 1 April 2027",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Confirmé ; typographie de la ligne : « 1 avril 2027 » à corriger en « 1er avril 2027 ».",
+  "ref": "1 avril 2027 Royaume-Uni : point sur l’a"
+ },
+ {
+  "affirmation": "Un nouveau service d’aide au classement est en préparation ; service suspendu depuis octobre 2026",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "ECJU will progress the development and testing of a new service",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "1 avril 2027 Royaume-Uni : point sur l’a"
+ },
+ {
+  "affirmation": "11 décembre 2027 : application des principales obligations du CRA ; déclarations depuis le 11 septembre 2026",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+  "extrait": "The main obligations introduced by the Act will apply from 11 December 2027, with reporting obligations to apply as of 11 September 2026.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Page de référence agenda_refs (EUR-Lex) illisible ; fait lu sur la page de la Commission.",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "Marquage CE",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+  "extrait": "Products will bear the CE marking to indicate that they comply with the CRA requirements",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "Produits soumis à un tiers évalués par un organisme notifié",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-conformity-assessment",
+  "extrait": "Critical products  (e.g., smart cards, secure elements, smart meter gateways): The use of a notified body is mandatory in any case.",
+  "ou": "agenda",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "11 décembre 2027 Application complète du"
+ },
+ {
+  "affirmation": "Loi promulguée le 23 décembre et publiée au JO le lendemain",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "Journal officiel n° 300 du jeudi 24 décembre 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "Loi n° 2026-1234 du 23 décembre 2026",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "LOI n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "Le secteur de la fabrication de certains biens, équipements et produits figure parmi les secteurs critiques",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "5° De la fabrication de certains biens, équipements et produits",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "La liste précise des sous-secteurs sera fixée par décret",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "Il détermine les sous-secteurs et les types d'entités relevant des secteurs mentionnés aux I et II.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "Jusqu’à dix millions d’euros ou 2 % du chiffre d’affaires mondial (entité essentielle)",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "ne peut excéder dix millions d'euros ou 2 % du chiffre d'affaires annuel mondial, hors taxes",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "Sept millions ou 1,4 % (entité importante)",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "ne peut excéder sept millions d'euros ou 1,4 % du chiffre d'affaires annuel mondial total",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "L’article 29 habilite les agents de l’ANSSI à constater les manquements à quatre articles du CRA",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "7° Aux articles 39, 41, 47 et 49 du règlement (UE) 2024/2847",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "Les organismes notifiés sont des organismes indépendants qui évaluent certains produits avant leur marquage CE",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-conformity-assessment",
+  "extrait": "undergo an assessment by a third party called notified body (a conformity assessment body that is notified under the CRA)",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Exact sur le fond, mais cette définition n’est PAS dans blocks.json (fait du podcast absent de l’édition écrite).",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "Le Premier ministre peut confier certaines responsabilités à un autre organisme que l’ANSSI (défense)",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "Le Premier ministre peut désigner un organisme autre que l'autorité nationale de sécurité des systèmes d'information",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "S’enregistrer selon les modalités des décrets",
+  "url": "https://kohenavocats.com/journal-officiel/textes/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des-infrastructures-critiques-et-au-renforcement/",
+  "extrait": "sur la base des informations que ces entités, ces bureaux d'enregistrement et les agents agissant pour le compte de ces derniers lui communiquent",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Article 14 : liste établie par l’ANSSI sur la base des informations communiquées par les entités ; « s’enregistrer » est une reformulation.",
+  "ref": "Mise à jour, loi Résilience : la loi n° ",
+  "sujet": "Loi Résilience : promulguée"
+ },
+ {
+  "affirmation": "Lors d’un audit des paquets Debian, Google a découvert une porte dérobée dans anacron 2.3-46 à 2.3-53",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "anacron : selon un message du 24 décembr",
+  "sujet": "Debian : une porte dérobée"
+ },
+ {
+  "affirmation": "Modification présentée comme le correctif d’un bogue signalé par l’auteur même",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "a bug reported by the author of the commit.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "anacron : selon un message du 24 décembr",
+  "sujet": "Debian : une porte dérobée"
+ },
+ {
+  "affirmation": "Le code ajoutait une vérification d’empreinte et cachait la porte dérobée",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "anacron : selon un message du 24 décembr",
+  "sujet": "Debian : une porte dérobée"
+ },
+ {
+  "affirmation": "Un fichier précis déposé dans un répertoire temporaire déclenche une commande en root",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "running the attacker's payload as root",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "anacron : selon un message du 24 décembr",
+  "sujet": "Debian : une porte dérobée"
+ },
+ {
+  "affirmation": "Masquage dans les journaux",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "extrait": "A change elsewhere in main.c hides this job when printing log messages",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "anacron : selon un message du 24 décembr",
+  "sujet": "Debian : une porte dérobée"
+ },
+ {
+  "affirmation": "wolfSSL 5.9.6 corrige trois contournements de l’authentification par certificat client",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "Everything described in 1.1 and 1.2 is fixed in v5.9.6.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié ",
+  "sujet": "Embarqué : wolfSSL et NimBLE"
+ },
+ {
+  "affirmation": "Notés 9,1 sur 10",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "CVSS: 9.1 (AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N)",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié ",
+  "sujet": "Embarqué : wolfSSL et NimBLE"
+ },
+ {
+  "affirmation": "L’éditeur ne les déclarera pas sous un identifiant CVE",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/25/3",
+  "extrait": "We do not retroactively issue CVEs once fixes are public.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié ",
+  "sujet": "Embarqué : wolfSSL et NimBLE"
+ },
+ {
+  "affirmation": "NimBLE : appairage sans connaître le code ; écrasement de la liaison d’un appareil de confiance",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié ",
+  "sujet": "Embarqué : wolfSSL et NimBLE"
+ },
+ {
+  "affirmation": "Mode d’appairage concerné activé par défaut",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "Legacy pairing is enabled by default",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié ",
+  "sujet": "Embarqué : wolfSSL et NimBLE"
+ },
+ {
+  "affirmation": "NimBLE jusqu’à 1.10 doit recevoir la 1.11",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/22/11",
+  "extrait": "Users are recommended to upgrade to version 1.11.0, which fixes the issue.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "wolfSSL 5.9.6 : selon un message publié ",
+  "sujet": "Embarqué : wolfSSL et NimBLE"
+ },
+ {
+  "affirmation": "Le C4 réunit notamment l’ANSSI, la DGA et les services de renseignement",
+  "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "extrait": "Le C4 rassemble l’ANSSI, le COMCYBER, la DGA, la DGSE et la DGSI.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce",
+  "sujet": "IA offensive : treize heures"
+ },
+ {
+  "affirmation": "Note publiée le 21 décembre",
+  "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "extrait": "Date de la première version 21 décembre 2026",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce",
+  "sujet": "IA offensive : treize heures"
+ },
+ {
+  "affirmation": "Faille corrigée le 8 décembre à 19 h, tentatives dès 8 h 30 le lendemain : treize heures et demie",
+  "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+  "extrait": "été publié le 8 décembre 2026 à 19h, des tentatives ont été observées par le C4 dès",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Source PDF (illisible pour check_claims).",
+  "ref": "IA offensive : selon une note du 21 déce",
+  "sujet": "IA offensive : treize heures"
+ },
+ {
+  "affirmation": "ENISA, réseau des CSIRT et Europol : l’IA découvre des vulnérabilités et fabrique des exploits à partir des correctifs",
+  "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+  "extrait": "AI has been used for vulnerability discovery at scale, but also for generating working exploits from published patches.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce",
+  "sujet": "IA offensive : treize heures"
+ },
+ {
+  "affirmation": "Tout système vulnérable exposé sur Internet peut être rapidement compromis",
+  "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "extrait": "Tout système vulnérable exposé sur Internet peut ainsi être rapidement compromis",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "IA offensive : selon une note du 21 déce",
+  "sujet": "IA offensive : treize heures"
+ },
+ {
+  "affirmation": "Réduire la surface d’attaque, équipements industriels et interfaces d’administration compris",
+  "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+  "extrait": "interfaces d’administration, accès à distance, base de données",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Source PDF.",
+  "ref": "IA offensive : selon une note du 21 déce",
+  "sujet": "IA offensive : treize heures"
+ },
+ {
+  "affirmation": "Adopté par le Sénat le 20 décembre, puis par la Chambre le lendemain",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "The Senate passed the Act on Dec. 20, 2026, and the House unanimously passed the Act on Dec. 21, 2026.",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "331 voix contre 0",
+  "url": "https://clerk.house.gov/evs/2026/roll382",
+  "extrait": "---- YEAS 331 ---",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "Vise d’abord les puces d’IA mais touche tous les exportateurs",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "While the Act focuses on the AI and semiconductor industries",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "Amende maximale de 300 000 dollars à 1,2 million ou quatre fois la valeur de l’opération",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "to $1.2 million or four times the transaction value, whichever is greater",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "Pas signé au 23 décembre selon Greenberg Traurig",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "the president has not yet signed it into law",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "Délai de prescription de dix ans",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+  "extrait": "extend the statute of limitations for civil and criminal enforcement of export control violations to 10 years",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "Le service britannique de classement reste suspendu",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "is continuing the temporary pause on accepting new CLC requests",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "Point sur son avenir au plus tard le 1er avril 2027",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "by 1 April 2027",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "L’exportateur classe lui-même ses produits",
+  "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+  "extrait": "exporters remain responsible for determining whether their goods, software or technology are controlled",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "États-Unis, Export Controls Modernizatio",
+  "sujet": "Export : la réforme américaine"
+ },
+ {
+  "affirmation": "Informations et instructions à l’utilisateur exigées par le règlement, avec un aperçu du rapport",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "also provides a preview of the full “CRA Conformity Report”",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt ",
+  "sujet": "Qt : documents CRA"
+ },
+ {
+  "affirmation": "Réservés aux licences commerciales ; pas à Qt sous licence open source",
+  "url": "https://www.qt.io/blog/qt-6.12-lts-cra-information-for-existing-customers",
+  "extrait": "do not apply to Qt 6.12 used under the open-source license",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "Qt 6.12 LTS : selon un billet de The Qt ",
+  "sujet": "Qt : documents CRA"
+ },
+ {
+  "affirmation": "10 janvier 2027 : fin de la suspension de la règle des affiliés, sauf nouvelle prolongation",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+  "extrait": "further stayed until January 10, 2027",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "10 janvier 2027 Fin de la suspension de ",
+  "sujet": "Date à retenir"
+ },
+ {
+  "affirmation": "Filiales détenues à 50 % ou plus par des entités inscrites",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2025-09-30/html/2025-19001.htm",
+  "extrait": "at least 50 percent owned by one or more entities on the Entity List",
+  "ou": "podcast",
+  "verifie": "confirmé",
+  "raison": "Texte de la source conforme.",
+  "ref": "10 janvier 2027 Fin de la suspension de ",
+  "sujet": "Date à retenir"
+ }
+]

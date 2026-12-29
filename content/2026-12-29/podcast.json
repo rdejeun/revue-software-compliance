@@ -1,0 +1,238 @@
+{
+ "titre": "Revue Software Compliance, numéro 13 : la loi Résilience promulguée, une porte dérobée dans Debian, la réforme américaine du contrôle des exportations et Qt face au CRA",
+ "description": "Numéro treize : la loi Résilience publiée au Journal officiel et son volet CRA, la porte dérobée découverte dans anacron, des failles embarquées corrigées sans CVE chez wolfSSL et dans la pile Bluetooth NimBLE, la réforme du contrôle des exportations adoptée par le Congrès américain, et les documents CRA de Qt réservés aux licences commerciales.",
+ "repliques": [
+  {
+   "sujet": "Ouverture"
+  },
+  {
+   "v": "A",
+   "t": "Bonjour et bienvenue dans la revue de presse Software Compliance. Nous sommes le mardi vingt-neuf décembre deux mille vingt-six, et voici le numéro treize."
+  },
+  {
+   "v": "B",
+   "t": "Bonjour. Au programme : la loi Résilience enfin publiée, une porte dérobée cachée dans un utilitaire de Debian, deux bibliothèques embarquées à mettre à jour, la réforme américaine du contrôle des exportations, et un choix de licence qui pèse désormais sur la conformité au Cyber Resilience Act."
+  },
+  {
+   "sujet": "Loi Résilience : promulguée",
+   "court": "Loi Résilience",
+   "long": "Loi Résilience : le volet CRA",
+   "elements": [
+    "Mise à jour, loi Résilience : la loi n° "
+   ]
+  },
+  {
+   "v": "A",
+   "t": "On commence par la une. La semaine dernière, on parlait de l’adoption définitive de la loi Résilience. Qu’est-ce qui a changé depuis ?"
+  },
+  {
+   "v": "B",
+   "t": "Elle a été promulguée le vingt-trois décembre et publiée au Journal officiel le lendemain. C’est la loi qui transpose en droit français la directive européenne NIS2, sur la cybersécurité des entités essentielles et importantes."
+  },
+  {
+   "v": "A",
+   "t": "Essentielles, importantes… Et une entreprise industrielle, elle est où là-dedans ?"
+  },
+  {
+   "v": "B",
+   "t": "Le secteur de la fabrication de certains biens, équipements et produits figure parmi les secteurs critiques. La liste précise des sous-secteurs sera fixée par décret. Et les amendes ne sont pas symboliques : jusqu’à dix millions d’euros ou deux pour cent du chiffre d’affaires mondial pour une entité essentielle, sept millions ou un virgule quatre pour cent pour une entité importante."
+  },
+  {
+   "v": "A",
+   "t": "Et le Cyber Resilience Act, dans tout ça ?"
+  },
+  {
+   "v": "B",
+   "t": "C’est la surprise du texte. Son article vingt-neuf habilite les agents de l’ANSSI, l’agence nationale de la sécurité des systèmes d’information, à constater les manquements à quatre articles du CRA. Ces articles portent sur les organismes notifiés, c’est-à-dire les tiers qui doivent évaluer certains produits."
+  },
+  {
+   "v": "A",
+   "t": "Et pour nous, concrètement ?"
+  },
+  {
+   "v": "B",
+   "t": "Il faut d’abord établir si l’on est entité essentielle ou importante, puis s’enregistrer selon les modalités que fixeront les décrets. Pour les activités de défense, le Premier ministre peut confier certaines responsabilités à un autre organisme que l’ANSSI. Et le contrôle des organismes notifiés pourrait peser sur leur capacité d’évaluation en deux mille vingt-sept."
+  },
+  {
+   "sujet": "Debian : une porte dérobée",
+   "court": "anacron",
+   "long": "anacron : une porte dérobée",
+   "elements": [
+    "anacron : selon un message du 24 décembr"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Deuxième sujet, plus inquiétant : une porte dérobée dans Debian. De quoi s’agit-il ?"
+  },
+  {
+   "v": "B",
+   "t": "D’anacron, un petit utilitaire qui exécute les tâches planifiées sur les systèmes qui ne tournent pas en continu. Lors d’un audit des paquets Debian, Google a découvert que les versions deux point trois tiret quarante-six à deux point trois tiret cinquante-trois contiennent une porte dérobée."
+  },
+  {
+   "v": "A",
+   "t": "Comment est-elle arrivée là ?"
+  },
+  {
+   "v": "B",
+   "t": "Par une modification présentée comme le correctif d’un bogue, signalé par l’auteur même de la modification. Le code ajoutait une vérification d’empreinte des fichiers, et cachait la porte dérobée dedans. Il suffit qu’un fichier précis soit déposé dans un répertoire temporaire pour qu’une commande s’exécute avec les droits d’administrateur, en se masquant dans les journaux."
+  },
+  {
+   "v": "A",
+   "t": "[curious] Et ça, un outil d’analyse de vulnérabilités ne le voit pas ?"
+  },
+  {
+   "v": "B",
+   "t": "Non, c’est toute la difficulté. Ces outils cherchent des failles connues ; une porte dérobée introduite par un contributeur peut rester longtemps inaperçue. Concrètement, un produit dont l’image système embarque une version touchée doit être identifié et mis à jour."
+  },
+  {
+   "sujet": "Embarqué : wolfSSL et NimBLE",
+   "court": "Embarqué",
+   "long": "Embarqué : wolfSSL et NimBLE",
+   "elements": [
+    "wolfSSL 5.9.6 : selon un message publié ",
+    "Apache NimBLE et Mynewt : le 22 décembre"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "On reste dans les composants, avec deux bibliothèques très présentes dans l’embarqué. On commence par wolfSSL ?"
+  },
+  {
+   "v": "B",
+   "t": "wolfSSL, c’est une bibliothèque de chiffrement des communications, très utilisée dans les équipements. Sa version cinq point neuf point six achève de corriger trois contournements de l’authentification par certificat client, que l’auteur du signalement note neuf virgule un sur dix. Mais l’éditeur ne les déclarera pas sous un identifiant CVE."
+  },
+  {
+   "v": "A",
+   "t": "Et c’est grave, de ne pas avoir de CVE ?"
+  },
+  {
+   "v": "B",
+   "t": "Pour nous, oui. Le CVE, c’est un peu le numéro d’immatriculation d’une faille. Les outils d’analyse de composition s’appuient dessus : sans lui, ils ne signaleront rien. La mise à jour doit donc être décidée à partir des notes de version."
+  },
+  {
+   "v": "A",
+   "t": "Et la pile Bluetooth ?"
+  },
+  {
+   "v": "B",
+   "t": "NimBLE, de la fondation Apache. Une faille permet à un appareil malveillant de s’appairer sans connaître le code, et même d’écraser la liaison d’un appareil de confiance. Le mode d’appairage concerné est activé par défaut. Un équipement qui embarque NimBLE jusqu’à la version un point dix doit recevoir la un point onze."
+  },
+  {
+   "sujet": "IA offensive : treize heures",
+   "court": "IA offensive",
+   "long": "IA offensive : des exploits en quelques heures",
+   "elements": [
+    "IA offensive : selon une note du 21 déce"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Justement, ces correctifs, on a combien de temps pour les appliquer ? Une note française parle de quelques heures…"
+  },
+  {
+   "v": "B",
+   "t": "Oui. Le C4, le centre de coordination des crises cyber, qui réunit notamment l’ANSSI, la DGA et les services de renseignement, a publié une note le vingt et un décembre. Pour une faille corrigée le huit décembre à dix-neuf heures, des tentatives d’exploitation ont été observées dès huit heures trente le lendemain. Treize heures et demie."
+  },
+  {
+   "v": "A",
+   "t": "Et l’intelligence artificielle, dans tout ça ?"
+  },
+  {
+   "v": "B",
+   "t": "L’ENISA, l’agence européenne de cybersécurité, le réseau des CSIRT et Europol relèvent que l’IA sert à découvrir des vulnérabilités à grande échelle et à produire des exploits à partir des correctifs publiés. Selon la note, tout système vulnérable exposé sur Internet peut ainsi être rapidement compromis."
+  },
+  {
+   "v": "A",
+   "t": "Et pour nous, concrètement ?"
+  },
+  {
+   "v": "B",
+   "t": "Les délais de correction des produits livrés doivent tenir compte d’exploits disponibles en quelques heures. La note recommande aussi de réduire la surface d’attaque, équipements industriels et interfaces d’administration compris. Un produit livré avec une interface exposée par défaut pourrait être compromis avant même que le correctif n’arrive chez le client."
+  },
+  {
+   "sujet": "Export : la réforme américaine",
+   "court": "Export",
+   "long": "Export : la réforme américaine",
+   "elements": [
+    "États-Unis, Export Controls Modernizatio",
+    "Royaume-Uni, classement : selon l’avis a"
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Passons au contrôle des exportations. Le Congrès américain a voté une réforme. Elle change quoi ?"
+  },
+  {
+   "v": "B",
+   "t": "Le texte a été adopté par le Sénat le vingt décembre, puis par la Chambre le lendemain, par trois cent trente et une voix contre zéro. Il vise d’abord les puces d’intelligence artificielle, mais touche tous les exportateurs. L’amende civile maximale passerait de trois cent mille dollars à un virgule deux million de dollars, ou quatre fois la valeur de l’opération."
+  },
+  {
+   "v": "A",
+   "t": "Ça s’applique déjà ?"
+  },
+  {
+   "v": "B",
+   "t": "Pas encore : selon le cabinet Greenberg Traurig, il n’était pas signé au vingt-trois décembre. S’il est promulgué, le délai de prescription serait de dix ans. Les dossiers d’exportation d’articles soumis aux règles américaines, logiciels compris, devraient alors être conservés en conséquence."
+  },
+  {
+   "v": "A",
+   "t": "Et au Royaume-Uni, il y a aussi du nouveau ?"
+  },
+  {
+   "v": "B",
+   "t": "Le service britannique qui indiquait si un bien, un logiciel ou une technologie figure sur la liste de contrôle reste suspendu. Un point sur son avenir est promis au plus tard le premier avril deux mille vingt-sept. En attendant, l’exportateur classe lui-même ses produits, et il doit documenter ce classement."
+  },
+  {
+   "sujet": "Qt : documents CRA",
+   "court": "Qt",
+   "long": "Qt : des documents CRA payants",
+   "elements": [
+    "Qt 6.12 LTS : selon un billet de The Qt "
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Dernier sujet : Qt, la bibliothèque d’interfaces graphiques. Quel rapport avec le Cyber Resilience Act ?"
+  },
+  {
+   "v": "B",
+   "t": "The Qt Company a mis à disposition, pour Qt six point douze, les informations et instructions à l’utilisateur exigées par le règlement, avec un aperçu de son rapport de conformité. Mais ces documents sont réservés aux licences commerciales. Ils ne s’appliquent pas à Qt utilisé sous licence open source."
+  },
+  {
+   "v": "A",
+   "t": "Donc un industriel qui utilise la version libre…"
+  },
+  {
+   "v": "B",
+   "t": "Doit établir lui-même la documentation de conformité de ce composant. Le choix de la licence pourrait désormais peser sur le coût de la conformité au CRA, et pousser à migrer vers Qt six point douze."
+  },
+  {
+   "sujet": "Date à retenir",
+   "court": "Agenda",
+   "long": "Date à retenir",
+   "elements": [
+    "10 janvier 2027 Fin de la suspension de "
+   ]
+  },
+  {
+   "v": "A",
+   "t": "Et si on ne devait retenir qu’une date ?"
+  },
+  {
+   "v": "B",
+   "t": "Le dix janvier deux mille vingt-sept. C’est la fin de la suspension de la règle américaine des affiliés, sauf nouvelle prolongation. Les restrictions viseraient alors aussi les filiales détenues à cinquante pour cent ou plus par des entités inscrites sur les listes : le filtrage des clients doit être prêt."
+  },
+  {
+   "sujet": "Clôture"
+  },
+  {
+   "v": "A",
+   "t": "Merci Guillaume. C’était le numéro treize de la revue de presse Software Compliance."
+  },
+  {
+   "v": "B",
+   "t": "Merci Julie. Toutes les sources sont dans l’édition écrite. Bonne fin d’année, et à la semaine prochaine."
+  }
+ ]
+}
