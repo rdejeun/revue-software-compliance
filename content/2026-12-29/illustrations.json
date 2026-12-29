@@ -5,7 +5,7 @@
   "message": "La loi Résilience charge l'ANSSI de contrôler les organismes qui évaluent les produits au titre du CRA : le contrôleur est lui-même contrôlé.",
   "repere": "la couronne d'étoiles de l'UE sur le tampon de l'évaluateur, et le brassard vierge de l'inspecteur (légende « ANSSI »)",
   "action": "un évaluateur s'apprête à tamponner une boîte de produit ; derrière lui, un inspecteur penché par-dessus son épaule regarde à la loupe",
-  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Center: a seated evaluator at a small desk raises a big rubber stamp marked with a circle of stars above a closed product box. Behind him, a tall inspector wearing an armband with a blank white label leans over his shoulder and looks through a big magnifying glass at the stamp. Faces fully drawn: evaluator slightly nervous, inspector attentive and calm. Orange on the circle of stars and the magnifying glass rim.",
+  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Left, large: an evaluator seated at a desk, sweating, stamps a closed product box with a big rubber stamp marked with a circle of stars. Right, large and taller: an inspector with a plain blank armband stands over him and points a huge magnifying glass at the evaluator himself, not at the box. Faces fully drawn, big: evaluator nervous with raised eyebrows and a drop of sweat, inspector stern. Orange on the circle of stars and the magnifying glass rim.",
   "alt": "Un inspecteur, loupe à la main, observe par-dessus l'épaule d'un évaluateur qui s'apprête à tamponner une boîte de produit.",
   "format": "3:2",
   "texte": false,
@@ -20,7 +20,7 @@
   "message": "Deux briques des SBOM sont normalisées, mais la nouvelle version de CycloneDX n'est pas encore arrivée.",
   "repere": "une étagère de normes où deux gros classeurs viennent d'être rangés, à côté d'une place vide",
   "action": "un bibliothécaire range deux classeurs et regarde, perplexe, la place vide marquée d'une étiquette vierge",
-  "brief": "Simple wide scene, thick bold outlines, one character, no background. A librarian stands in front of one long shelf: two thick binders have just been placed on it, and next to them there is one clearly empty slot with a blank label. The librarian holds his chin and looks at the empty slot, puzzled. Face fully drawn: puzzled. Orange on the two binders.",
+  "brief": "Simple wide scene, thick bold outlines, one character, no background. A librarian stands left of one long low shelf, large. On the shelf: two thick binders in orange, neatly placed side by side, then one wide empty gap in which a big hourglass stands. The librarian points at the hourglass with one hand and scratches his head with the other. Face fully drawn, big: puzzled. Orange on the two binders.",
   "alt": "Un bibliothécaire vient de ranger deux classeurs et regarde, perplexe, la place restée vide à côté.",
   "format": "3:2",
   "texte": false,
@@ -34,7 +34,7 @@
   "message": "Le Congrès américain alourdit fortement les amendes du contrôle des exportations.",
   "repere": "le dôme du Capitole des États-Unis",
   "action": "devant le Capitole, un employé remplace sur un grand panneau d'amende un petit poids par un poids énorme",
-  "brief": "Simple wide scene, thick bold outlines, one character, no background. Left: the dome of the United States Capitol, large and simple. Right: a big old-fashioned balance scale; a worker in shirt sleeves strains to lift one enormous orange weight onto one pan, while a tiny weight lies on the ground. Face fully drawn: effort, determined. Orange on the enormous weight.",
+  "brief": "Simple wide scene, thick bold outlines, one character, no background. Left: the dome of the United States Capitol, large and simple. Right, large: a worker in shirt sleeves rolls an enormous orange coin that is taller than he is, straining with both arms; on the ground next to him lies one tiny coin. Face fully drawn, big: effort, teeth clenched. Orange on the enormous coin.",
   "alt": "Devant le Capitole, un employé hisse un poids énorme sur le plateau d'une balance, à la place d'un petit poids.",
   "format": "3:2",
   "texte": false,
@@ -48,7 +48,7 @@
   "message": "Un faux correctif a caché pendant un an une porte dérobée dans un utilitaire de Debian.",
   "repere": "la spirale de Debian redessinée sur un grand coffre",
   "action": "un ouvrier qui prétend réparer le coffre y perce en douce une petite porte secrète, pendant qu'une enquêtrice le surprend avec sa lampe",
-  "brief": "Simple wide scene, thick bold outlines, two characters, no background. Center: a big safe with a large swirl symbol on its front. A repairman with a toolbox kneels at its side and secretly fits a small hidden door into the safe's side wall. Right: a female investigator arrives and shines a big flashlight on him. Faces fully drawn: repairman caught and embarrassed, investigator stern. Orange on the swirl and the small hidden door.",
+  "brief": "Simple wide scene, thick bold outlines, one character, no background. Center: a big safe with a large swirl symbol on its front. On its side wall, a large open hidden door in orange swings ajar. In front of the safe stands a repairman in a cap, holding a wrench behind his back and giving an innocent fake smile toward the viewer. Face fully drawn, big: sly innocent smile with raised eyebrows. Orange on the swirl and on the open hidden door.",
   "alt": "Un faux réparateur installe une petite porte secrète sur le côté d'un coffre ; une enquêtrice le surprend avec sa lampe.",
   "format": "3:2",
   "texte": false,
@@ -68,7 +68,9 @@
   "texte": false,
   "legendes": [],
   "candidats": 2,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e14.1.svg",
+  "source": "e14.1-2.svg"
  },
  {
   "id": "e23.0",
@@ -82,6 +84,8 @@
   "texte": false,
   "legendes": [],
   "candidats": 2,
-  "modele": "recraftv4_styles_vector"
+  "modele": "recraftv4_styles_vector",
+  "fichier": "illustrations/e23.0.svg",
+  "source": "e23.0-2.svg"
  }
 ]
