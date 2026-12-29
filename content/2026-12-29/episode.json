@@ -1,0 +1,89 @@
+{
+ "duree_s": 425,
+ "octets": 3542603,
+ "mots": 1223,
+ "modele": "eleven_v4",
+ "seed": 20261004,
+ "voix": {
+  "A": {
+   "nom": "Julie",
+   "voice": "d3AXX0BlgJHYFCuH9X88"
+  },
+  "B": {
+   "nom": "Guillaume",
+   "voice": "cTNP6ZM2mLTKj2BFhxEh"
+  }
+ },
+ "genere_le": "2026-12-29T04:09:00Z",
+ "sha_script": "8c07cf71f5e57b23b98e9b17482be69e1360363d83de327291115a02dd928e72",
+ "extrait": false,
+ "repliques": 42,
+ "prononciation": "dictionnaire ElevenLabs iVxkO2IkvpOBfPE1FRv1",
+ "qc": {
+  "Loudness intégré du master": "-19.0 LUFS",
+  "True peak": "-1.0 dBTP",
+  "Écart de loudness A/B": "0.00 LU",
+  "Écart de timbre A/B (150 Hz–8 kHz)": "10.6 → 1.0 dB",
+  "Réverbération propre à une voix (fins de mots −20 → −45 dB)": "A 66 → 22 ms, B 22 → 20 ms",
+  "Durée": "413.5 s (blocs : 413.8 s)",
+  "Clics": "0 saut(s) anormal(aux)",
+  "Fidélité au script (faster-whisper)": "11.8 % de mots différents sur 1291"
+ },
+ "requetes": 7,
+ "chapitres": [
+  {
+   "titre": "Ouverture",
+   "court": "Ouverture",
+   "debut_s": 0.0
+  },
+  {
+   "titre": "Loi Résilience : promulguée",
+   "court": "Loi Résilience",
+   "debut_s": 31.5,
+   "long": "Loi Résilience : le volet CRA"
+  },
+  {
+   "titre": "Debian : une porte dérobée",
+   "court": "anacron",
+   "debut_s": 116.1,
+   "long": "anacron : une porte dérobée"
+  },
+  {
+   "titre": "Embarqué : wolfSSL et NimBLE",
+   "court": "Embarqué",
+   "debut_s": 174.6,
+   "long": "Embarqué : wolfSSL et NimBLE"
+  },
+  {
+   "titre": "IA offensive : treize heures",
+   "court": "IA offensive",
+   "debut_s": 233.2,
+   "long": "IA offensive : des exploits en quelques heures"
+  },
+  {
+   "titre": "Export : la réforme américaine",
+   "court": "Export",
+   "debut_s": 297.5,
+   "long": "Export : la réforme américaine"
+  },
+  {
+   "titre": "Qt : documents CRA",
+   "court": "Qt",
+   "debut_s": 356.8,
+   "long": "Qt : des documents CRA payants"
+  },
+  {
+   "titre": "Date à retenir",
+   "court": "Agenda",
+   "debut_s": 393.7,
+   "long": "Date à retenir"
+  },
+  {
+   "titre": "Clôture",
+   "court": "Clôture",
+   "debut_s": 410.8
+  }
+ ],
+ "fichier": "episode.m4a",
+ "figeage": "80e8a94bb085"
+}

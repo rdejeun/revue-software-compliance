@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-29",
+ "commit": "80e8a94bb0852824a190fe30aa7811683586159b",
+ "le": "2026-12-29T03:56:53Z",
+ "verdict": "verte",
+ "motifs": [],
+ "script": "00544f6a22efd0f4cb905823f11cfcdb37eca5f52d021dc419560633bd716fc0",
+ "sources": "7934d05bd7656cd9c3814598b890eefb403e6ca3b2d703bd17f23807d0cd5cea",
+ "controle": {
+  "code": 0,
+  "erreurs": [],
+  "avertissements": [
+   "bloc 5 (ul), puce 3 (À la une) : synthèse de 94 mots (170 à 245 visés)",
+   "bloc 8 (ul), puce 4 (SBOM, normes et référentiels) : synthèse de 131 mots (170 à 245 visés)",
+   "bloc 11 (ul), puce 5 (Outils et services de conformité) : synthèse de 90 mots (170 à 245 visés)",
+   "bloc 14 (ul), puce 6 (Sécurité de la chaîne d’approvisionnement) : synthèse de 106 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 5 (Commerce international) : synthèse de 93 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 6 (Commerce international) : synthèse de 107 mots (170 à 245 visés)",
+   "bloc 17 (ul), puce 7 (Commerce international) : synthèse de 110 mots (170 à 245 visés)",
+   "bloc 20 (ul), puce 2 (France et UE) : synthèse de 126 mots (170 à 245 visés)",
+   "bloc 23 (ul), puce 3 (Licences open source et logiciels embarqués) : synthèse de 100 mots (170 à 245 visés)",
+   "bloc 23 (ul), puce 4 (Licences open source et logiciels embarqués) : synthèse de 107 mots (170 à 245 visés)",
+   "agenda, ligne 1 : synthèse de 99 mots (170 à 245 visés)",
+   "agenda, ligne 2 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 3 : synthèse de 88 mots (170 à 245 visés)",
+   "agenda, ligne 4 : synthèse de 89 mots (170 à 245 visés)",
+   "agenda, ligne 5 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 6 : synthèse de 75 mots (170 à 245 visés)",
+   "agenda, ligne 7 : synthèse de 80 mots (170 à 245 visés)",
+   "agenda, ligne 8 : synthèse de 85 mots (170 à 245 visés)",
+   "Lien non vérifiable (403) : https://dodcio.defense.gov/CMMC/",
+   "Lien non vérifiable (503) : https://galaxy.ansible.com/",
+   "Lien non vérifiable (The read operation timed out) : https://www.bis.gov",
+   "Lien non vérifiable (522) : https://www.bis.gov/regulations/ear",
+   "Lien non vérifiable (429) : https://www.codesys.com/",
+   "Lien non vérifiable (403) : https://www.iso.org/",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 28, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 30, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 31, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 32, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 33, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 34, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 35, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 38, https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 215, https://www.boe.es/doue/2026/2846/L00001-00073.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 247, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 250, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 254, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 256, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 257, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 273, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 274, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (page vide ou protégée) : affirmation 275, https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 361, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+   "Citation non vérifiable automatiquement (PDF) : affirmation 364, https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+  ]
+ },
+ "ecarter": {
+  "date": "2026-12-29",
+  "echecs": 0,
+  "extraits_retrouves": 358,
+  "illisibles": [
+   {
+    "affirmation": 28,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 30,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 31,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 32,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 33,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 34,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 35,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 38,
+    "raison": "PDF",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136393#.pdf"
+   },
+   {
+    "affirmation": 215,
+    "raison": "PDF",
+    "url": "https://www.boe.es/doue/2026/2846/L00001-00073.pdf"
+   },
+   {
+    "affirmation": 247,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 250,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 254,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 256,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 257,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 273,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
+   },
+   {
+    "affirmation": 274,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
+   },
+   {
+    "affirmation": 275,
+    "raison": "page vide ou protégée",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853"
+   },
+   {
+    "affirmation": 361,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   },
+   {
+    "affirmation": 364,
+    "raison": "PDF",
+    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
+   }
+  ],
+  "elements": [],
+  "sans_element": [],
+  "podcast_affirmations": [],
+  "sujets_podcast": []
+ },
+ "podcast": {
+  "code": 0,
+  "sortie": "2026-12-29 : 42 répliques, 1223 mots (≈ 8 min)"
+ },
+ "essai_audio": {
+  "code": 0,
+  "controle": "en écart",
+  "sortie": "2026-12-29 : 42 répliques, 1223 mots, 7 requête(s) (essai à blanc)\n  requête 1/7 (450 caractères) : Ouverture\n  requête 2/7 (1578 caractères) : Loi Résilience : promulguée\n  requête 3/7 (1117 caractères) : Debian : une porte dérobée\n  requête 4/7 (1074 caractères) : Embarqué : wolfSSL et NimBLE\n  requête 5/7 (1194 caractères) : IA offensive : treize heures\n  requête 6/7 (1130 caractères) : Export : la réforme américaine\n  requête 7/7 (1190 caractères) : Qt : documents CRA, Date à retenir, Clôture\n2026-12-29 : essai à blanc terminé : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-29/out/episode.m4a (9.1 min), contrôle en écart ; rapport : /home/runner/work/revue-software-compliance/revue-software-compliance/build/podcast/2026-12-29/qc_report.md. Aucun fichier écrit dans content/."
+ },
+ "solde": {
+  "date": "2026-12-29",
+  "besoin": 9286,
+  "reste": 56594,
+  "raz": "04/01/2027",
+  "suffisant": true,
+  "raison": ""
+ },
+ "duree_s": 387
+}
